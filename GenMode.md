@@ -3,8 +3,9 @@
 | **GenMode** |
 |:-|
 |![](https://i.imgur.com/MZwQsv3.png)|
-|**Name:** Gen <br>**Age:** 24yo</br>|
+|**Name:** Gen <br>**Age:** 24yo</br> <br>**Nationality:** United States</br>|
 |**Professions:** <br>• Datapack Developer</br> <br>• Pixel Artist</br>|
+
 
 ## Affiliations
 ### Groups
@@ -19,20 +20,18 @@
 ### People
 |Minecraft Users|
 |:-:|
-|[DaFrog](https://twitter.com/ordinaryishs?lang=en) 
+|[![DaFrog](https://i.imgur.com/Fk0lreG.png "DaBritishFrog")](https://twitter.com/ordinaryishs?lang=en) [![M1n1M0th](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![MinhEragon]()](https://legacy.curseforge.com/members/minheragon/projects) 
 
 
 
-[Nieadni](https://legacy.curseforge.com/members/nieadni/projects) 
-[Raptor01](https://twitter.com/TheMagicTower01) 
-[M1n1M0th](https://www.planetminecraft.com/member/m1n1m0th/) 
-[Troobles](https://www.planetminecraft.com/member/troobles) 
-[MinhEragon](https://legacy.curseforge.com/members/minheragon/projects) 
-[Professor](https://legacy.curseforge.com/members/professorakachris/projects)|
-[Thega](https://www.planetminecraft.com/member/thegayerest)
+[![Nieadni]()](https://legacy.curseforge.com/members/nieadni/projects) 
+[![Raptor01]()](https://twitter.com/TheMagicTower01) 
+[![Troobles]()](https://www.planetminecraft.com/member/troobles) 
+[![Professor]()](https://legacy.curseforge.com/members/professorakachris/projects)|
+[![Thega]()](https://www.planetminecraft.com/member/thegayerest)
 
 
 ### Projects
-|Name|Tyoe|Role|Project Status|
+|Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
 | | | |
