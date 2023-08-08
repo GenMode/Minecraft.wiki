@@ -3,8 +3,9 @@
 | **GenMode** |
 |:-|
 |![](https://i.imgur.com/MZwQsv3.png)|
-|**Name:** Gen <br>**Age:** 24yo</br> <br>**Nationality:** United States</br>|
-|**Professions:** <br>• Datapack Developer</br> <br>• Pixel Artist</br>|
+|**Name:** Gen|
+|**Age:** 24yo <br>**Nationality:** United States</br> <br></br> <br>**Languages:**</br> <br>• English</br> <br>• Spanish</br> <br></br> <br>**Professions:**</br> <br>• Datapack Developer</br> <br>• Pixel Artist</br>|
+
 
 
 ## Affiliations
@@ -25,4 +26,6 @@
 ### Projects
 |Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
-|Eldaria|Server|Developer|
+|Eldaria|Server|Developer|Cancelled|
+|Shatterfalls|Server|Consultant, ~Developer~|Active|
+|[Tensura Mod - TTIGRIAS|Mod](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Item Designer, Translator (Spanish)|Active|
