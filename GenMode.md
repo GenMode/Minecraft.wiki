@@ -20,18 +20,9 @@
 ### People
 |Minecraft Users|
 |:-:|
-|[![DaFrog](https://i.imgur.com/Fk0lreG.png "DaBritishFrog")](https://twitter.com/ordinaryishs?lang=en) [![M1n1M0th](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![MinhEragon]()](https://legacy.curseforge.com/members/minheragon/projects) 
-
-
-
-[![Nieadni]()](https://legacy.curseforge.com/members/nieadni/projects) 
-[![Raptor01]()](https://twitter.com/TheMagicTower01) 
-[![Troobles]()](https://www.planetminecraft.com/member/troobles) 
-[![Professor]()](https://legacy.curseforge.com/members/professorakachris/projects)|
-[![Thega]()](https://www.planetminecraft.com/member/thegayerest)
-
+[![M1n1M0th](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![MinhEragon](https://i.imgur.com/qTkeefj.png "MinhEragon")](https://legacy.curseforge.com/members/minheragon/projects) [![Nieadni](https://i.imgur.com/orXdFZ8.png "Nieadni")](https://legacy.curseforge.com/members/nieadni/projects) [![Raptor002]( "Raptor002")](https://twitter.com/TheMagicTower01) [![Troobles](https://i.imgur.com/XGCdgbU.png "Troobles")](https://www.planetminecraft.com/member/troobles) 
 
 ### Projects
 |Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
-| | | |
+|Eldaria|Server|Developer|
