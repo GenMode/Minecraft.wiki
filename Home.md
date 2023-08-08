@@ -26,6 +26,7 @@ Hello! I used to make resourcepacks for friends and then later datapacks to rele
 |[Eldaria](https://twitter.com/TheMagicTower01)|Server|Developer|Cancelled|
 |Shatterfalls|Server|Consultant, ~Developer~|Active|
 |[Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Mod|Item Designer, Translator (Spanish)|Active|
+|[Unordinary Basics](https://www.curseforge.com/minecraft/mc-mods/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
 
 <br></br>
 ## DATAPACKS
