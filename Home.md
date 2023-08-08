@@ -1,7 +1,3 @@
-
-<p align="center"><strong>Welcome to the Gen's Datapack wiki!</strong></p>
-
-***
 ## ABOUT
 | **GenMode** |
 |:-|
