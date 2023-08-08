@@ -2,7 +2,7 @@
 <p align="center"><strong>Welcome to the Gen's Datapack wiki!</strong></p>
 
 ***
-## WELCOME
+## ABOUT
 | **GenMode** |
 |:-|
 |![](https://i.imgur.com/MZwQsv3.png)|
