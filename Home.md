@@ -1,4 +1,4 @@
-## ABOUT
+## Welcome
 | **GenMode** |
 |:-|
 |![](https://i.imgur.com/MZwQsv3.png)|
