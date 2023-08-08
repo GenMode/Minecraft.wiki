@@ -26,7 +26,7 @@
 ### Projects
 |Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
-|[Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610)|Mod|Item Designer|Active|
+|[Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610)|Mod|Item Designer|Beta|
 |[Eldaria](https://twitter.com/TheMagicTower01)|Server|Developer|Cancelled|
 |Shatterfalls|Server|Consultant, ~Developer~|Active|
 |[Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Mod|Item Designer, Translator (Spanish)|Active|
