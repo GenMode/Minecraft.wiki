@@ -15,7 +15,7 @@ These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as th
 <details>
 <summary> How to set a GUI </summary>
 
-[Click here for video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
+[Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 
 First you want a Barrel placed down with a Marker in the same location. You can fill the Barrel with items and then run the following command (as and at the marker) to initialize it: 
 
@@ -80,3 +80,8 @@ Set to return items when GUI is closed:
 
     /data modify entity @s data.GUI[{page:<1-9>}.ReturnItems set value 1b
 </details>
+
+### Entities
+
+#### Block Entities
+Minecraft blocks can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
