@@ -90,6 +90,7 @@ Set to return items when GUI is closed:
 
 <details>
 <summary> [Info] </summary><blockquote>
+
 Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
 
 <details>
