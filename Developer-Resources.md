@@ -11,5 +11,3 @@ This datapack was made when I realized a lot of my API's features should be more
 
 ### Custom GUI
 Custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the Data. The result is items that cannot be moved or taken by the player. 
-
-    testing testing
