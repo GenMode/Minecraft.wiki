@@ -9,9 +9,8 @@ This datapack was made when I realized a lot of my API's features should be more
 <br></br>
 <br></br>
 <br></br>
-## Features
 
-### Custom GUI `(1.17+)` `[Coming v0.2]`
+## Custom GUI `(1.17+)` `[Coming v0.2]`
 These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the data. The result is [items](https://minecraft.fandom.com/wiki/Item) that cannot be moved or taken by players, perfect for custom features. 
 
 <details>
@@ -28,7 +27,7 @@ From there on you can keep setting up to 9 GUIs, to switch between them just run
 <br>**WARNING:** If the Marker is killed and the storage function is on there may be loss of items. To prevent this make sure to run the following command to make it drop its (non-GUI) inventory</br>
 
 <br></br>
-#### Setting GUIs through `/data` command:
+### Setting GUIs through `/data` command:
 Adding items then running scores is easy enough, but some projects require you to have the GUI ready the moment the Marker is loaded in. Thankfully you can modify the data using the `/data modify` command
 
 
@@ -84,9 +83,9 @@ Set to return items when GUI is closed:
 </details>
 
 <br></br>
-### Entities
+## Entities
 
-#### Block Entities `(1.17+)` `[Coming v0.2]`
+### Block Entities `(1.17+)` `[Coming v0.2]`
 
 <details>
 <summary> [Info] </summary><blockquote>
@@ -103,7 +102,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 </details>
 </details>
 
-#### Custom Mob Support
+### Custom Mob Support
 
 <details>
 <summary> [Info] </summary><blockquote>
