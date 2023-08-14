@@ -6,4 +6,10 @@
 This datapack was made when I realized a lot of my API's features should be more accessible to the public. Minecraft heavily lacks tools for developers and with this I hope that issue will be at the very least lessened.
 
 <br></br>
+
 ## Features
+
+### Custom GUI
+Custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the Data. The result is items that cannot be moved or taken by the player. 
+
+    testing testing
