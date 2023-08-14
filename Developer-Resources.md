@@ -3,23 +3,24 @@
 |:-:|
 |![](https://i.imgur.com/YIka8UK.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources/versions)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br>|
 
-This datapack was made when I realized a lot of my API's features should be more accessible to the public. Minecraft heavily lacks tools for developers and with this I hope that issue will be at the very least lessened.
+This datapack was made when I realized a lot of my API's features should be more accessible to the public. [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) severely lacks tools for developers and with this I hope that issue will be at the very least lessened.
 
 <br></br>
-
+<br></br>
+<br></br>
 ## Features
 
-### Custom GUI (Version 1.17+) [Coming v0.2]
-These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the data. The result is items that cannot be moved or taken by players, perfect for custom features. 
+### Custom GUI `(1.17+)` `[Coming v0.2]`
+These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the data. The result is [items](https://minecraft.fandom.com/wiki/Item) that cannot be moved or taken by players, perfect for custom features. 
 
 <details>
-<summary> How to set a GUI </summary>
+<summary> How to set a GUI </summary><blockquote>
 
-[Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
+- [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 
 First you want a Barrel placed down with a Marker in the same location. You can fill the Barrel with items and then run the following command (as and at the marker) to initialize it: 
 
-    /scoreboard players @s set dev.GUI -1
+    /scoreboard players <target entity> set dev.GUI -1
 
 From there on you can keep setting up to 9 GUIs, to switch between them just run the same command again but instead set it from 1-9 corresponding with which page is saved. You can also set it to 0 for an `"Editing..."` page to modify new GUIs to add
 
@@ -32,27 +33,27 @@ Adding items then running scores is easy enough, but some projects require you t
 
 **REQUIRED:** Modify GUI items:
 
-    /data modify entity @s data.GUI[{page:<1-9>}].Items set value [{...}]
+    /data modify entity <target entity> data.GUI[{page:<1-9>}].Items set value [{...}]
 - Example: `{Slot:15b,id:"minecraft:stone",Count:48b,tag:{data:{GUI:"button"}}}`
 
 
 **REQUIRED:** Modify `ItemCount` (must match number of GUI items in the page):
 
-    /data modify entity @s data.GUI[{page:<1-9>}.ItemCount set value ...
+    /data modify entity <target entity> data.GUI[{page:<1-9>}.ItemCount set value ...
 
 **REQUIRED:** Set page (also identifies the Marker as a GUI):
 
-    /scoreboard players set @s dev.GUI <1-9>
+    /scoreboard players set <target entity> dev.GUI <1-9>
 </details>
 
 <details>
-<summary> What are "buttons"? </summary>
+<summary> What are "buttons"? </summary><blockquote>
 
 When an item with the nbt `"{tag:{data:{GUI:button}}}"` is in the GUI this will be counted as a button. As with all GUI items it cannot be grabbed but when clicked the Marker entity will gain a score on the objective `dev.GUIbutton` corresponding to the button's slot number so as to be detected for interactive purposes.
 </details>
 
 <details>
-<summary> Other things you can do with GUIs </summary>
+<summary> Other things you can do with GUIs </summary><blockquote>
 
 There are various commands you can run to change how the GUI is interacted with
 
@@ -63,25 +64,92 @@ There are various commands you can run to change how the GUI is interacted with
 
     /function dev:run/blocks/containers/gui/pages/set_as_home/page_<1-9>
 
-    /data modify entity @s data.GUI[{page:<1-9>}.DefaultHome set value 1b
+    /data modify entity <target entity> data.GUI[{page:<1-9>}.DefaultHome set value 1b
  Set page to keep items when switched:
 
     /function dev:run/blocks/containers/gui/pages/set_as_storage/page_<1-9>
 
-    /data modify entity @s data.GUI[{page:<1-9>}].StoreItems set value 1b 
+    /data modify entity <target entity> data.GUI[{page:<1-9>}].StoreItems set value 1b 
 Set to add temporary nbt to items under `{tag:{data:{OreDict:[...]}}}` to aid detection:
 
     /function dev:run/blocks/containers/gui/pages/set_to_convert_nbt/page_<1-9>
 
-    /data modify entity @s data.GUI[{page:<1-9>}].ConvertData set value 1b
+    /data modify entity <target entity> data.GUI[{page:<1-9>}].ConvertData set value 1b
 Set to return items when GUI is closed:
 
     /function dev:run/blocks/containers/gui/pages/set_to_return_items/page_<1-9>
 
-    /data modify entity @s data.GUI[{page:<1-9>}.ReturnItems set value 1b
+    /data modify entity <target entity> data.GUI[{page:<1-9>}.ReturnItems set value 1b
 </details>
 
+<br></br>
 ### Entities
 
-#### Block Entities
-Minecraft blocks can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
+#### Block Entities `(1.17+)` `[Coming v0.2]`
+
+<details>
+<summary> [Info] </summary><blockquote>
+Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
+
+<details>
+<summary> List </summary>
+
+- [Campfires](https://minecraft.fandom.com/wiki/Campfire)
+- [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron) 
+- [Furnaces](https://minecraft.fandom.com/wiki/Furnace)
+- [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table)
+</details>
+</details>
+
+#### Custom Mob Support
+
+<details>
+<summary> [Info] </summary><blockquote>
+
+<details>
+<summary> Creating a Custom Mob </summary>
+
+In order to make a custom mob you need a base [Mob](https://minecraft.fandom.com/wiki/Mob) and an [Armor Stand](https://minecraft.fandom.com/wiki/Armor_Stand). Both being invisible is preferable but not required. You must then give them both matching [scores](https://minecraft.fandom.com/wiki/Scoreboard) on the [objectives](https://minecraft.fandom.com/wiki/Scoreboard#Objectives) `dev.MobUUID` (for the base mob) and `dev.MobUUID2` (for the armor stand). This will teleport and rotate the Armor Stand to the Mob's location as well as allow it to change models based off of data. The armor stand will also die if the Mob no longer exists 
+</details>
+
+<details>
+<summary> How to prevent scoreboard UUID conflicts </summary>
+
+
+Sometimes when adding a scoreboard UUID it's hard to make sure it doesn't conflict with another mob. To bypass that I personally like to use the following command in my datapacks
+
+    /execute store result score <target entity> <objective> run scoreboard players add $CountUp dev.Settings 1
+What this does is add up to a dummy score each time its run then copies it to the targeted entity. Using this I've had little concern for conflicting IDs as it'll keep going up until it reaches the scoreboard max limit. 
+</details>
+
+<details>
+<summary> Setting up entity models </summary>
+
+As with most custom mobs they're based on having an item with a model applied through [CustomModelData](https://mcmodels.net/how-to-tutorials/resource-pack-tutorials/what-is-custommodeldata-2/) on the armor stand. This datapack works the same way, but it also provides an ability to automatically switch between states. It does this by reading stored data on an item in an armor stand's head. The following will list the OPTIONAL states and the corresponding data to modify
+
+Death Animations:
+
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:1b, id:"...", CustomModelData:...}
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:2b, id:"...", CustomModelData:...}
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:3b, id:"...", CustomModelData:...}
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:4b, id:"...", CustomModelData:...}
+Hurt Model:
+
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.hurt set value {id:"...", CustomModelData:...}
+Sitting Model:
+
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.sitting set value {id:"...", CustomModelData:...}
+Standing Model:
+
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.standing set value {id:"...", CustomModelData:...}
+Walking Model:
+
+    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.walking set value {id:"...", CustomModelData:...}
+</details>
+
+<details>
+<summary> Misc features </summary>
+
+- If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
+</details>
+</details>
