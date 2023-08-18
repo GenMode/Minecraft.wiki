@@ -17,7 +17,7 @@
 #### People
 |Minecraft Users|
 |:-:|
-[![M1n1M0th](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![MinhEragon](https://i.imgur.com/qTkeefj.png "MinhEragon")](https://legacy.curseforge.com/members/minheragon/projects) [![Nieadni](https://i.imgur.com/orXdFZ8.png "Nieadni")](https://legacy.curseforge.com/members/nieadni/projects) [![Raptor002](https://i.imgur.com/AXiZ1om.png "Raptor002")](https://twitter.com/TheMagicTower01) [![Troobles](https://i.imgur.com/XGCdgbU.png "Troobles")](https://www.planetminecraft.com/member/troobles) 
+[![M1n1M0th](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![MinhEragon](https://i.imgur.com/qTkeefj.png "MinhEragon")](https://legacy.curseforge.com/members/minheragon/projects) [![Nieadni](https://i.imgur.com/VlfEucH.png "Nieadni")](https://legacy.curseforge.com/members/nieadni/projects) [![Raptor002](https://i.imgur.com/AXiZ1om.png "Raptor002")](https://twitter.com/TheMagicTower01) [![Troobles](https://i.imgur.com/XGCdgbU.png "Troobles")](https://www.planetminecraft.com/member/troobles) 
 #### Projects
 |Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
