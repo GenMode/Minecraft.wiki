@@ -155,10 +155,6 @@ Walking Model:
 
 <br></br>
 ## Functions
-These commands are run manually to produce results
-<details>
-<summary> List </summary><blockquote>
-
 Array: `[Coming v0.2]`
 
 <details>
@@ -168,6 +164,7 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
 
     /function dev:run/commands/array/remove
 </details>
+
 (Run as item) Set `CustomName` to item's `display` Name: `[Coming v0.2]`
 
     /function dev:run/commands/copy_name_to_customname
@@ -205,9 +202,11 @@ Remove:
 
     /function dev:run/commands/remove/item
 </details>
-</details>
+
 
 <br></br>
 ## Item Modifiers `(1.17+)`
 Item [modifiers](https://minecraft.fandom.com/wiki/Item_modifier) can be applied through the `/item` command
+
+
 
