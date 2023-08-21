@@ -155,10 +155,19 @@ Walking Model:
 
 <br></br>
 ## Functions
+These commands are run manually to produce results
+<details>
+<summary> List </summary><blockquote>
+
+Array: `[Coming v0.2]`
 
 <details>
 <summary> List </summary><blockquote>
 
+Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`)
+
+    /function dev:run/commands/array/remove
+</details>
 (Run as item) Set `CustomName` to item's `display` Name: `[Coming v0.2]`
 
     /function dev:run/commands/copy_name_to_customname
@@ -171,16 +180,34 @@ Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selecte
 (Run as item) Stop moving item at selected location:
 
     /function dev:run/commands/item_stop
-(Run as entity/item):
-<br>• Entity: Removes entity without smoke particle:</br>
-<br>• Item: Removes 1 from item's `Count`:</br>
-
-    /function dev:run/commands/remove/entity
-    /function dev:run/commands/remove/item
 (Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
 
     /function dev:run/commands/tag_thrower
+Tellraw:
+
+<details>
+<summary> List </summary><blockquote>
+
 Wipe chat clean of messages:
 
     /function dev:run/commands/tellraw/clear
 </details>
+
+Remove:
+<details>
+<summary> List </summary><blockquote>
+
+(Run as entity) Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles):
+
+    /function dev:run/commands/remove/entity
+
+(Run as item) Removes 1 from an item's `Count`:
+
+    /function dev:run/commands/remove/item
+</details>
+</details>
+
+<br></br>
+## Item Modifiers `(1.17+)`
+Item [modifiers](https://minecraft.fandom.com/wiki/Item_modifier) can be applied through the `/item` command
+
