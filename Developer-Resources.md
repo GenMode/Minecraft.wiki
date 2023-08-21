@@ -91,7 +91,7 @@ Set to return items when GUI is closed:
 Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
 
 <details>
-<summary> List </summary>
+<summary> [List] </summary>
 
 - [Campfires](https://minecraft.fandom.com/wiki/Campfire)
 - [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron) 
@@ -158,7 +158,7 @@ Walking Model:
 Array: `[Coming v0.2]`
 
 <details>
-<summary> List </summary><blockquote>
+<summary> [List] </summary><blockquote>
 
 Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`)
 
@@ -183,7 +183,7 @@ Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selecte
 Tellraw:
 
 <details>
-<summary> List </summary><blockquote>
+<summary> [List] </summary><blockquote>
 
 Wipe chat clean of messages:
 
@@ -192,7 +192,7 @@ Wipe chat clean of messages:
 
 Remove:
 <details>
-<summary> List </summary><blockquote>
+<summary> [List] </summary><blockquote>
 
 (Run as entity) Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles):
 
@@ -205,8 +205,30 @@ Remove:
 
 
 <br></br>
-## Item Modifiers `(1.17+)`
-Item [modifiers](https://minecraft.fandom.com/wiki/Item_modifier) can be applied through the `/item` command
+## Items 
 
+### Modifiers `(1.17+)`
 
+<details>
+<summary> [List] </summary><blockquote>
 
+Set item `Count`:
+
+    dev:set_count/add_1
+    dev:set_count/remove_1
+    dev:set_count/set_64
+Set item `Damage`:
+
+    dev:set_damage/add/...
+    dev:set_damage/remove/...
+Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors:
+
+    dev:set_nbt/display/color/...
+</details>
+
+### NBT Tags
+
+<details>
+<summary> [List] </summary><blockquote>
+
+</details>
