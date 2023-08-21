@@ -222,7 +222,7 @@ Set item `Damage`:
 
     dev:set_damage/add/...
     dev:set_damage/remove/...
-Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors:
+Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors: `[Coming v0.2]`
 
     dev:set_nbt/display/color/...
 </details>
@@ -232,4 +232,54 @@ Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors:
 <details>
 <summary> [List] </summary><blockquote>
 
+Custom hat support: `1.17+` `Coming v0.2`
+
+    {data:{CustomHatData:{HatOff:{id:"minecraft:...", CustomModeldata:...}}}}
+    {data:{CustomHatData:{HatOn:{id:"minecraft:...", CustomModeldata:...}}}}
+Custom durability : `1.17+`
+
+    {data:{Durability:{Dbt:..., Dmg:...}}}
+Applied effects for custom foods:
+<details>
+<summary> [Preset List] </summary>
+
+- "minecraft:chicken"
+- "minecraft:enchanted_golden_apple"
+- "minecraft:golden_apple"
+- "minecraft:honey_bottle"
+- "minecraft:milk_bucket"
+- "minecraft:poisonous_potato"
+- "minecraft:pufferfish"
+- "minecraft:rotten_flesh"
+- "minecraft:spider_eye"
 </details>
+
+    {data:{Effects:[{id:"dev:preset", item:"..."}]}}
+    {data:{Effects:[{id:"minecraft:saturation", lvl: <1 to 255>}]}}
+Custom enchantment support: (only for display) `1.17+`
+
+    {data:{Enchantments:[{id:"...", lvl:..., Name:'{"...":"..."}'}]}}
+Fireproofing: (turns into netherite scrap, then returns to normal in your inventory) `1.17+`
+
+    {data:{Fireproof:1b}}
+    {data:{FireCMD:...}}
+Prevent entities from wearing item: `Coming v0.2`
+
+    {data:{PreventWearing:1b}}
+Specify item to be returned when consumed:
+<details>
+<summary> [List] </summary><blockquote>
+
+- "minecraft:bowl"
+- "minecraft:bucket"
+- "mineraft:glass_bottle"
+- "minecraft:stick"
+</details>
+
+    {data:{ReturnItem:"..."}}
+If item's `display` name matches this value it will not show up when placed in an item frame: `1.17+`
+
+    {display:{OriginalName:'{"...":"..."}'}}
+
+</details>
+
