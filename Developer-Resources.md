@@ -1,5 +1,5 @@
 # Developer Resources 1.20 v0.1
-*This wiki is currently a work in progress, more is to be added soon!*
+*This article is currently a stub, more will be added eventually.*
 |Dev Resources|
 |:-:|
 |![](https://i.imgur.com/YIka8UK.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16), [1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17), [1.18](https://minecraft.fandom.com/wiki/Java_Edition_1.18), [1.19](https://minecraft.fandom.com/wiki/Java_Edition_1.19), [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources/versions)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br>|
@@ -151,4 +151,34 @@ Walking Model:
 
 - If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
 </details>
+</details>
+
+<br></br>
+## Functions
+
+<details>
+<summary> List </summary><blockquote>
+
+#### (Run as item) set CustomName to item's display Name: `[Coming v0.2]`
+
+    /function dev:run/commands/copy_name_to_customname
+#### Disable hoppers connected to selected location:
+
+    /function dev:run/commands/disable_connected_hoppers
+#### (Include in code) disable feedback text from function:
+
+    /function dev:run/commands/feedback_null 
+#### (Run as item) stop moving item at selected location:
+
+    /function dev:run/commands/item_stop
+#### (Run as entity) kill entity without drops & smoke: | (Run as item) remove 1 from an item's Count: 
+
+    /function dev:run/commands/remove/entity
+    /function dev:run/commands/remove/item
+#### (Run as entity/item) tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
+
+    /function dev:run/commands/tag_thrower
+#### Wipe chat clean of messages:
+
+    /function dev:run/commands/tellraw/clear
 </details>
