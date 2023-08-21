@@ -159,23 +159,25 @@ Walking Model:
 <details>
 <summary> List </summary><blockquote>
 
-(Run as item) set CustomName to item's display Name: `[Coming v0.2]`
+(Run as item) Set `CustomName` to item's `display` Name: `[Coming v0.2]`
 
     /function dev:run/commands/copy_name_to_customname
-Disable hoppers connected to selected location:
+Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
-(Include in code) disable feedback text from function:
+(Include in code) Disable feedback text from function:
 
     /function dev:run/commands/feedback_null 
-(Run as item) stop moving item at selected location:
+(Run as item) Stop moving item at selected location:
 
     /function dev:run/commands/item_stop
-(Run as entity) kill entity without drops & smoke: | (Run as item) remove 1 from an item's Count: 
+(Run as entity/item):
+<br>• Entity: Removes entity without smoke particle:</br>
+<br>• Item: Removes 1 from item's `Count`:</br>
 
     /function dev:run/commands/remove/entity
     /function dev:run/commands/remove/item
-(Run as entity/item) tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
+(Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
 
     /function dev:run/commands/tag_thrower
 Wipe chat clean of messages:
