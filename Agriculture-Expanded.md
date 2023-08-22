@@ -1,1 +1,1 @@
-*This article is currently a stub, more will be added periodically.*
+*This article is currently a stub, more will be added over a period of time.*
