@@ -1,4 +1,4 @@
-# Developer Resources 1.20 v0.1
+# About
 *This article is currently a stub, more will be added over a period of time.*
 |Dev Resources|
 |:-:|
