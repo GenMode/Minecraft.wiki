@@ -291,11 +291,10 @@ Specify item to be returned when consumed:
 If item's `display` name matches this value it will not show up when placed in an item frame: `1.17+`
 
     {display:{OriginalName:'{"...":"..."}'}}
-
 </details>
 
 <br></br>
-## Loot Tables `Coming v0.2`
+## Loot Tables `[Coming v0.2]`
 
 <details>
 <summary> [List] </summary><blockquote>
@@ -304,6 +303,22 @@ Output a number, but no item: (used in conjunction with `/execute store`
 
     dev:random_chance/0_to_# (# = 1 to 10)
     dev:random_chance/1_to_# (# = 2 to 10)
-
 </details>
     
+<br></br>
+## Objectives
+
+<details>
+<summary> [List] </summary><blockquote>
+
+Set entity's light level based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[Coming v0.2]`
+
+    /scoreboard players set @e[#TARGET] dev.DsplyLight -1
+Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player
+
+    /scoreboard players set @e[#TARGET] dev.MaxHealth # (# = 1 to 40)
+    /function dev:run/entities/player/attributes/max_health/recalculate (update health)
+Set a light block where the entity is standing: (light level depends on the score) `1.17+`
+
+    /scoreboard players set @e[#TARGET] dev.SetLight #
+</details>
