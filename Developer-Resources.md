@@ -263,6 +263,9 @@ Fireproofing: (turns into netherite scrap, then returns to normal in your invent
 
     {data:{Fireproof:1b}}
     {data:{FireCMD:...}}
+Prevent item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel):
+
+    {data:{NoBurn:1b}}
 Prevent entities from wearing item: `Coming v0.2`
 
     {data:{PreventWearing:1b}}
