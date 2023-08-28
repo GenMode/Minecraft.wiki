@@ -318,7 +318,35 @@ Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) o
 
     /scoreboard players set @e[#TARGET] dev.MaxHealth # (# = 1 to 40)
     /function dev:run/entities/player/attributes/max_health/recalculate (update health)
-Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing: (light level depends on the score) `1.17+`
+Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing: (light level depends on the score) `(1.17+)`
 
     /scoreboard players set @e[#TARGET] dev.SetLight #
 </details>
+
+<br></br>
+## Predicates
+
+<details>
+<summary> [List] </summary><blockquote>
+
+Checks if entity has specified potion effect:
+
+    dev:entity_properties/effects/...
+Check the state an entity is in:
+
+    dev:entity_properties/flags/has_been_bred [Coming v0.2]
+    dev:entity_properties/flags/is_baby
+    dev:entity_properties/flags/is_dead
+    dev:entity_properties/flags/is_hurt
+    dev:entity_properties/flags/is_moving
+    dev:entity_properties/flags/is_riding
+    dev:entity_properties/flags/is_sitting
+    dev:entity_properties/flags/is_sneaking
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
+    dev:entity_properties/flags/
