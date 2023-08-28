@@ -342,11 +342,3 @@ Check the state an entity is in:
     dev:entity_properties/flags/is_riding
     dev:entity_properties/flags/is_sitting
     dev:entity_properties/flags/is_sneaking
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
-    dev:entity_properties/flags/
