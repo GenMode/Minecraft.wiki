@@ -163,7 +163,7 @@ Walking Model:
 <details>
 <summary> [List] </summary><blockquote>
 
-Cycle data in an array and output it to `storage dev:temp NBT.Output` (requires data in `storage dev:temp NBT.Array`)
+Cycle data in an array and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp NBT.Array`)
 
     /function dev:run/commands/array/cycle
 Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`)
