@@ -292,7 +292,7 @@ If item's `display` name matches this value it will not show up when placed in a
 </details>
 
 <br></br>
-## Functions
+## Loot Tables `Coming v0.2`
 
 ### Output a number, but no item: (used in conjunction with `/execute store`
 
