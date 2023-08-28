@@ -93,9 +93,11 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details>
 <summary> [List] </summary>
 
-- [Campfires](https://minecraft.fandom.com/wiki/Campfire)
+- [#Campfires](https://minecraft.fandom.com/wiki/Campfire)
 - [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron) 
-- [Furnaces](https://minecraft.fandom.com/wiki/Furnace)
+- [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) 
+- [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table)
+- [#Furnaces](https://minecraft.fandom.com/wiki/Furnace)
 - [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table)
 </details>
 </details>
@@ -161,6 +163,9 @@ Walking Model:
 <details>
 <summary> [List] </summary><blockquote>
 
+Cycle data in an array and output it to `storage dev:temp NBT.Output` (requires data in `storage dev:temp NBT.Array`)
+
+    /function dev:run/commands/array/cycle
 Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`)
 
     /function dev:run/commands/array/remove
