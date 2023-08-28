@@ -311,14 +311,14 @@ Output a number, but no item: (used in conjunction with `/execute store`
 <details>
 <summary> [List] </summary><blockquote>
 
-Set entity's light level based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[Coming v0.2]`
+Set entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[Coming v0.2]`
 
     /scoreboard players set @e[#TARGET] dev.DsplyLight -1
 Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player
 
     /scoreboard players set @e[#TARGET] dev.MaxHealth # (# = 1 to 40)
     /function dev:run/entities/player/attributes/max_health/recalculate (update health)
-Set a light block where the entity is standing: (light level depends on the score) `1.17+`
+Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing: (light level depends on the score) `1.17+`
 
     /scoreboard players set @e[#TARGET] dev.SetLight #
 </details>
