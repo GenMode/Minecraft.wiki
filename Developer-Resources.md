@@ -158,7 +158,10 @@ Walking Model:
 <br></br>
 ## Functions
 
-### Array: `[Coming v0.2]`
+<details>
+<summary> [List] </summary><blockquote>
+
+Array: `[Coming v0.2]`
 
 <details>
 <summary> [List] </summary><blockquote>
@@ -171,22 +174,22 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
     /function dev:run/commands/array/remove
 </details>
 
-### (Run as item) Set `CustomName` to item's `display` Name: `[Coming v0.2]`
+(Run as item) Set `CustomName` to item's `display` Name: `[Coming v0.2]`
 
     /function dev:run/commands/copy_name_to_customname
-### Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
+Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
 (Include in code) Disable feedback text from function:
 
     /function dev:run/commands/feedback_null 
-### (Run as item) Stop moving item at selected location:
+(Run as item) Stop moving item at selected location:
 
     /function dev:run/commands/item_stop
-### (Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
+(Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
 
     /function dev:run/commands/tag_thrower
-### Tellraw:
+Tellraw:
 
 <details>
 <summary> [List] </summary><blockquote>
@@ -196,7 +199,7 @@ Wipe chat clean of messages:
     /function dev:run/commands/tellraw/clear
 </details>
 
-### Remove:
+Remove:
 <details>
 <summary> [List] </summary><blockquote>
 
@@ -208,7 +211,7 @@ Wipe chat clean of messages:
 
     /function dev:run/commands/remove/item
 </details>
-
+</details>
 
 <br></br>
 ## Items 
@@ -294,9 +297,13 @@ If item's `display` name matches this value it will not show up when placed in a
 <br></br>
 ## Loot Tables `Coming v0.2`
 
-### Output a number, but no item: (used in conjunction with `/execute store`
+<details>
+<summary> [List] </summary><blockquote>
+
+Output a number, but no item: (used in conjunction with `/execute store`
 
     dev:random_chance/0_to_# (# = 1 to 10)
     dev:random_chance/1_to_# (# = 2 to 10)
 
+</details>
     
