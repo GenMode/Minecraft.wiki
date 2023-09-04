@@ -373,6 +373,10 @@ Outputs as true at specified variable: (# = 1 to 20)
 <br></br>
 <br></br>
 # Settings & Uninstall
+
+<details open>
+<summary> [Collapse] </summary>
+
 Settings Command:
 
     /function dev:settings
@@ -381,6 +385,7 @@ Settings Command:
 Uninstall Command:
 
     /function uninstall:developer_resources
+</details>
 
 <br></br>
 <br></br>
