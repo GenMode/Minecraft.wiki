@@ -349,7 +349,7 @@ Check the state an entity is in:
 <details>
 <summary> Location Check </summary><blockquote>
 
-Checks if block at location is lit:
+Checks if block at location is lit: `[Coming v0.2]`
 
     dev:location_check/is_lit
 Checks if location is in the void:
