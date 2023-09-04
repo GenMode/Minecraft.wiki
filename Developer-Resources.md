@@ -369,3 +369,18 @@ Outputs as true at specified variable: (# = 1 to 20)
 
     dev:random_chance/#_of_#
 </details>
+
+<br></br>
+<br></br>
+# Settings & Uninstall
+Settings Command:
+
+    /function dev:settings
+    /function settings:developer_resources [Coming v0.2]
+
+Uninstall Command:
+
+    /function uninstall:developer_resources
+<br></br>
+<br></br>
+<br></br>
