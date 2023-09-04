@@ -327,7 +327,7 @@ Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the ent
 ## Predicates
 
 <details>
-<summary> [List] </summary><blockquote>
+<summary> Entity Properties </summary><blockquote>
 
 Checks if entity has specified potion effect:
 
@@ -342,3 +342,28 @@ Check the state an entity is in:
     dev:entity_properties/flags/is_riding
     dev:entity_properties/flags/is_sitting
     dev:entity_properties/flags/is_sneaking
+</details>
+
+<details>
+<summary> Location Check </summary><blockquote>
+
+Checks if block at location is lit:
+
+    dev:location_check/is_lit
+Checks if location is in the void:
+
+    dev:location_check/in_void
+Checks light level: (# = 1 to 15)
+
+    dev:location_check/light/is_#
+    dev:location_check/light/max_#
+    dev:location_check/light/min_#
+</details>
+
+<details>
+<summary> Random Chance </summary><blockquote>
+
+Outputs as true at specified variable: (# = 1 to 20)
+
+    dev:random_chance/#_of_#
+</details>
