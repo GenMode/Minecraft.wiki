@@ -377,12 +377,12 @@ Outputs as true at specified variable: (# = 1 to 20)
 <details open>
 <summary> [Collapse] </summary>
 
-Settings Command:
+### Settings Command:
 
     /function dev:settings
     /function settings:developer_resources [Coming v0.2]
 
-Uninstall Command:
+### Uninstall Command:
 
     /function uninstall:developer_resources
 </details>
