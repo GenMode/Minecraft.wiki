@@ -9,8 +9,17 @@ This datapack was made when I realized a lot of my API's features should be more
 <br></br>
 <br></br>
 # Features
+## Customization Tools
+<details>
+<summary> Custom Enchantments (1.17+) </summary><blockquote>
+This doesn't make the enchantment function for you, but many actions like repairing in an anvil will clear an enchantment from the `Enchantments:[...]` tag. With this though it'll replace it as soon as it's cleared giving it a functional persistence, as well as be able to specify the name that shows up as well
 
-## Custom GUI `(1.17+)` `[Coming v0.2]`
+    {data:{Enchantments:[{id:"...", lvl:..., Name:'{"...":"..."}'}]}}
+</details>
+
+<details>
+<summary> Custom GUIs (1.17+) [Coming v0.2] </summary><blockquote>
+
 These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the data. The result is [items](https://minecraft.fandom.com/wiki/Item) that cannot be moved or taken by players, perfect for custom features. 
 
 <details>
@@ -81,33 +90,18 @@ Set to return items when GUI is closed:
 
     /data modify entity <target entity> data.GUI[{page:<1-9>}.ReturnItems set value 1b
 </details>
-
-<br></br>
-## Entities
-
-### Block Entities `(1.17+)` `[Coming v0.2]`
-
-<details>
-<summary> [Details] </summary><blockquote>
-
-Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
-
-<details>
-<summary> [List] </summary>
-
-- [#Campfires](https://minecraft.fandom.com/wiki/Campfire)
-- [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron) 
-- [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) 
-- [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table)
-- [#Furnaces](https://minecraft.fandom.com/wiki/Furnace)
-- [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table)
-</details>
 </details>
 
-### Custom Mob Support
+<details>
+<summary> Custom Hat Support (1.17+) [Coming v0.2] </summary><blockquote>
+Allows the ability to create an item that switches between two modes depending on where it is. When it is on your head its `id` and `CustomModelData` will match the details specified in the `HatOn` tag, when in your inventory they will match the `HatOff` tag instead. 
+
+    {data:{CustomHatData:{HatOff:{id:"minecraft:...", CustomModeldata:...}}}}
+    {data:{CustomHatData:{HatOn:{id:"minecraft:...", CustomModeldata:...}}}}
+</details>
 
 <details>
-<summary> [Details] </summary><blockquote>
+<summary> Custom Mob Support </summary><blockquote>
 
 <details>
 <summary> Creating a Custom Mob </summary>
@@ -156,6 +150,31 @@ Walking Model:
 - If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
 </details>
 </details>
+</details>
+
+<br></br>
+## Entities
+
+### Block Entities `(1.17+)` `[Coming v0.2]`
+
+<details>
+<summary> [Details] </summary><blockquote>
+
+Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
+
+<details>
+<summary> [List] </summary>
+
+- [#Campfires](https://minecraft.fandom.com/wiki/Campfire)
+- [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron) 
+- [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) 
+- [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table)
+- [#Furnaces](https://minecraft.fandom.com/wiki/Furnace)
+- [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table)
+</details>
+</details>
+
+
 
 <br></br>
 ## Functions
@@ -242,10 +261,6 @@ Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors: `[Coming 
 <details>
 <summary> [List] </summary><blockquote>
 
-Custom hat support: `1.17+` `Coming v0.2`
-
-    {data:{CustomHatData:{HatOff:{id:"minecraft:...", CustomModeldata:...}}}}
-    {data:{CustomHatData:{HatOn:{id:"minecraft:...", CustomModeldata:...}}}}
 Custom durability : `1.17+`
 
     {data:{Durability:{Dbt:..., Dmg:...}}}
@@ -266,9 +281,6 @@ Applied effects for custom foods:
 
     {data:{Effects:[{id:"dev:preset", item:"..."}]}}
     {data:{Effects:[{id:"minecraft:saturation", lvl: <1 to 255>}]}}
-Custom enchantment support: (only for display) `1.17+`
-
-    {data:{Enchantments:[{id:"...", lvl:..., Name:'{"...":"..."}'}]}}
 Fireproofing: (turns into netherite scrap, then returns to normal in your inventory) `1.17+`
 
     {data:{Fireproof:1b}}
