@@ -201,7 +201,7 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
 Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
-Set an item to drop at a specified location in a player (or entity)'s inventory:
+Set an item to drop at a specified location in a player (or entity)'s inventory: `(1.17+)` `[Coming v0.2]`
 
     /function dev:run/commands/drop_item/...
 (Include in code) Disable feedback text from function:
@@ -294,7 +294,7 @@ Set an item to drop when it enters a player's inventory
 Prevent item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel):
 
     {data:{no_burn:1b}}
-Prevent entities from wearing item: `Coming v0.2`
+Prevent entities from wearing item: `(1.17+)` `Coming v0.2`
 
     {data:{no_equip:1b}}
 Specify item to be returned when consumed:
