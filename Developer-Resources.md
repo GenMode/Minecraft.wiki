@@ -201,6 +201,9 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
 Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
+Set an item to drop at a specified location in a player (or entity)'s inventory:
+
+    /function dev:run/commands/drop_item/...
 (Include in code) Disable feedback text from function:
 
     /function dev:run/commands/feedback_null 
@@ -285,12 +288,15 @@ Fireproofing: (turns into netherite scrap, then returns to normal in your invent
 
     {data:{Fireproof:1b}}
     {data:{FireCMD:...}}
+Set an item to drop when it enters a player's inventory
+
+        {data:{inv_drop:1b}}
 Prevent item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel):
 
-    {data:{NoBurn:1b}}
+    {data:{no_burn:1b}}
 Prevent entities from wearing item: `Coming v0.2`
 
-    {data:{PreventWearing:1b}}
+    {data:{no_equip:1b}}
 Specify item to be returned when consumed:
 <details>
 <summary> [List] </summary><blockquote>
@@ -327,7 +333,7 @@ Output a number, but no item: (used in conjunction with `/execute store`
 
 Set entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[Coming v0.2]`
 
-    /scoreboard players set @e[#TARGET] dev.DsplyLight -1
+    /scoreboard players set @e[#TARGET] dev.DsplLight -1
 Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player
 
     /scoreboard players set @e[#TARGET] dev.MaxHealth # (# = 1 to 40)
@@ -343,6 +349,9 @@ Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the ent
 <details>
 <summary> Entity Properties </summary><blockquote>
 
+Checks if entity has a specified attribute:
+
+    dev:entity_properties/attributes/...
 Checks if entity has specified potion effect:
 
     dev:entity_properties/effects/...
