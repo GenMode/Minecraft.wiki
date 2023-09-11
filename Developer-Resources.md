@@ -93,7 +93,7 @@ Set to return items when GUI is closed:
 </details>
 
 <details>
-<summary> Custom Hat Support (1.17+) [Coming v0.2] </summary><blockquote>
+<summary> Custom Hats (1.17+) [Coming v0.2] </summary><blockquote>
 Allows the ability to create an item that switches between two modes depending on where it is. When it is on your head its `id` and `CustomModelData` will match the details specified in the `HatOn` tag, when in your inventory they will match the `HatOff` tag instead. 
 
     {data:{CustomHatData:{HatOff:{id:"minecraft:...", CustomModeldata:...}}}}
@@ -101,7 +101,7 @@ Allows the ability to create an item that switches between two modes depending o
 </details>
 
 <details>
-<summary> Custom Mob Support </summary><blockquote>
+<summary> Custom Mobs </summary><blockquote>
 
 <details>
 <summary> Creating a Custom Mob </summary>
