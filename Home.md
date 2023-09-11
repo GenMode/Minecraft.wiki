@@ -6,6 +6,7 @@
 *"Hello! I used to make resourcepacks for friends and then later datapacks to release to the public. With my additions to minecraft I aim to bring consistency to Minecraft as well as improve what features are already there. I hope you enjoy them!" - Gen*
 
 <br></br>
+<br></br>
 ## AFFILIATIONS
 #### Groups
 | Name | Role | Group Status|
@@ -28,6 +29,7 @@
 |[Unordinary Basics](https://www.curseforge.com/minecraft/mc-mods/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
 
 <br></br>
+<br></br>
 ## DATAPACKS & RESOURCEPACKS
 |MC Versions|Active Packs|Discontinued Packs|
 |:-:|:-:|:-:|
@@ -38,5 +40,7 @@
 |1.16| [![](https://i.imgur.com/KvNSPhm.png "Crafting Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/) [![](https://i.imgur.com/3Fb8NMv.png "Developer Resources (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Developer-Resources) [![](https://i.imgur.com/tVVNHEb.png "Dye Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-dyes/)  [![](https://i.imgur.com/u2zun47.png "Exclusive Crafting (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-exclusive-smelting/) [![](https://i.imgur.com/QBz3bZo.png "Flat Bedrock (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-flat-bedrock/) [![](https://i.imgur.com/noKtION.png "Gen API (PMC)")](https://www.planetminecraft.com/data-pack/gen-api/) [![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/5DgEAdi.png "Salvage Overhaul (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/) [![](https://i.imgur.com/KYdsB0c.png "Self Placing Objects (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-not-just-objects-datapack/) [![](https://i.imgur.com/79iPcsK.png "Sheep Painter (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-sheep-painter-datapack/)| [![](https://i.imgur.com/i7eprho.png "Ore Chunks (PMC)")](https://www.planetminecraft.com/data-pack/ore-chunks/) |
 |1.15| [![](https://i.imgur.com/KvNSPhm.png "Crafting Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/) [![](https://i.imgur.com/tVVNHEb.png "Dye Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-dyes/) [![](https://i.imgur.com/u2zun47.png "Exclusive Crafting (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-exclusive-smelting/) [![](https://i.imgur.com/QBz3bZo.png "Flat Bedrock (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-flat-bedrock/) [![](https://i.imgur.com/noKtION.png "Gen API (PMC)")](https://www.planetminecraft.com/data-pack/gen-api/) [![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/5DgEAdi.png "Salvage Overhaul (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/) [![](https://i.imgur.com/KYdsB0c.png "Self Placing Objects (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-not-just-objects-datapack/) [![](https://i.imgur.com/79iPcsK.png "Sheep Painter (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-sheep-painter-datapack/) | [![](https://i.imgur.com/i7eprho.png "Ore Chunks (PMC)")](https://www.planetminecraft.com/data-pack/ore-chunks/) |
 
+<br></br>
+<br></br>
 
 
