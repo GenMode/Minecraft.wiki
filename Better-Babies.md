@@ -6,6 +6,8 @@
 
 I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter because [Mojang](https://minecraft.fandom.com/wiki/Mojang_Studios) hasn't done it yet and needs to.
 
+<br></br>
+<br></br>
 # Features
 ## Entities
 *A list of babies that were modified*
@@ -14,3 +16,24 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 | Passive | [![](https://i.imgur.com/PoteLwC.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/4ahBb29.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/j62qfUZ.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/K595IOo.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/106MkOK.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/HxAdWBm.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
 | Neutral | [![](https://i.imgur.com/4I7WRrt.png "Bee")](https://minecraft.fandom.com/wiki/Bee) [![](https://i.imgur.com/93wqVN6.png "Goat")](https://minecraft.fandom.com/wiki/Goat) [![](https://i.imgur.com/PO3M69V.png "Llama")](https://minecraft.fandom.com/wiki/Llama) [![](https://i.imgur.com/Rx7inmG.png "Wolf")](https://minecraft.fandom.com/wiki/Wolf) |
 | Hostile | N/A |
+
+<br></br>
+<br></br>
+# History
+
+<details open>
+<summary> [Collapse] </summary>
+
+| Version ID | Release Date | Information |
+| :- | :- | :-: |
+|1.16v0.0| Jul-6th-2020 | Added baby [bees](https://minecraft.fandom.com/wiki/Bee), [chickens](https://minecraft.fandom.com/wiki/Chicken), [cows](https://minecraft.fandom.com/wiki/Cow), [pigs](https://minecraft.fandom.com/wiki/Pig), [sheeps](https://minecraft.fandom.com/wiki/Sheep) |
+|1.16v0.1| Feb-20th-2021 | Added moving and hurt animations to models |
+|1.16v0.2| Jul-17th-2021 | Added baby [llamas](https://minecraft.fandom.com/wiki/Llama) and trader llamas |
+|1.17v0.3| Jun-11th-2022 | Added baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
+|1.18v0.4| Jan-30th-2023 | Added baby [Goat](https://minecraft.fandom.com/wiki/Goat) and updated baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
+|1.19v0.5| Apr-10th-2023 | Added death animations, added baby [Sheep](https://minecraft.fandom.com/wiki/Sheep), fixed MANY bugs |
+|1.20v0.6| Jun-19th-2023 | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Developer-Resources), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
+</details>
+
+<br></br>
+<br></br>
