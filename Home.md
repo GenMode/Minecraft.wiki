@@ -8,29 +8,47 @@
 <br></br>
 <br></br>
 ## AFFILIATIONS
-#### Groups
+<details open>
+<summary> Groups </summary>
+
 | Name | Role | Group Status|
 |:-|:-|:-|
 |![](https://i.imgur.com/nod6f4H.png) [ManasMods](https://legacy.curseforge.com/members/manasmods/projects)|Item Designer|Active|
+|![](https://i.imgur.com/6dIbRk3.jpg) [New World](https://twitter.com/NewWorldMod)|Item Designer|Active|
 |![](https://i.imgur.com/tpRJ1V9.png) [Ordinaryish Studios](https://twitter.com/OrdinaryishS)|Item Designer|Active|
 |![](https://i.imgur.com/SOYQuAH.png) ShatterFalls|Consultant, ~Developer~|Active|
 |![](https://i.imgur.com/msocIsj.png) [The Magic Tower](https://twitter.com/TheMagicTower01)|~Developer~|Unknown|
-#### People
+</details>
+
+<details open>
+<summary> People </summary>
+
 |Minecraft Users|
 |:-:|
-[![M1n1M0th](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![MinhEragon](https://i.imgur.com/qTkeefj.png "MinhEragon")](https://legacy.curseforge.com/members/minheragon/projects) [![Nieadni](https://i.imgur.com/VlfEucH.png "Nieadni")](https://legacy.curseforge.com/members/nieadni/projects) [![Raptor002](https://i.imgur.com/AXiZ1om.png "Raptor002")](https://twitter.com/TheMagicTower01) [![Troobles](https://i.imgur.com/XGCdgbU.png "Troobles")](https://www.planetminecraft.com/member/troobles) 
-#### Projects
+[![](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![](https://i.imgur.com/qTkeefj.png "MinhEragon")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/8OXJryc.png "Mr Megaloceros")]() [![](https://i.imgur.com/VlfEucH.png "Nieadni")](https://legacy.curseforge.com/members/nieadni/projects) [![](https://i.imgur.com/AXiZ1om.png "Raptor002")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/XGCdgbU.png "Troobles")](https://www.planetminecraft.com/member/troobles) |
+</details>
+
+<details open>
+<summary> Projects </summary>
+
 |Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
 |[Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610)|Mod|Item Designer|Beta|
 |[Eldaria](https://twitter.com/TheMagicTower01)|Server|Developer|Cancelled|
+|[New World](https://twitter.com/NewWorldMod)|Mod|Item Designer|Unreleased|
 |Shatterfalls|Server|Consultant, ~Developer~|Active|
 |[Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Mod|Item Designer, Translator (Spanish)|Active|
-|[Unordinary Basics](https://www.curseforge.com/minecraft/mc-mods/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
+|Unnamed Legend of Zelda Mod|Mod|Translator (Spanish)|Unreleased|
+|Unnamed Terraria Datapack|Datapack|Developer|Unreleased|
+|[Unordinary Basics](https://modrinth.com/mod/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
+</details>
 
 <br></br>
 <br></br>
 ## DATAPACKS & RESOURCEPACKS
+<details open>
+<summary> [Collapse] </summary>
+
 |MC Versions|Active Packs|Discontinued Packs|
 |:-:|:-:|:-:|
 |1.20| [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded (Wiki)[WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/3Fb8NMv.png "Developer Resources (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Developer-Resources) [![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) | |
@@ -40,6 +58,7 @@
 |1.16| [![](https://i.imgur.com/KvNSPhm.png "Crafting Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/) [![](https://i.imgur.com/3Fb8NMv.png "Developer Resources (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Developer-Resources) [![](https://i.imgur.com/tVVNHEb.png "Dye Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-dyes/)  [![](https://i.imgur.com/u2zun47.png "Exclusive Crafting (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-exclusive-smelting/) [![](https://i.imgur.com/QBz3bZo.png "Flat Bedrock (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-flat-bedrock/) [![](https://i.imgur.com/noKtION.png "Gen API (PMC)")](https://www.planetminecraft.com/data-pack/gen-api/) [![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/5DgEAdi.png "Salvage Overhaul (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/) [![](https://i.imgur.com/KYdsB0c.png "Self Placing Objects (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-not-just-objects-datapack/) [![](https://i.imgur.com/79iPcsK.png "Sheep Painter (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-sheep-painter-datapack/)| [![](https://i.imgur.com/i7eprho.png "Ore Chunks (PMC)")](https://www.planetminecraft.com/data-pack/ore-chunks/) |
 |1.15| [![](https://i.imgur.com/KvNSPhm.png "Crafting Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/) [![](https://i.imgur.com/tVVNHEb.png "Dye Tweaks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-dyes/) [![](https://i.imgur.com/u2zun47.png "Exclusive Crafting (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-exclusive-smelting/) [![](https://i.imgur.com/QBz3bZo.png "Flat Bedrock (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-flat-bedrock/) [![](https://i.imgur.com/noKtION.png "Gen API (PMC)")](https://www.planetminecraft.com/data-pack/gen-api/) [![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/5DgEAdi.png "Salvage Overhaul (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/) [![](https://i.imgur.com/KYdsB0c.png "Self Placing Objects (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-not-just-objects-datapack/) [![](https://i.imgur.com/79iPcsK.png "Sheep Painter (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-sheep-painter-datapack/) | [![](https://i.imgur.com/i7eprho.png "Ore Chunks (PMC)")](https://www.planetminecraft.com/data-pack/ore-chunks/) |
 
+</details>
 <br></br>
 <br></br>
 
