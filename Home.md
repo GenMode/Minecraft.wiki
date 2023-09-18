@@ -18,6 +18,7 @@
 |![](https://i.imgur.com/tpRJ1V9.png) [Ordinaryish Studios](https://twitter.com/OrdinaryishS)|Item Designer|Active|
 |![](https://i.imgur.com/SOYQuAH.png) ShatterFalls|Consultant, ~Developer~|Active|
 |![](https://i.imgur.com/msocIsj.png) [The Magic Tower](https://twitter.com/TheMagicTower01)|~Developer~|Unknown|
+|![]() Unnamed Datapack Group|Developer|Active|
 </details>
 
 <details open>
