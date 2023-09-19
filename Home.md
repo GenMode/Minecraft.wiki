@@ -39,7 +39,7 @@
 |[New World](https://twitter.com/NewWorldMod)|Mod|Item Designer|Unreleased|
 |Shatterfalls|Server|Consultant, ~Developer~|Active|
 |[Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Mod|Item Designer, Translator (Spanish)|Active|
-|Unnamed Legend of Zelda Mod|Mod|Translator (Spanish)|Unreleased|
+|HyleaCraft|Mod|Translator (Spanish)|Unreleased|
 |Unnamed Terraria Datapack|Datapack|Developer|Unreleased|
 |[Unordinary Basics](https://modrinth.com/mod/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
 </details>
