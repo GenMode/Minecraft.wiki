@@ -40,7 +40,7 @@
 |Shatterfalls|Server|Consultant, ~Developer~|Active|
 |[Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Mod|Item Designer, Translator (Spanish)|Active|
 |HyleaCraft|Mod|Translator (Spanish)|Unreleased|
-|Unnamed Terraria Datapack|Datapack|Developer|Unreleased|
+|Unnamed Terraria Datapack|Datapack|Developer|Active|
 |[Unordinary Basics](https://modrinth.com/mod/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
 </details>
 
