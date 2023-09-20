@@ -14,7 +14,7 @@
 | Name | Role | Group Status|
 |:-|:-|:-|
 |![](https://i.imgur.com/nod6f4H.png) [ManasMods](https://legacy.curseforge.com/members/manasmods/projects)|Item Designer|Active|
-|![](https://i.imgur.com/6dIbRk3.jpg) [New World](https://twitter.com/NewWorldMod)|Item Designer|Active|
+|![](https://i.imgur.com/mDnsWYf.png) [Universal Modding Team](https://twitter.com/NewWorldMod)|Item Designer|Active|
 |![](https://i.imgur.com/tpRJ1V9.png) [Ordinaryish Studios](https://twitter.com/OrdinaryishS)|Item Designer|Active|
 |![](https://i.imgur.com/SOYQuAH.png) ShatterFalls|Consultant, ~Developer~|Active|
 |![](https://i.imgur.com/msocIsj.png) [The Magic Tower](https://twitter.com/TheMagicTower01)|~Developer~|Unknown|
