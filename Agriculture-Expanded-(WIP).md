@@ -110,7 +110,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 # Settings & Uninstall
 
 <details open>
-<summary> [Collapse] </summary>
+<summary> [Collapse] </summary><blockquote>
 
 **Settings Command:**
 
