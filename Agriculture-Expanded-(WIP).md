@@ -112,11 +112,11 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 <details open>
 <summary> [Collapse] </summary>
 
-### Settings Command:
+**Settings Command:**
 
     /function settings:agriculture_expanded
 
-### Uninstall Command:
+**Uninstall Command:**
 
     /function uninstall:agriculture_expanded
 </details>
