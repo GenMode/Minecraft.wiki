@@ -13,9 +13,51 @@ A lot of [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) features are u
 <details>
 <summary> Custom Genes </summary>
 
-test
+
 
 </details>
+
+<br></br>
+## Blocks
+<details>
+<summary> Crafter </summary>
+
+| Agrarian's Workbench |
+|:-:|
+| ![](https://i.imgur.com/8OXJryc.png) <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>Stackable: Yes (64)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>[Tool](https://minecraft.fandom.com/wiki/Tool):</br> <br>[![](https://i.imgur.com/5yubML9.png)](https://minecraft.fandom.com/wiki/Axe)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>[Transparent](https://minecraft.fandom.com/wiki/Opacity): No</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br> Flammable: Yes </br>|
+
+**Obtaining:**
+You get an Agrarian's Workbench by trowing a log item ontop of a crafting table. There are 10+ design versions based on which log you use. When breaking you can use any item, but an axe works fastest.
+</details>
+
+
+<br></br>
+## Entities
+<details>
+<summary> Genetics </summary>
+
+</details>
+
+<br></br>
+## Items
+<details>
+<summary> Fishing Rods </summary><blockquote>
+
+| Stone | Iron | Gold | Diamond | Netherite | Obsidian |
+| :-: | :-: | :-: | :-: | :-: |
+
+</details>
+
+<details>
+<summary> Manuals </summary><blockquote>
+
+Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks), manuals are used primarily for relevant information. They are activated on right-click and can be toggled on/off in the settings.
+
+| Angler's Manual | Botanist's Manual | Rancher's Manual|
+| :-: | :-: | :-: |
+| ![](https://i.imgur.com/9HWjQ5v.png) <br>Gives info about fishing loot. Has cycleable modes between "Fish", "Treasure" and "Junk". Can be used on the Crab Cages</br> | ![](https://i.imgur.com/p1zj5Ls.png) <br>TBA</br> | ![](https://i.imgur.com/6Y189s6.png)  <br>Displays the genetics of breedable mobs as well as important stats such as health, age, and mutation rate</br> |
+</details>
+
 
 
 <br></br>
