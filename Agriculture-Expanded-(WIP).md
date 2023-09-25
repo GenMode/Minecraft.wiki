@@ -72,7 +72,7 @@ A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed throug
 <details>
 <summary> Bait </summary><blockquote>
 
-Bait items are items that can be utilized to provide some options when catching fish. In [Fishing Cages](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks) bait is utilized to initiate loot drops while with [fishing rods](https://minecraft.fandom.com/wiki/Fishing_Rod) bait removes [Junk & Treasure](https://minecraft.fandom.com/wiki/Fishing#Junk_and_treasure0) loot drops as well as ups chances to catch larger fish
+These are items that can be utilized to provide some options when catching fish. In [Fishing Cages](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks) bait is utilized to initiate loot drops while with [fishing rods](https://minecraft.fandom.com/wiki/Fishing_Rod) bait removes [Junk & Treasure](https://minecraft.fandom.com/wiki/Fishing#Junk_and_treasure0) loot drops as well as ups chances to catch larger fish
 
 | List |
 | :-: |
