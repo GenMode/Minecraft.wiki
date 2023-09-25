@@ -16,7 +16,7 @@
 |![](https://i.imgur.com/nod6f4H.png) [ManasMods](https://legacy.curseforge.com/members/manasmods/projects)|Item Designer|Active|
 |![](https://i.imgur.com/mDnsWYf.png) [Universal Modding Team](https://twitter.com/NewWorldMod)|Item Designer|Active|
 |![](https://i.imgur.com/tpRJ1V9.png) [Ordinaryish Studios](https://twitter.com/OrdinaryishS)|Item Designer|Active|
-|![](https://i.imgur.com/SOYQuAH.png) ShatterFalls|Consultant, ~Developer~|Active|
+|![](https://i.imgur.com/SOYQuAH.png) [ShatterFalls](https://modrinth.com/user/ShatterFalls)|Consultant, ~Developer~|Active|
 |![](https://i.imgur.com/msocIsj.png) [The Magic Tower](https://twitter.com/TheMagicTower01)|~Developer~|Unknown|
 |![]() Unnamed Datapack Group|Developer|Active|
 </details>
@@ -26,7 +26,7 @@
 
 |Minecraft Users|
 |:-:|
-[![](https://i.imgur.com/UvodPTP.png "M1n1M0th")](https://www.planetminecraft.com/member/m1n1m0th/) [![](https://i.imgur.com/qTkeefj.png "MinhEragon")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/8OXJryc.png "Mr Megaloceros")]() [![](https://i.imgur.com/VlfEucH.png "Nieadni")](https://legacy.curseforge.com/members/nieadni/projects) [![](https://i.imgur.com/AXiZ1om.png "Raptor002")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/XGCdgbU.png "Troobles")](https://www.planetminecraft.com/member/troobles) |
+[![](https://i.imgur.com/UvodPTP.png "M1n1M0th [Modrinth]")](https://modrinth.com/user/m1n1m0th) [![](https://i.imgur.com/qTkeefj.png "MinhEragon [CF]")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/8OXJryc.png "Mr Megaloceros [n/a]")]() [![](https://i.imgur.com/VlfEucH.png "Nieadni [Modrinth]")](https://modrinth.com/user/Nieadni) [![](https://i.imgur.com/AXiZ1om.png "Raptor002 [Twitter]")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/QjFKsxe.png "StavWasPlayZ [Modrinth]")](https://modrinth.com/user/StavWasPlayZ) [![](https://i.imgur.com/XGCdgbU.png "Troobles [PMC]")](https://www.planetminecraft.com/member/troobles) |
 </details>
 
 <details open>
@@ -36,10 +36,11 @@
 |:-|:-|:-|:-|
 |[Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610)|Mod|Item Designer|Beta|
 |[Eldaria](https://twitter.com/TheMagicTower01)|Server|Developer|Cancelled|
+|[Genshin Instruments](https://modrinth.com/mod/genshin-instruments)|Mod|Item Designer|Active|
+|[HyliaCraft](https://modrinth.com/mod/hylia_craft)|Mod|Translator (Spanish)|Active|
 |[New World](https://twitter.com/NewWorldMod)|Mod|Item Designer|Unreleased|
-|Shatterfalls|Server|Consultant, ~Developer~|Active|
+|[Shatterfalls](https://modrinth.com/user/ShatterFalls)|Server|Consultant, ~Developer~|Active|
 |[Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime)|Mod|Item Designer, Translator (Spanish)|Active|
-|HyliaCraft|Mod|Translator (Spanish)|Active|
 |Unnamed Terraria Datapack|Datapack|Developer|Unreleased|
 |[Unordinary Basics](https://modrinth.com/mod/unordinary-basics)|Mod|Item Designer, Translator (Spanish)|Active|
 </details>
