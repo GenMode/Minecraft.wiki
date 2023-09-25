@@ -9,7 +9,7 @@ This datapack was made when I realized a lot of my API's features should be more
 <br></br>
 <br></br>
 # Features
-## Custom Tools
+## Custom Development Support
 <details>
 <summary> Custom Enchantments (1.17+) </summary><blockquote>
 This doesn't make the enchantment function for you, but many actions like repairing in an anvil will clear an enchantment from the `Enchantments:[...]` tag. With this though it'll replace it as soon as it's cleared giving it a functional persistence, as well as be able to specify the name that shows up as well
