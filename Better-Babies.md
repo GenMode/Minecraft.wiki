@@ -19,6 +19,22 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 
 <br></br>
 <br></br>
+# Settings & Uninstall
+
+<details open>
+<summary> [Collapse] </summary>
+
+### Settings Command:
+
+    /function settings:better_babies
+
+### Uninstall Command:
+
+    /function uninstall:better_babies
+</details>
+
+<br></br>
+<br></br>
 # History
 
 <details open>
