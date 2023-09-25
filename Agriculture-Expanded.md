@@ -11,10 +11,26 @@ A lot of [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) features are u
 # Features
 ## Custom Development Support
 <details>
-<summary> Custom Genes </summary>
+<summary> Custom Genes </summary><blockquote
 
+Instead of being hardcoded into the datapack, genes are instead uploaded to an NBT [storage](https://minecraft.fandom.com/wiki/Commands/data#Storage). This allows for custom [genes](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#entities) for anyone who wants to add any. 
 
+<br></br>
+Commands to add genes:
 
+    /data modify storage gen_agrex:genetics Entities.#MOBNAME.gene#.{Init:#, Name:'{#TEXT}', Score:#}
+    /data modify storage gen_agrex:genetics Entities.#MOBNAME.gene#.{Init:{min:#, max:#}, Name:'{#JSONTEXT}', Score:{min:#, max:#}}
+Arguments:
+- Init: This is the level of expression the gene starts on
+- Name: This is the display name for when the gene is viewed with the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Uses the JSON text format
+- Score: This sets the levels of expression the gene can have. If not set as a range then the provided number will be set as the max and the min will be assumed to be 0
+
+<br></br>
+Notes:
+- Only vanilla breedable mobs have the potential for genes
+- The `#MOBNAME` has to be capitalized
+- `Cats`, `Llamas`, and `Horses` are all used plurally instead of singularly
+- Mobs have a maximum of 5 genes possible. This must be taken into account when adding custom genes
 </details>
 
 <br></br>
@@ -27,25 +43,54 @@ A lot of [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) features are u
 | ![](https://i.imgur.com/8OXJryc.png) <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>Stackable: Yes (64)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>[Tool](https://minecraft.fandom.com/wiki/Tool):</br> <br>[![](https://i.imgur.com/5yubML9.png)](https://minecraft.fandom.com/wiki/Axe)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>[Transparent](https://minecraft.fandom.com/wiki/Opacity): No</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br> Flammable: Yes </br>|
 
 **Obtaining:**
-You get an Agrarian's Workbench by trowing a log item ontop of a crafting table. There are 10+ design versions based on which log you use. When breaking you can use any item, but an axe works fastest.
+You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/wiki/Log) item on top of a crafting table. There are 10+ design versions based on which log you use. When breaking you can use any item, but an [axe](https://minecraft.fandom.com/wiki/Axe) works fastest.
 </details>
 
 
 <br></br>
 ## Entities
 <details>
-<summary> Genetics </summary>
+<summary> Genetics </summary><blockquote>
+
+A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed through the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Breedable mobs are given (mostly loot-based) genetics that can be raised or lowered through [breeding](https://minecraft.fandom.com/wiki/Breeding). Each child will be produced with an average between its parents' stats then a "Mutation Rate" score will be rolled on top of that. The higher the mutation rate the more likely a gene's expression will increase or decrease from there.
+
+
+**Notes:**
+- You can customize genes with [commands](https://minecraft.fandom.com/wiki/Commands)
+- [Horse](https://minecraft.fandom.com/wiki/Horse) stats and [Panda](https://minecraft.fandom.com/wiki/Panda) genes can be viewed with the Rancher's Manual as well
+- If you want a mob exempt from the genetics system you can give it the [tag](https://minecraft.fandom.com/wiki/Commands/tag) "`data.Entity`" which disables that
+
+
+|Gallery|
+| :-: |
+| [![](https://i.imgur.com/sNSnrc9.jpg "Posted to Twitter Jul-16-2023")](https://twitter.com/DatapackGen/status/1680815080597000193) |
 
 </details>
 
 <br></br>
 ## Items
 <details>
+<summary> Bait </summary><blockquote>
+
+Bait items are items that can be utilized to provide some options when catching fish. In [Fishing Cages](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks) bait is utilized to initiate loot drops while with [fishing rods](https://minecraft.fandom.com/wiki/Fishing_Rod) bait removes [Junk & Treasure](https://minecraft.fandom.com/wiki/Fishing#Junk_and_treasure0) loot drops as well as ups chances to catch larger fish
+
+| List |
+| :-: |
+| [![](https://i.imgur.com/Kz32rh8.png "Frogspawn")](https://minecraft.fandom.com/wiki/Frogspawn) [![](https://i.imgur.com/9U0dg0x.png "Rotten Flesh")](https://minecraft.fandom.com/wiki/Rotten_Flesh) |
+</details>
+
+<details>
 <summary> Fishing Rods </summary><blockquote>
 
-| Stone | Iron | Gold | Diamond | Netherite | Obsidian |
-| :-: | :-: | :-: | :-: | :-: |
+Just like any other fishing rod you can fish for loot drops with them, but in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks) you can craft more rods with varying durability.
 
+**Notes:**
+- The Obsidan Fishing Rod cannot be crafted
+- All fishing rods can have bait attatched to them by Shift+Casting with a bait item in your offhand
+
+| Stone | Iron | Gold | Diamond | Netherite | Obsidian |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| ![](https://i.imgur.com/Ku4pMCo.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 142</br> | ![](https://i.imgur.com/s0kv9AC.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 271</br> | ![](https://i.imgur.com/Mkfq6rj.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 35</br> | ![](https://i.imgur.com/y0PJBRc.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 1693</br> | ![](https://i.imgur.com/5ABdIPl.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 2203</br> | ![](https://i.imgur.com/TzUKr9f.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): N/A</br> |
 </details>
 
 <details>
@@ -55,7 +100,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 | Angler's Manual | Botanist's Manual | Rancher's Manual|
 | :-: | :-: | :-: |
-| ![](https://i.imgur.com/9HWjQ5v.png) <br>Gives info about fishing loot. Has cycleable modes between "Fish", "Treasure" and "Junk". Can be used on the Crab Cages</br> | ![](https://i.imgur.com/p1zj5Ls.png) <br>TBA</br> | ![](https://i.imgur.com/6Y189s6.png)  <br>Displays the genetics of breedable mobs as well as important stats such as health, age, and mutation rate</br> |
+| ![](https://i.imgur.com/9HWjQ5v.png) <br>Gives info about fishing loot. Has cycleable modes between "Fish", "Treasure" and "Junk". Can also be used on the Fishing Cages</br> | ![](https://i.imgur.com/p1zj5Ls.png) <br>TBA</br> | ![](https://i.imgur.com/6Y189s6.png)  <br>Displays the genetics of breedable mobs as well as important stats such as health, age, and mutation rate</br> |
 </details>
 
 
