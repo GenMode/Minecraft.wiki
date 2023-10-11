@@ -135,3 +135,11 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 <br></br>
 <br></br>
+# Gallery
+
+| Screenshots |
+| :-: |
+| TBA |
+
+<br></br>
+<br></br>
