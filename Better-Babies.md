@@ -57,7 +57,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/VOBCDMB.png "Baby pigs in a carrot farm")](https://i.imgur.com/XcJnmt6.png) |
+| [![](https://i.imgur.com/VOBCDMB.png "Baby pigs in a carrot farm")](https://i.imgur.com/XcJnmt6.png) [![](https://i.imgur.com/VwFD1jo.png "Chicks in a pen")](https://i.imgur.com/eNAUhKI.png) |
 
 <br></br>
 <br></br>
