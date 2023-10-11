@@ -59,11 +59,5 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 | :-: |
 | [![](https://i.imgur.com/VOBCDMB.png "Baby pigs in a carrot farm")](https://i.imgur.com/XcJnmt6.png) |
 
-
-
-
-
-
-
 <br></br>
 <br></br>
