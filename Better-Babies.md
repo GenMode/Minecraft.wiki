@@ -2,7 +2,7 @@
 *Welcome to the Better Babies wiki*
 |Better Babies|
 |:-:|
-|[![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** Jul 6, 2020</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.6](https://modrinth.com/datapack/better-babies/version/0.6)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Developer Resources (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Developer-Resources)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/better-babies/versions)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br>|
+|[![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** Jul 6, 2020</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.6](https://modrinth.com/datapack/better-babies/version/0.6)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/better-babies/versions)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br>|
 
 I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter because [Mojang](https://minecraft.fandom.com/wiki/Mojang_Studios) hasn't done it yet and needs to.
 
@@ -48,7 +48,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 |1.17v0.3| Jun-11th-2022 | Added baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
 |1.18v0.4| Jan-30th-2023 | Added baby [Goat](https://minecraft.fandom.com/wiki/Goat) and updated baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
 |1.19v0.5| Apr-10th-2023 | Added death animations, added baby [Sheep](https://minecraft.fandom.com/wiki/Sheep), fixed MANY bugs |
-|1.20v0.6| Jun-19th-2023 | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Developer-Resources), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
+|1.20v0.6| Jun-19th-2023 | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
 </details>
 
 <br></br>
