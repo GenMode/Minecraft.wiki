@@ -57,7 +57,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/HWLTzBV.png "Baby pigs in a carrot farm")](https://i.imgur.com/VYIuSCi.png) [![](https://i.imgur.com/wJTEx2B.png "Chicks in a pen")](https://i.imgur.com/eNAUhKI.png) [![](https://i.imgur.com/ztlb6sX.png "A family of cows")](https://i.imgur.com/ks7lrtK.png) [![](https://i.imgur.com/GVMrhE4.png "A lamb and kid standing")](https://i.imgur.com/mXX5X3Y.png) [![](https://i.imgur.com/ggZKom1.png "Bee grubs approaching a cornflower")](https://i.imgur.com/XWrqAnx.png) [![](https://i.imgur.com/uvnbLTg.png "Turtle hatchlings in a pool")](https://i.imgur.com/vJwDH2V.png)|
+| [![](https://i.imgur.com/HWLTzBV.png "Baby pigs in a carrot farm")](https://i.imgur.com/VYIuSCi.png) [![](https://i.imgur.com/wJTEx2B.png "Chicks in a pen")](https://i.imgur.com/eNAUhKI.png) [![](https://i.imgur.com/ztlb6sX.png "A family of cows")](https://i.imgur.com/ks7lrtK.png) [![](https://i.imgur.com/GVMrhE4.png "A lamb and kid standing")](https://i.imgur.com/mXX5X3Y.png) [![](https://i.imgur.com/BYAB6fK.png "Bee grubs approaching a cornflower")](https://i.imgur.com/XWrqAnx.png) [![](https://i.imgur.com/uvnbLTg.png "Turtle hatchlings in a pool")](https://i.imgur.com/vJwDH2V.png)|
 
 <br></br>
 <br></br>
