@@ -11,6 +11,15 @@ Note: This is very WIP but I'll be updating this periodically as I go
 
 <br></br>
 <br></br>
+# Compatibility
+
+| Datapacks | Mods |
+| :-: | :-: |
+| TBA | TBA |
+
+
+<br></br>
+<br></br>
 # History
 
 <details open>
