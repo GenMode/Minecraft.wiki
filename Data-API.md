@@ -210,7 +210,7 @@ Set an item to drop at a specified slot in a player (or entity)'s inventory: `(1
 (Run as item) Stop moving item at selected location:
 
     /function dev:run/commands/item_stop
-(Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done) `Removed v0.2`
+(Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
 
     /function dev:run/commands/tag_thrower
 Tellraw:
