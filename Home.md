@@ -35,7 +35,7 @@
 
 |Name|Type|Role|Project Status|
 |:-|:-|:-|:-|
-|Calamity MC |Datapack|Developer (Fishing Mechanic)|Unreleased|
+|Calamity MC |Datapack|Developer (Fishing Mechanic, Crafting Mechanics)|Unreleased|
 |[Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610)|Mod|Item Designer|Beta|
 |[Eldaria](https://twitter.com/TheMagicTower01)|Server|Developer|Cancelled|
 |[Genshin Instruments](https://modrinth.com/mod/genshin-instruments)|Mod|Item Designer|Active|
