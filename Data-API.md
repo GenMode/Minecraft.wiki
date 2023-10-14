@@ -201,7 +201,7 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
 Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
-Set an item to drop at a specified location in a player (or entity)'s inventory: `(1.17+)` `[Coming v0.2]`
+Set an item to drop at a specified slot in a player (or entity)'s inventory: `(1.17+)` `[Coming v0.2]`
 
     /function dev:run/commands/drop_item/...
 (Include in code) Disable feedback text from function:
