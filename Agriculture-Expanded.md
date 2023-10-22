@@ -40,10 +40,10 @@ Notes:
 
 | Agrarian's Workbench |
 |:-:|
-| ![](https://i.imgur.com/8OXJryc.png) <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>Stackable: Yes (64)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>[Tool](https://minecraft.fandom.com/wiki/Tool):</br> <br>[![](https://i.imgur.com/5yubML9.png)](https://minecraft.fandom.com/wiki/Axe)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>[Transparent](https://minecraft.fandom.com/wiki/Opacity): No</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br> Flammable: Yes </br>|
+| [![](https://i.imgur.com/xhcSlrk.png)](https://i.imgur.com/asPk3iQ.png) <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>Stackable: Yes (64)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>[Tool](https://minecraft.fandom.com/wiki/Tool):</br><br>[![](https://i.imgur.com/5yubML9.png)](https://minecraft.fandom.com/wiki/Axe)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>[Transparent](https://minecraft.fandom.com/wiki/Opacity): No</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>Flammable: Yes</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>Usable Items:</br><br>![](https://i.imgur.com/lkCuaJy.png)[Dyes](https://minecraft.fandom.com/wiki/Dye)</br><br>![](https://i.imgur.com/ohy7bpA.png)[Logs](https://minecraft.fandom.com/wiki/Log)</br>|
 
 **Obtaining:**
-You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/wiki/Log) item on top of a crafting table. There are 10+ design versions based on which log you use. When breaking you can use any item, but an [axe](https://minecraft.fandom.com/wiki/Axe) works fastest.
+You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/wiki/Log) item on top of a crafting table. There are 10+ design versions based on which log you use and you can `sneak`+`right-click` to swap them out. When breaking you can use any item, but an [axe](https://minecraft.fandom.com/wiki/Axe) works fastest.
 </details>
 
 
