@@ -312,18 +312,6 @@ If item's `display` name matches this value it will not show up when placed in a
 
     {display:{OriginalName:'{"...":"..."}'}}
 </details>
-
-<br></br>
-## Loot Tables `[Coming v0.2]`
-
-<details>
-<summary> [List] </summary><blockquote>
-
-Output a number, but no item: (used in conjunction with `/execute store`
-
-    dev:random_chance/0_to_# (# = 1 to 10)
-    dev:random_chance/1_to_# (# = 2 to 10)
-</details>
     
 <br></br>
 ## Objectives
