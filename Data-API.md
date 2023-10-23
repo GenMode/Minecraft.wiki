@@ -194,10 +194,6 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
 
     /function dev:run/commands/array/remove
 </details>
-
-(Run as item) Set `CustomName` to item's `display` Name: `[Coming v0.2]`
-
-    /function dev:run/commands/copy_name_to_customname
 Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
@@ -264,6 +260,9 @@ Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors: `[Coming 
 <details>
 <summary> [List] </summary><blockquote>
 
+Item gets deleted when in entity form : `v0.2+`
+
+    {data:{delete:1b}}
 Custom durability : `1.17+`
 
     {data:{Durability:{Dbt:..., Dmg:...}}}
@@ -287,7 +286,9 @@ Applied effects for custom foods:
 Fireproofing: (turns into netherite scrap, then returns to normal in your inventory) `1.17+`
 
     {data:{Fireproof:1b}}
+    {data:{fireproof:1b}} [v0.2+]
     {data:{FireCMD:...}}
+    {data:{fire_cmd:...}} [v0.2+]
 Set an item to drop when it enters a player's inventory
 
         {data:{inv_drop:1b}}
@@ -311,6 +312,9 @@ Specify item to be returned when consumed:
 If item's `display` name matches this value it will not show up when placed in an item frame: `1.17+`
 
     {display:{OriginalName:'{"...":"..."}'}}
+Summon an entity in the place of the item when thrown: `v0.2`
+
+    {summon:"..."}
 </details>
     
 <br></br>
