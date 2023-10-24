@@ -55,7 +55,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 <br></br>
 # Gallery
 
-| Preview Images |
+| Promotional Images |
 | :-: | 
 | [![](https://i.imgur.com/p1k27d5.png "The common act of dying a sheep")](https://i.imgur.com/QtFHLlf.png) [![](https://i.imgur.com/2gdjbcD.png "Babies in a barrel")](https://i.imgur.com/27dse72.png) |
 
