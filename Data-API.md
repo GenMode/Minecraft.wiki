@@ -1,5 +1,5 @@
 # About
-*Welcome to the Dev Resources wiki*
+*Welcome to the Data API wiki*
 |Dev Resources|
 |:-:|
 |[![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** June 6, 2023</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.1](https://modrinth.com/datapack/developer-resources/version/0.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>N/A</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br>|
@@ -18,7 +18,7 @@ This doesn't make the enchantment function for you, but many actions like repair
 </details>
 
 <details>
-<summary> Custom GUIs (1.17+) [Coming v0.2] </summary><blockquote>
+<summary> Custom GUIs (1.17+) [v0.2+] </summary><blockquote>
 
 These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the data. The result is [items](https://minecraft.fandom.com/wiki/Item) that cannot be moved or taken by players, perfect for custom features. 
 
@@ -93,7 +93,7 @@ Set to return items when GUI is closed:
 </details>
 
 <details>
-<summary> Custom Hats (1.17+) [Coming v0.2] </summary><blockquote>
+<summary> Custom Hats (1.17+) [v0.2+] </summary><blockquote>
 Allows the ability to create an item that switches between two modes depending on where it is. When it is on your head its `id` and `CustomModelData` will match the details specified in the `HatOn` tag, when in your inventory they will match the `HatOff` tag instead. 
 
     {data:{CustomHatData:{HatOff:{id:"minecraft:...", CustomModeldata:...}}}}
@@ -155,7 +155,7 @@ Walking Model:
 <br></br>
 ## Entities
 
-### Block Entities `(1.17+)` `[Coming v0.2]`
+### Block Entities `(1.17+)` `[v0.2+]`
 
 <details>
 <summary> [Details] </summary><blockquote>
@@ -182,7 +182,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details>
 <summary> [List] </summary><blockquote>
 
-Array: `[Coming v0.2]`
+Array: `[v0.2+]`
 
 <details>
 <summary> [List] </summary><blockquote>
@@ -197,7 +197,7 @@ Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires 
 Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
 
     /function dev:run/commands/disable_connected_hoppers
-Set an item to drop at a specified slot in a player (or entity)'s inventory: `(1.17+)` `[Coming v0.2]`
+Set an item to drop at a specified slot in a player (or entity)'s inventory: `(1.17+)` `[v0.2+]`
 
     /function dev:run/commands/drop_item/...
 (Include in code) Disable feedback text from function:
@@ -250,7 +250,7 @@ Set item `Damage`:
 
     dev:set_damage/add/...
     dev:set_damage/remove/...
-Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors: `[Coming v0.2]`
+Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors: `[v0.2+]`
 
     dev:set_nbt/display/color/...
 </details>
@@ -295,7 +295,7 @@ Set an item to drop when it enters a player's inventory
 Prevent item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel):
 
     {data:{no_burn:1b}}
-Prevent entities from wearing item: `(1.17+)` `Coming v0.2`
+Prevent entities from wearing item: `(1.17+)` `v0.2+`
 
     {data:{no_equip:1b}}
 Specify item to be returned when consumed:
@@ -323,7 +323,7 @@ Summon an entity in the place of the item when thrown: `v0.2`
 <details>
 <summary> [List] </summary><blockquote>
 
-Set entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[Coming v0.2]`
+Set entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[v0.2+]`
 
     /scoreboard players set @e[#TARGET] dev.DsplLight -1
 Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player
@@ -349,7 +349,7 @@ Checks if entity has specified potion effect:
     dev:entity_properties/effects/...
 Check the state an entity is in:
 
-    dev:entity_properties/flags/has_been_bred [Coming v0.2]
+    dev:entity_properties/flags/has_been_bred [v0.2+]
     dev:entity_properties/flags/is_baby
     dev:entity_properties/flags/is_dead
     dev:entity_properties/flags/is_hurt
@@ -362,7 +362,7 @@ Check the state an entity is in:
 <details>
 <summary> Location Check </summary><blockquote>
 
-Checks if block at location is lit: `[Coming v0.2]`
+Checks if block at location is lit: `[v0.2+]`
 
     dev:location_check/is_lit
 Checks if location is in the void:
@@ -393,11 +393,12 @@ Outputs as true at specified variable: (# = 1 to 20)
 ### Settings Command:
 
     /function dev:settings
-    /function settings:developer_resources [Coming v0.2]
+    /function settings:data_api [v0.2+]
 
 ### Uninstall Command:
 
     /function uninstall:developer_resources
+    /function uninstall:data_api [v0.2+]
 </details>
 
 <br></br>
@@ -409,10 +410,9 @@ Outputs as true at specified variable: (# = 1 to 20)
 
 | Version ID | Release Date | Information |
 | :- | :- | :-: |
-|1.19v0.0| Jun-6th-2023 | **MISC:**<br>Launched "Developer Resources" • Added settings book</br><br></br> <br>**FUNCTIONS:**</br><br>Added disable_connected_hoppers • Added feedback_null • Added item_stop • Added remove/... • Added tag_thrower • Added tellraw/clear</br><br></br> <br>**ITEM MODIFIERS:**</br><br>Added set_count/... • Added set_damage/...</br><br></br> <br>**ITEM NBT TAGS:**</br><br>Added Duarbility • Added Effects • Added Enchantments • Added Fireproof • Added OriginalName • Added ReturnItem</br><br></br> <br>**OBJECTIVES:**</br><br>Added dev.SetLight</br><br></br> <br>**PREDICATES:**</br><br>Added effects/... • Added has_inventory_space • Added is_riding • Added is_sneaking • Added in_void • Added light/... • Added random_chance/...</br> |
-| 1.20v0.1 | Jun-12th-2023 | **MISC:**<br>Added Custom Mob Support</br><br></br> <br>**OBJECTIVES:**</br><br>Added dev.MaxHealth</br><br></br> <br>**PREDICATES:**</br><br>Added is_baby • Added is_dead • Added is_hurt • Added is_moving • Added is_sitting</br>  |
-| 1.20v0.2 | TBA | TBA |
+|1.19v0.0| Jun-6th-2023 | **MISC:**<br>Launched "Developer Resources" • Added `settings book`</br><br></br> <br>**FUNCTIONS:**</br><br>Added `disable_connected_hoppers` • Added `feedback_null` • Added `item_stop` • Added `remove/...` • Added `tag_thrower` • Added `tellraw/clear`</br><br></br> <br>**ITEM MODIFIERS:**</br><br>Added `set_count/...` • Added `set_damage/...`</br><br></br> <br>**ITEM NBT TAGS:**</br><br>Added `Duarbility` • Added `Effects` • Added `Enchantments` • Added `Fireproof` • Added `OriginalName` • Added `ReturnItem`</br><br></br> <br>**OBJECTIVES:**</br><br>Added `dev.SetLight`</br><br></br> <br>**PREDICATES:**</br><br>Added `effects/...` • Added `has_inventory_space` • Added `is_riding` • Added `is_sneaking` • Added `in_void` • Added `light/...` • Added `random_chance/...`</br> |
+| 1.20v0.1 | Jun-12th-2023 | **MISC:**<br>Added `Custom Mob Support`</br><br></br> <br>**OBJECTIVES:**</br><br>Added `dev.MaxHealth`</br><br></br> <br>**PREDICATES:**</br><br>Added `is_baby` • Added `is_dead` • Added `is_hurt` • Added `is_moving` • Added `is_sitting`</br>  |
+| 1.20v0.2 | Nov-8th-2023 | **MISC:**<br>Renamed to "Data API" • Moved settings command</br><br></br> <br>**BLOCKS:** Added customizable GUIs • Converted [`#campfires`, `#cauldrons`, `crafting_table`, `composter`, `fletching_table`, `#furnaces`, `smithing_table`] into targetable entities</br><br></br> <br>**FUNCTIONS:**</br><br>Added `copy/name_to_customname` • Added `copy/entity_data` • Added `copy/entity_data_from_tag` • Added `drop_item/...`</br><br></br> <br>**ITEMS & MODIFIERS:**</br><br>Added nbt tag `CustomHatData` • Added nbt tag `delete:1b` • Added nbt tag `inv_drop:1b` • Added nbt tag `no_equip:1b` • Added nbt tag `summon` • Added modifier `dev:set_nbt/display/color/...` • Renamed nbt tag `NoBurn:1b` to `no_burn:1b`</br><br></br> <br>**OBJECTIVES:**</br><br>Added `dev.DsplLight` • Removed `dev.Effect`</br><br></br> <br>**PREDICATES:**</br><br>Added `dev:location_check/is_lit` • Added `dev:entity_properties/attributes/...` • Added `dev:entity_properties/flags/has_been_bred`</br>|
 </details>
-
 <br></br>
 <br></br>
