@@ -94,10 +94,10 @@ Set to return items when GUI is closed:
 
 <details>
 <summary> Custom Hats (1.17+) [v0.2+] </summary><blockquote>
-Allows the ability to create an item that switches between two modes depending on where it is. When it is on your head its `id` and `CustomModelData` will match the details specified in the `HatOn` tag, when in your inventory they will match the `HatOff` tag instead. 
+Allows the ability to create an item that switches between two modes depending on where it is. When it is on your head its `id` and `CustomModelData` will match the details specified in the `hat_on` tag, when in your inventory they will match the `hat_off` tag instead. 
 
-    {data:{CustomHatData:{HatOff:{id:"minecraft:...", CustomModeldata:...}}}}
-    {data:{CustomHatData:{HatOn:{id:"minecraft:...", CustomModeldata:...}}}}
+    {data:{CustomHatData:{hat_off:{id:"minecraft:...", CustomModeldata:...}}}}
+    {data:{CustomHatData:{hat_on:{id:"minecraft:...", CustomModeldata:...}}}}
 </details>
 
 <details>
