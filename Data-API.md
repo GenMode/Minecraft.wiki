@@ -257,8 +257,9 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.2+ | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 
-
-** NBT TAGS **
+<br></br>
+<br></br>
+**NBT TAGS**
 
 **Copy Data:**
 | MC Version | DP Update | NBT Tag | Description |
