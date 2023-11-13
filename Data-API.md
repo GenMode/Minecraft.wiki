@@ -315,7 +315,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Return Item:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | {data:{`ReturnItem`:`"minecraft:bowl"`}} <br>{data:{`ReturnItem`:`"minecraft:bucket"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed
+| 1.16+ | v0.0 to v0.2 | {data:{`ReturnItem`:`"minecraft:bowl"`}} <br>{data:{`ReturnItem`:`"minecraft:bucket"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed |
+| 1.16+ | v1.3.0+ | {data:{`return_item`:`"minecraft:bowl"`}} <br>{data:{`return_item`:`"minecraft:bucket"`}}</br> <br>{data:{`return_item`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`return_item`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed |
 
 **Summon:**
 | MC Version | DP Update | NBT Tag | Description |
