@@ -430,7 +430,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 # History
 
 <details open>
-<summary> [collapse] </summary>
+<summary> [Collapse] </summary>
 
 | Version ID | Release Date | Information |
 | :- | :- | :-: |
