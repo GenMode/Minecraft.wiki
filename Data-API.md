@@ -181,8 +181,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 ## Functions
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 **Array:** 
 | MC Version | DP Update | Command | Description |
@@ -234,8 +234,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 ### Modifiers
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 **Set Count:**
 | MC Version | DP Update | Modifier | Description |
@@ -258,8 +258,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 ### NBT Tags
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 **Delete:**
 | MC Version | DP Update | NBT Tag | Description |
@@ -315,8 +315,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 ## Objectives
 
-<details open>
-<summary> [Collapse] </summary><blockquote>
+<details>
+<summary> [Expand] </summary><blockquote>
 
 Set entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[v0.2+]`
 
@@ -333,8 +333,8 @@ Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the ent
 <br></br>
 ## Predicates
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 **Attributes:**
 | MC Version | DP Update | Predicate | Description |
@@ -409,10 +409,11 @@ Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the ent
 </details>
 <br></br>
 <br></br>
+
 # History
 
 <details open>
-<summary> [Collapse] </summary>
+<summary> [collapse] </summary>
 
 | Version ID | Release Date | Information |
 | :- | :- | :-: |
