@@ -385,7 +385,7 @@ Outputs as true at specified variable: (# = 1 to 20)
 
 <br></br>
 <br></br>
-# Settings & Uninstall
+# Settings & Commands
 
 <details open>
 <summary> [Collapse] </summary>
