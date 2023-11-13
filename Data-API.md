@@ -379,7 +379,7 @@ Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the ent
 **Random Chance:**
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | dev:random_chance/#_of_# | Is randomly true between two values (1 to 20) | 
+| 1.16+ | v0.0+ | `dev:random_chance/#_of_#` | Is randomly true between two values (1 to 20) | 
 </details>
 
 <br></br>
