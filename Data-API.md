@@ -333,49 +333,53 @@ Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the ent
 <br></br>
 ## Predicates
 
-<details>
-<summary> Entity Properties </summary><blockquote>
+<details open>
+<summary> [Collapse] </summary>
 
-Checks if entity has a specified attribute:
+**Attributes:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0 | `dev:entity_properties/attributes/...` | Checks if entity has a specified attribute |
 
-    dev:entity_properties/attributes/...
-Checks if entity has specified potion effect:
+**Block is lit:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.2+ | `dev:location_check/is_lit` | Checks if block state at current location is `lit=true` |
 
-    dev:entity_properties/effects/...
-Check the state an entity is in:
+**Effects:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0 | `dev:entity_properties/effects/...` | Checks if entity has specified potion effect |
 
-    dev:entity_properties/flags/has_been_bred [v0.2+]
-    dev:entity_properties/flags/is_baby
-    dev:entity_properties/flags/is_dead
-    dev:entity_properties/flags/is_hurt
-    dev:entity_properties/flags/is_moving
-    dev:entity_properties/flags/is_riding
-    dev:entity_properties/flags/is_sitting
-    dev:entity_properties/flags/is_sneaking
-</details>
+**Flags:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.2+ | `dev:entity_properties/flags/has_been_bred` | Checks if mob has been bread within the last tick |
+| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_baby` | Checks if mob is in its baby form |
+| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_dead` | Checks if a player is dead |
+| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_hurt` | Checks if mob has been hurt |
+| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_moving` | Checks if mob is moving |
+| 1.16+ | v0.0+ | `dev:entity_properties/flags/is_riding` | Checks if player is currently riding something |
+| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_sitting` | Checks if mob is sitting down |
+| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
 
-<details>
-<summary> Location Check </summary><blockquote>
+**In Void:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `dev:location_check/in_void` | Checks if current location is in the void |
 
-Checks if block at location is lit: `v0.2+`
 
-    dev:location_check/is_lit
-Checks if location is in the void:
+**Light Level:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `dev:location_check/light/is_`... | Checks if the current location's light level is a specific value |
+| 1.16+ | v0.0+ | `dev:location_check/light/max_`... | Checks if the current location's light level is equal to or under a specific value |
+| 1.16+ | v0.0+ | `dev:location_check/light/min_`... | Checks if the current location's light level is equal to or above a specific value |
 
-    dev:location_check/in_void
-Checks light level: (# = 1 to 15)
-
-    dev:location_check/light/is_#
-    dev:location_check/light/max_#
-    dev:location_check/light/min_#
-</details>
-
-<details>
-<summary> Random Chance </summary><blockquote>
-
-Outputs as true at specified variable: (# = 1 to 20)
-
-    dev:random_chance/#_of_#
+**Random Chance:**
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | dev:random_chance/#_of_# | Is randomly true between two values (1 to 20) | 
 </details>
 
 <br></br>
@@ -399,7 +403,7 @@ Outputs as true at specified variable: (# = 1 to 20)
 ### Uninstall:
 | Pack Version | Command |
 | :-: | :- |
-| v0.0 - v0.1 | /function uninstall:developer_resources
+| v0.0 to v0.1 | /function uninstall:developer_resources
 | v0.2+ | /function uninstall:data_api |
 
 </details>
