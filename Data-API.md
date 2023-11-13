@@ -2,7 +2,7 @@
 *Welcome to the Data API wiki*
 |Dev Resources|
 |:-:|
-|[![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** June 6, 2023</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.1](https://modrinth.com/datapack/developer-resources/version/0.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>N/A</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br>|
+|[![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** June 6, 2023</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.2](https://modrinth.com/datapack/developer-resources/version/0.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>n/a</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br>|
 
 This datapack was made when I realized a lot of my API's features should be more accessible to the public. [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) severely lacks tools for developers and with this I hope that issue will be at the very least lessened.
 
@@ -157,15 +157,20 @@ Walking Model:
 
 ### Block Entities `1.17+` `v0.2+`
 
-<details>
-<summary> [Details] </summary><blockquote>
-
 Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
 
-<details>
+| Block | DP Update |
+| :-: | :-: |
+| [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | v0.2+ |
+| [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | v0.2+ |
+| [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | v0.2+ |
+| [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | v0.2+ |
+| [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | v0.2+ |
+| [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | v0.2+ |
+<details open>
 <summary> [List] </summary>
 
-- [#Campfires](https://minecraft.fandom.com/wiki/Campfire)
+- 
 - [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron) 
 - [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) 
 - [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table)
@@ -179,57 +184,51 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 ## Functions
 
-<details>
-<summary> [List] </summary><blockquote>
+<details open>
+<summary> [Collapse] </summary>
 
-Array: `[v0.2+]`
+**Array:** 
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.2+ | `/function dev:run/commands/array/cycle` | Cycles data in an array and output it to `storage dev:temp NBT.Output` (requires data in `storage dev:temp NBT.Array`) |
+| 1.16+ | v0.2+ | `/function dev:run/commands/array/remove` | Removes targeted value and output it to `storage dev:temp NBT.Output` (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`) |
 
-<details>
-<summary> [List] </summary><blockquote>
+**Disable Hoppers:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `/function dev:run/commands/disable_connected_hoppers` | Disables [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location |
+    
+**Drop Item:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.2+ | `/function dev:run/commands/drop_item/armor.` ... <br>`/function dev:run/commands/drop_item/container.` ...</br> <br>`/function dev:run/commands/drop_item/weapon.` ...</br> | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/commands/drop_item` {name:"`armor.`\|`container.`\|`weapon.` ...", slot:"`Slot:#b`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+    
+**Feedback Null:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `/function dev:run/commands/feedback_null` | Disable the feedback text from function (must be included in the code) |
+     
+**Stop Item:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `/function dev:run/commands/item_stop` | Stop moving item (run as item) |
 
-Cycle data in an array and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp NBT.Array`)
+**Tag Thrower:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `/function dev:run/commands/tag_thrower` | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 
-    /function dev:run/commands/array/cycle
-Remove targeted value and output it to `storage dev:temp NBT.Output`: (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`)
+**Tellraw:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `/function dev:run/commands/tellraw/clear` | Wipe chat clean of messages |
 
-    /function dev:run/commands/array/remove
-</details>
-Disable [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location:
-
-    /function dev:run/commands/disable_connected_hoppers
-Set an item to drop at a specified slot in a player (or entity)'s inventory: `(1.17+)` `[v0.2+]`
-
-    /function dev:run/commands/drop_item/...
-(Include in code) Disable feedback text from function:
-
-    /function dev:run/commands/feedback_null 
-(Run as item) Stop moving item at selected location:
-
-    /function dev:run/commands/item_stop
-(Run as entity/item) Tags thrower with `dev.TempThrower` to be targeted: (must be removed when done)
-
-    /function dev:run/commands/tag_thrower
-Tellraw:
-
-<details>
-<summary> [List] </summary><blockquote>
-
-Wipe chat clean of messages:
-
-    /function dev:run/commands/tellraw/clear
-</details>
-
-Remove:
-<details>
-<summary> [List] </summary><blockquote>
-
-(Run as entity) Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles):
-
-    /function dev:run/commands/remove/entity
-
-(Run as item) Removes 1 from an item's `Count`:
-
-    /function dev:run/commands/remove/item
+**Remove:**
+| MC Version | DP Version | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | `/function dev:run/commands/remove/entity` | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.0+ | `/function dev:run/commands/remove/item` | Removes 1 from an item's `Count` |
 </details>
 </details>
 
