@@ -321,7 +321,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.2 only | {`summon`:`"..."`} | Summon an `entity` in the place of the `item` when thrown |
-| 1.20.2+ | v1.3.0+ | {summon:{`type:"..."`, `<position:"...">`, `<copy_motion:1b>`}} | Summon any `entity` in the place of the `item` when thrown |
+| 1.20.2+ | v1.3.0+ | {summon:{`type`:`"..."`, <`position`:`"..."`>, <`copy_motion:1b`>`}} | Summon any `entity` in the place of the `item` when thrown |
 </details>
     
 <br></br>
