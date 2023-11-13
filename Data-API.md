@@ -396,12 +396,12 @@ Outputs as true at specified variable: (# = 1 to 20)
 
 ### Settings Command: `v0.0 to v0.2`
 
-    /function dev:settings
+    /function dev:settings [v0.0 to v0.1]
     /function settings:data_api [v0.2 only]
 
 ### Uninstall Command:
 
-    /function uninstall:developer_resources
+    /function uninstall:developer_resources [v0.0 to v0.1]
     /function uninstall:data_api [v0.2+]
 </details>
 
