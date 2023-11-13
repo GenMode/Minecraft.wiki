@@ -362,7 +362,7 @@ Check the state an entity is in:
 <details>
 <summary> Location Check </summary><blockquote>
 
-Checks if block at location is lit: `[v0.2+]`
+Checks if block at location is lit: `v0.2+`
 
     dev:location_check/is_lit
 Checks if location is in the void:
@@ -393,7 +393,7 @@ Outputs as true at specified variable: (# = 1 to 20)
 ### Gamerules: `v1.3.0+`
 | Pack Version | Command |
 | :-: | :- |
-| v1.3.0+ | `/function gamerule:data_api/developer_mode` {set:"<`true`\|`false>`"} |   
+| v1.3.0+ | `/function gamerule:data_api/developer_mode` {set:"<`true`\|`false`>"} |   
 
 ### Settings: `v0.0 to v0.2`
 | Pack Version | Command |
