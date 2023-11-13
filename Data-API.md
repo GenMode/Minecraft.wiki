@@ -225,7 +225,9 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | `/function dev:run/commands/remove/entity` | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.3.0+ | `/function dev:run/commands/remove_entity` | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v0.0+ | `/function dev:run/commands/remove/item` | Removes 1 from an item's `Count` |
+| 1.16+ | v1.3.0+ | `/function dev:run/commands/remove_item` | Removes 1 from an item's `Count` |
 </details>
 </details>
 
