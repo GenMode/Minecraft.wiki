@@ -390,21 +390,24 @@ Outputs as true at specified variable: (# = 1 to 20)
 <details open>
 <summary> [Collapse] </summary>
 
-### Gamerules `v1.3.0+`
+### Gamerules: `v1.3.0+`
+| Pack Version | Command |
+| :-: | :- |
+| v1.3.0+ | `/function gamerule:data_api/developer_mode` {set:"<`true`\|`false>`"} |   
 
-    /function gamerule:data_api/developer_mode {set:"<true|false>"}
+### Settings: `v0.0 to v0.2`
+| Pack Version | Command |
+| :-: | :- |
+| v0.0 - v0.1 | /function dev:settings |
+| v0.2 only | /function settings:data_api |
 
-### Settings Command: `v0.0 to v0.2`
+### Uninstall:
+| Pack Version | Command |
+| :-: | :- |
+| v0.0 - v0.1 | /function uninstall:developer_resources
+| v0.2+ | /function uninstall:data_api |
 
-    /function dev:settings [v0.0 to v0.1]
-    /function settings:data_api [v0.2 only]
-
-### Uninstall Command:
-
-    /function uninstall:developer_resources [v0.0 to v0.1]
-    /function uninstall:data_api [v0.2+]
 </details>
-
 <br></br>
 <br></br>
 # History
