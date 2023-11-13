@@ -321,7 +321,20 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.2 only | {`summon`:`"..."`} | Summon an `entity` in the place of the `item` when thrown |
-| 1.20.2+ | v1.3.0+ | {summon:{`type`:`"..."`, <`position`:`"..."`>, <`copy_motion:1b`>`}} | Summon any `entity` in the place of the `item` when thrown |
+| 1.20.2+ | v1.3.0+ | {summon:{`copy_motion:1b`}} | Copies motion data of the item to spawned entity (optional) |
+| 1.20.2+ | v1.3.0+ | {summon:{`position`:`"..."`}} | Specifies a location for the entity summoned to spawn at (optional) |
+| 1.20.2+ | v1.3.0+ | {summon:{`type`:`"..."`}} | Summon any `entity` in place of the `item` when thrown |
+
+**Use:**
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.20.2+ | v1.3.0+ | {data:{use:{`disable_riding:1b`}}} | Disables the ability to mount while holding this item (optional) |
+| 1.20.2+ | v1.3.0+ | {data:{use:{`hand`:"`mainhand\|offhand`"}}} | Restricts use command to a specific hand (optional) |
+| 1.20.2+ | v1.3.0+ | {data:{use:{`run_command`:`"..."`}}} | Runs a command when the item has been used |
+
+*The hand of the last item that ran a "use" can be checked with the scoreboard: `dev.HandUsed`*
+
+
 </details>
     
 <br></br>
@@ -409,7 +422,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 ### Gamerules: `v1.3.0+`
 | Pack Version | Command |
 | :-: | :- |
-| v1.3.0+ | `/function gamerule:data_api/developer_mode` {set:"<`true`\|`false`>"} |   
+| v1.3.0+ | `/function gamerule:data_api/developer_mode` {set:"<`true\|false`>"} |   
 
 ### Settings: `v0.0 to v0.2`
 | Pack Version | Command |
