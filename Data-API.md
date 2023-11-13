@@ -423,7 +423,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 ### Gamerules: `v1.3.0+`
 | Pack Version | Command |
 | :-: | :- |
-| v1.3.0+ | `/function gamerule:data_api/developer_mode` {set:"<`true\|false`>"} |   
+| v1.3.0+ | `/function gamerule:data_api/developer_mode` {`set`:"<`true\|false`>"} |   
 
 ### Settings: `v0.0 to v0.2`
 | Pack Version | Command |
