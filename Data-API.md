@@ -261,6 +261,17 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details>
 <summary> [Expand] </summary>
 
+**Copy Data:**
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`entity`:{`name`:`"..."`, `path`:`"..."`}}}} | When in entity form copies item from an entity's data |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`item`:`"{...}"`}}} | When in entity form copies item from stored data |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`loot_table`:`"..."`}}} | When in entity form copies item from loot table |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`nbt`:`"{...}"`}}} | When in entity form copies nbt tags from stored data |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`storage`:{`name`:`"..."`, `path`:`"..."`}}}} | When in entity form copies item from an storage's data |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`run_command`:`"..."`}}} | Runs command before data is copied over to item |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`run_command2`:`"..."`}}} | Runs command after data is copied over to item |
+
 **Delete:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
