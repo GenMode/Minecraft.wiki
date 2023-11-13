@@ -428,7 +428,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 ### Settings: `v0.0 to v0.2`
 | Pack Version | Command |
 | :-: | :- |
-| v0.0 - v0.1 | `/function dev:settings` |
+| v0.0 to v0.1 | `/function dev:settings` |
 | v0.2 only | `/function settings:data_api` |
 
 ### Uninstall:
