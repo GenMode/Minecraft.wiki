@@ -281,6 +281,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0 | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
+| 1.16+ | v1.3.0 | {data:{Effects:[{`id:"data:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
 | 1.16+ | v0.0 | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds saturation when consumed |
 
 **Fireproofing:**
