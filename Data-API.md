@@ -234,10 +234,10 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 ## Items 
 
-### Modifiers
-
 <details>
 <summary> [Expand] </summary>
+
+**MODIFIERS**
 
 **Set Count:**
 | MC Version | DP Update | Modifier | Description |
@@ -256,12 +256,9 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.2+ | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-</details>
 
-### NBT Tags
 
-<details>
-<summary> [Expand] </summary>
+** NBT TAGS **
 
 **Copy Data:**
 | MC Version | DP Update | NBT Tag | Description |
@@ -330,18 +327,23 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 ## Objectives
 
 <details>
-<summary> [Expand] </summary><blockquote>
+<summary> [Expand] </summary>
 
-Set entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location: (works on [Display](https://minecraft.fandom.com/wiki/Display) entities} `[v0.2+]`
+**Attributes:**
+| MC Version | DP Update | Objective | Description |
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.1 | `dev.MaxHealth` | Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
 
-    /scoreboard players set @e[#TARGET] dev.DsplLight -1
-Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player
+**Display Light:**
+| MC Version | DP Update | Objective | Description |
+| :-: | :-: | :- | :- |
+| 1.20+ | v0.2+ | `dev.DsplLight` | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. Set to -1 to initialize
 
-    /scoreboard players set @e[#TARGET] dev.MaxHealth # (# = 1 to 40)
-    /function dev:run/entities/player/attributes/max_health/recalculate (update health)
-Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing: (light level depends on the score) `(1.17+)`
+**Set Light:**
+| MC Versions | DP Update | Objective | Description |
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.0 | `dev.SetLight` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing (light level depends on the score)
 
-    /scoreboard players set @e[#TARGET] dev.SetLight #
 </details>
 
 <br></br>
