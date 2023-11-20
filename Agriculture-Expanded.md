@@ -129,18 +129,6 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 | v1.0.0+ | `/function uninstall:agriculture_expanded` |
 </details>
 
-<details open>
-<summary> [Collapse] </summary><blockquote>
-
-**Settings Command:**
-
-    /function settings:agriculture_expanded
-
-**Uninstall Command:**
-
-    /function uninstall:agriculture_expanded
-</details>
-
 <br></br>
 <br></br>
 # History
