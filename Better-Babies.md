@@ -27,12 +27,13 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 ### Settings:
 | Pack Update | Command |
 | :-: | :- |
-| v0.6 | `/function settings:better_babies` |
+| v0.6 only | `/function gen_baby:settings` |
+| v0.6.1+ | `/function settings:better_babies` |
 
 ### Uninstall:
 | Pack Update | Command |
 | :-: | :- |
-| v0.6 | `/function uninstall:better_babies` |
+| v0.6+ | `/function uninstall:better_babies` |
 </details>
 
 <br></br>
