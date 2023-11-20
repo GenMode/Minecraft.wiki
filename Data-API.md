@@ -27,7 +27,7 @@ This doesn't make the enchantment function for you, but many actions like repair
 </details>
 
 <details>
-<summary> Custom GUIs (1.17+) [v0.2+] </summary><blockquote>
+<summary> Custom GUIs </summary><blockquote>
 
 These cutom GUIs are very modular and they only require you to have one [Barrel](https://minecraft.fandom.com/wiki/Barrel) and one [Marker](https://minecraft.fandom.com/wiki/Marker) in the same location. 
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
