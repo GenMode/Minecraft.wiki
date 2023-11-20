@@ -421,7 +421,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 # Settings & Commands
 
-<details>
+<details open>
 <summary> [Collapse] </summary>
 
 ### Settings:
