@@ -49,7 +49,7 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{`page`:`<1 - 9>`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{`page`:<`1 to 9`>}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{`page`:`#`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
 | 1.17+ | v0.2+ | data:{GUI:[{page:#, `ItemCount`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
 | 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:1b`}}}}]}]} | Sets an item in a storage to a GUI item |
@@ -290,10 +290,11 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Fireproofing:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17+ | v0.0 to v0.1 | {data:{`Fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
-| 1.17+ | v0.2+ | {data:{`fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
-| 1.17+ | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
-| 1.17+ | v0.2+ | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
+| 1.17 to 1.20.1 | v0.0 to v0.1 | {data:{`Fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
+| 1.17 to 1.20.1 | v0.2 only | {data:{`fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
+| 1.20.2+ | v1.3.0+ | {data:{`fireproof:1b`}} | Makes item invulnerable when set on fire |
+| 1.17 to 1.20.1 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
+| 1.17 to 1.20.1 | v0.2 only | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
 
 **Inventory Drop**
 | MC Version | DP Update | NBT Tag | Description |
