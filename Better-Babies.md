@@ -19,10 +19,10 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 
 <br></br>
 <br></br>
-# Settings & Uninstall
+# Settings & Commands
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 ### Settings:
 | Pack Update | Command |
