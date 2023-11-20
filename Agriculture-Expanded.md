@@ -107,10 +107,10 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 <br></br>
 <br></br>
-# Settings & Uninstall
+# Settings & Commands
 
-<details open>
-<summary> [Collapse] </summary>
+<details close>
+<summary> [Expand] </summary>
 
 ### Settings:
 
