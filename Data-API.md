@@ -421,8 +421,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 # Settings & Commands
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 ### Settings:
 | Pack Version | Command |
