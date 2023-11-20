@@ -424,7 +424,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details>
 <summary> [Collapse] </summary>
 
-### Settings: `v0.0 to v0.2`
+### Settings:
 | Pack Version | Command |
 | :-: | :- |
 | v0.0 to v0.1 | `/function dev:settings` |
