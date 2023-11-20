@@ -158,7 +158,7 @@ Walking Model:
 </details>
 
 <br></br>
-## Entities
+## Blocks
 
 ### Block Entities `1.17+` `v0.2+`
 
