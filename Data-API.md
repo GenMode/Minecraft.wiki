@@ -27,12 +27,14 @@ This doesn't make the enchantment function for you, but many actions like repair
 </details>
 
 <details>
-<summary> Custom GUIs (1.17+) [v0.2+] </summary>
+<summary> Custom GUIs (1.17+) [v0.2+] </summary><blockquote>
 
-These cutom GUIs are very modular and they only require you to have one [Barrel](https://minecraft.fandom.com/wiki/Barrel) and one [Marker](https://minecraft.fandom.com/wiki/Marker) at the same location. 
+These cutom GUIs are very modular and they only require you to have one [Barrel](https://minecraft.fandom.com/wiki/Barrel) and one [Marker](https://minecraft.fandom.com/wiki/Marker) in the same location. 
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 
-**Scores:** `(run as Marker)`
+<details>
+<summary> Scores: (run as Marker) </summary>
+
 | MC Version | DP Update | Objective | Value | Description |
 | :-: | :-: | :-: | :-: | :- |
 | 1.17+ | v0.2+ | dev.GUI | -1 | Manually initializes a GUI page, making the items present in the barrel unremovable by the player |
@@ -40,8 +42,11 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | 1.17+ | v0.2 only | dev.GUI | 1..9 | Sets the GUI to a page with a corresponding id |
 | 1.20.2+ | v1.3.0+ | dev.GUI | 1.. | Sets the GUI to a page with a corresponding id |
 | 1.17+ | v0.2+ | dev.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
+</details>
 
-**Tags:**
+<details>
+<summary> Tags: (run as Marker) </summary>
+
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{`page`:`<1 - 9>`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
@@ -59,8 +64,11 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `return_items:1b`}]} | Items are returned to a player's inventory when barrel is closed |
 | 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `StoreItems:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `store_items:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
+</details>
 
-**Functions:** `(run as Marker)`
+<details>
+<summary> Functions: (run as Marker) </summary>
+
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/drop_items` | Clears all GUIs and drops all non-GUI items stored in the marker |
@@ -85,6 +93,7 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_storage/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_storage` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_storage` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
+</details>
 </details>
 
 <details>
