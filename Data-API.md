@@ -27,78 +27,64 @@ This doesn't make the enchantment function for you, but many actions like repair
 </details>
 
 <details>
-<summary> Custom GUIs (1.17+) [v0.2+] </summary><blockquote>
+<summary> Custom GUIs (1.17+) [v0.2+] </summary>
 
-These custom GUIs use a [Barrel](https://minecraft.fandom.com/wiki/Barrel) as the inventory and a [Marker](https://minecraft.fandom.com/wiki/Marker) to store and modify the data. The result is [items](https://minecraft.fandom.com/wiki/Item) that cannot be moved or taken by players, perfect for custom features. 
-
-<details>
-<summary> How to set a GUI </summary><blockquote>
-
+These cutom GUIs are very modular and they only require you to have one [Barrel](https://minecraft.fandom.com/wiki/Barrel) and one [Marker](https://minecraft.fandom.com/wiki/Marker) at the same location. 
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 
-First you want a Barrel placed down with a Marker in the same location. You can fill the Barrel with items and then run the following command (as and at the marker) to initialize it: 
+**Scores:** `(run as Marker)`
+| MC Version | DP Update | Objective | Value | Description |
+| :-: | :-: | :-: | :-: | :- |
+| 1.17+ | v0.2+ | dev.GUI | -1 | Manually initializes a GUI page, making the items present in the barrel unremovable by the player |
+| 1.17+ | v0.2+ | dev.GUI | 0 | Sets the GUI to an "Editing..." page allowing for the creation of more pages |
+| 1.17+ | v0.2 only | dev.GUI | 1..9 | Sets the GUI to a page with a corresponding id |
+| 1.20.2+ | v1.3.0+ | dev.GUI | 1.. | Sets the GUI to a page with a corresponding id |
+| 1.17+ | v0.2+ | dev.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
 
-    /scoreboard players <target entity> set dev.GUI -1
+**Tags:**
+| MC Version | DP Update | Item NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{`page`:`<1 - 9>`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{`page`:`#`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
+| 1.17+ | v0.2+ | data:{GUI:[{page:#, `ItemCount`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
+| 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:1b`}}}}]}]} | Sets an item in a storage to a GUI item |
+| 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:"button"`}}}}]}]} | Sets an item in a storage to a GUI button. When interacted with it will run a scoreboard update |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `ConvertData:1b`}]} | Sets a page to add temporary NBT tags under `{data:{OreDict:[...]}}` to aid in detection |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `convert_data:1b`}]} | Sets a page to add temporary NBT tags under `{data:{OreDict:[...]}}` to aid in detection |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `DefaultHome:1b`}]} | Specified page is returned to when barrel is closed |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `default_home:1b`}]} | Specified page is returned to when barrel is closed |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `KeepItems:1b`}]} | Items are no longer returned to a player's inventory when  swapping to the specified page unless the location of an item conflicts with the other page's GUI |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `keep_items:1b`}]} | Items are no longer returned to a player's inventory when swapping to the specified page unless the location of an item conflicts with the other page's GUI |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `RetrunItems:1b`}]} | Items are returned to a player's inventory when barrel is closed |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `return_items:1b`}]} | Items are returned to a player's inventory when barrel is closed |
+| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `StoreItems:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `store_items:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
 
-From there on you can keep setting up to 9 GUIs, to switch between them just run the same command again but instead set it from 1-9 corresponding with which page is saved. You can also set it to 0 for an `"Editing..."` page to modify new GUIs to add
-
-<br>**WARNING:** If the Marker is killed and the storage function is on there may be loss of items. To prevent this make sure to run the following command to make it drop its (non-GUI) inventory</br>
-
-<br></br>
-### Setting GUIs through `/data` command:
-Adding items then running scores is easy enough, but some projects require you to have the GUI ready the moment the Marker is loaded in. Thankfully you can modify the data using the `/data modify` command
-
-
-**REQUIRED:** Modify GUI items:
-
-    /data modify entity <target entity> data.GUI[{page:<1-9>}].Items set value [{...}]
-- Example: `{Slot:15b,id:"minecraft:stone",Count:48b,tag:{data:{GUI:"button"}}}`
-
-
-**REQUIRED:** Modify `ItemCount` (must match number of GUI items in the page):
-
-    /data modify entity <target entity> data.GUI[{page:<1-9>}.ItemCount set value ...
-
-**REQUIRED:** Set page (also identifies the Marker as a GUI):
-
-    /scoreboard players set <target entity> dev.GUI <1-9>
-</details>
-
-<details>
-<summary> What are "buttons"? </summary><blockquote>
-
-When an item with the nbt `"{tag:{data:{GUI:button}}}"` is in the GUI this will be counted as a button. As with all GUI items it cannot be grabbed but when clicked the Marker entity will gain a score on the objective `dev.GUIbutton` corresponding to the button's slot number so as to be detected for interactive purposes.
-</details>
-
-<details>
-<summary> Other things you can do with GUIs </summary><blockquote>
-
-There are various commands you can run to change how the GUI is interacted with
-
- Remove selected page: 
-
-    /function dev:run/blocks/containers/gui/pages/remove/page_<1-9>
- Set GUI to return to selected page when closed:
-
-    /function dev:run/blocks/containers/gui/pages/set_as_home/page_<1-9>
-
-    /data modify entity <target entity> data.GUI[{page:<1-9>}.DefaultHome set value 1b
- Set page to keep items when switched:
-
-    /function dev:run/blocks/containers/gui/pages/set_as_storage/page_<1-9>
-
-    /data modify entity <target entity> data.GUI[{page:<1-9>}].StoreItems set value 1b 
-Set to add temporary nbt to items under `{tag:{data:{OreDict:[...]}}}` to aid detection:
-
-    /function dev:run/blocks/containers/gui/pages/set_to_convert_nbt/page_<1-9>
-
-    /data modify entity <target entity> data.GUI[{page:<1-9>}].ConvertData set value 1b
-Set to return items when GUI is closed:
-
-    /function dev:run/blocks/containers/gui/pages/set_to_return_items/page_<1-9>
-
-    /data modify entity <target entity> data.GUI[{page:<1-9>}.ReturnItems set value 1b
-</details>
+**Functions:** `(run as Marker)`
+| MC Version | DP Update | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/drop_items` | Clears all GUIs and drops all non-GUI items stored in the marker |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/remove` | Clears all GUIs and drops all non-GUI items stored in the marker |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/switch_pages` {`pageA`:`#`, `pageB`:`#`} | Switches the id of both pages (also works with empty page slots) |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/remove/page_#` | Removes specified GUI page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_page` {`page`:`#`} | Removes specified GUI page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_button` {`page`:`#`, `slot`:`#`} | Sets a specific `slot` in a specific page as a GUI `button` |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_button` {`page`:`#`, `slot`:`#`} | Removes a `button` from a specific `slot` on a specific page |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_convert_nbt/page_#` | Sets the nbt tag `ConvertData:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_convert_data` {`page`:`#`} | Sets the nbt tag `convert_data:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_convert_data` {`page`:`#`} | Removes the nbt tag `convert_data:1b` from specified page |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_home/page_#` | Sets the nbt tag `DefaultHome:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_default_home` {`page`:`#`} | Sets the nbt tag `default_home:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_default_home` | Removes the nbt tag `default_home:1b` from all pages |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items/page_#` | Sets the nbt tag `KeepItems:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items` {`page`:`#`} | Sets the nbt tag `keep_items:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_keep_items` {`page`:`#`}  | Removes the nbt tag `keep_items:1b` from specified page |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_return_items/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_return_items` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_return_items` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
+| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_storage/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_storage` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_storage` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
 </details>
 
 <details>
