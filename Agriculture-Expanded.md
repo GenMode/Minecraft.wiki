@@ -116,17 +116,17 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 | Pack Update | Command | Description |
 | :-: | :- | :- |
-| v1.0.0 | `/function gamerule:agriculture_expanded/use_templates` {`set`:"<`true\|false`>"} | Toggles if the smithing table uses templates for trimming custom items |
-| v1.0.0 | `/function gamerule:agriculture_expanded/change_breeding` {`set`:"<`true\|false`>"} | Toggles all breeding changes made by the datapack |
-| v1.0.0 | `/function gamerule:agriculture_expanded/april_fools_gene` {`set`:"<`true\|false`>"} | An easter egg from an old datapack of mine. Gives wolves nonsense stats |
-| v1.0.0 | `/function gamerule:agriculture_expanded/change_fishing` {`set`:"<`true\|false`>"} | Toggles all fishing changes made by the datapack |
-| v1.0.0 | `/function gamerule:agriculture_expanded/fishing_hazards` {`set`:"<`true\|false`>"} | Toggles whether hazards can be fished up by players |
-| v1.0.0 | `/function gamerule:agriculture_expanded/force_biome` {`set`:"<`vanilla\|none\|caves\|deserts`>"} | Sets all fishing loot to one loot table `(mainly for development purposes)` |
+| v1.0.0+ | `/function gamerule:agriculture_expanded/use_templates` {`set`:"<`true\|false`>"} | Toggles if the smithing table uses templates for trimming custom items |
+| v1.0.0+ | `/function gamerule:agriculture_expanded/change_breeding` {`set`:"<`true\|false`>"} | Toggles all breeding changes made by the datapack |
+| v1.0.0+ | `/function gamerule:agriculture_expanded/april_fools_gene` {`set`:"<`true\|false`>"} | An easter egg from an old datapack of mine. Gives wolves nonsense stats |
+| v1.0.0+ | `/function gamerule:agriculture_expanded/change_fishing` {`set`:"<`true\|false`>"} | Toggles all fishing changes made by the datapack |
+| v1.0.0+ | `/function gamerule:agriculture_expanded/fishing_hazards` {`set`:"<`true\|false`>"} | Toggles whether hazards can be fished up by players |
+| v1.0.0+ | `/function gamerule:agriculture_expanded/force_biome` {`set`:"<`vanilla\|none\|caves\|deserts`>"} | Sets all fishing loot to one loot table `(mainly for development purposes)` |
 
 ### Uninstall:
 | Pack Update | Command |
 | :-: | :- |
-| v1.0.0 | `/function uninstall:agriculture_expanded` |
+| v1.0.0+ | `/function uninstall:agriculture_expanded` |
 </details>
 
 <details open>
