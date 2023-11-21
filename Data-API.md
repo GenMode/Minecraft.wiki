@@ -160,6 +160,9 @@ Walking Model:
 <br></br>
 ## Blocks
 
+<details>
+<summary> [Expand] </summary>
+
 ### Block Entities `1.17+`
 
 Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
@@ -172,6 +175,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | v0.2+ | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) |
 | v0.2+ | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) |
 | v0.2+ | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) |
+</details>
 
 <br></br>
 ## Functions
