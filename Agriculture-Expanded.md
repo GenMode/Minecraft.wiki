@@ -9,7 +9,7 @@ A lot of [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) features are u
 <br></br>
 <br></br>
 # Features
-## Custom Development Support
+### Custom Development Support
 <details>
 <summary> Custom Genes </summary><blockquote
 
@@ -34,7 +34,7 @@ Notes:
 </details>
 
 <br></br>
-## Blocks
+### Blocks
 <details>
 <summary> Crafter </summary><blockquote>
 
@@ -48,7 +48,7 @@ You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/
 
 
 <br></br>
-## Entities
+### Entities
 <details>
 <summary> Genetics </summary><blockquote>
 
@@ -68,7 +68,7 @@ A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed throug
 </details>
 
 <br></br>
-## Items
+### Items
 <details>
 <summary> Bait </summary><blockquote>
 
