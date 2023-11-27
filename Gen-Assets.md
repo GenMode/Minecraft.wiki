@@ -12,6 +12,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 
 <details open>
 <summary> [Collapse] </summary>
+<br>
 
 **Compatability:**
 | Datapacks | Mods |
