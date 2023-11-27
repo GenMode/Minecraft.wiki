@@ -9,7 +9,7 @@ This datapack was made when I realized a lot of my API's features should be more
 <br></br>
 <br></br>
 # Features
-## Custom Development Support
+### Custom Development Support
 <details>
 <summary> Custom Durability (1.17+) [v0.2+] </summary><blockquote>
 
@@ -158,7 +158,7 @@ Walking Model:
 </details>
 
 <br></br>
-## Blocks
+### Blocks
 
 <details>
 <summary> [Expand] </summary>
@@ -178,7 +178,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 </details>
 
 <br></br>
-## Functions
+### Functions
 
 <details>
 <summary> [Expand] </summary>
@@ -239,7 +239,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 </details>
 
 <br></br>
-## Items 
+### Items 
 
 <details>
 <summary> [Expand] </summary>
@@ -347,7 +347,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 </details>
     
 <br></br>
-## Objectives
+### Objectives
 
 <details>
 <summary> [Expand] </summary>
@@ -370,7 +370,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 </details>
 
 <br></br>
-## Predicates
+### Predicates
 
 <details>
 <summary> [Expand] </summary>
