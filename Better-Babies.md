@@ -9,7 +9,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 <br></br>
 <br></br>
 # Features
-## Entities
+### Entities
 *A list of babies that were modified*
 | Temperment | Mob |
 |:-|:-:|
