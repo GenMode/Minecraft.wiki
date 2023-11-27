@@ -11,8 +11,8 @@ Note: This is very WIP but I'll be updating this periodically as I go
 
 <br></br>
 <br></br>
-# Compatibility
-
+# Features
+### Compatability
 | Datapacks | Mods |
 | :-: | :-: |
 | TBA | TBA |
