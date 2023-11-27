@@ -8,11 +8,15 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 
 <br></br>
 <br></br>
-# Compatibility
+# Features
+
+<details open>
+<summary> Compatability </summary>
 
 | Datapacks | Mods |
 | :-: | :-: |
 | [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded (Wiki)[WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies (Wiki)")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/v9Glpky.png "Better Elytras (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) [![](https://i.imgur.com/UXD2smM.png "Inventory Blocks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) [![](https://i.imgur.com/bSQFOMe.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) | N/A |
+</details>
 
 <br></br>
 <br></br>
