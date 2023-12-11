@@ -17,20 +17,18 @@ Instead of being hardcoded into the datapack, genes are instead uploaded to an N
 
 <br></br>
 Commands to add genes:
+    function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:#}
+    function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:{min:#INT, max:#INT}}
+    function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:{entity:"#NAME", nbt:"#PATH"}
 
-    /data modify storage gen_agrex:genetics Entities.#MOBNAME.gene#.{Init:#, Name:'{#TEXT}', Score:#}
-    /data modify storage gen_agrex:genetics Entities.#MOBNAME.gene#.{Init:{min:#, max:#}, Name:'{#JSONTEXT}', Score:{min:#, max:#}}
 Arguments:
-- Init: This is the level of expression the gene starts on
+- Value: This is the level of expression the gene starts on
 - Name: This is the display name for when the gene is viewed with the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Uses the JSON text format
-- Score: This sets the levels of expression the gene can have. If not set as a range then the provided number will be set as the max and the min will be assumed to be 0
+- Score: This sets the levels of expression the gene can have
 
 <br></br>
 Notes:
-- Only vanilla breedable mobs have the potential for genes
-- The `#MOBNAME` has to be capitalized
-- `Cats`, `Llamas`, and `Horses` are all used plurally instead of singularly
-- Mobs have a maximum of 5 genes possible. This must be taken into account when adding custom genes
+- All breedable mobs have the potential for genes even modded ones
 </details>
 
 <br></br>
