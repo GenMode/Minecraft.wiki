@@ -30,6 +30,7 @@ Arguments:
 <br></br>
 Notes:
 - All breedable mobs have the potential for genes even modded ones
+- Giving a mob the tag `data.Entity` will prevent it from gaining these genes
 </details>
 
 <br></br>
