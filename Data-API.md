@@ -11,12 +11,16 @@ This datapack was made when I realized a lot of my API's features should be more
 # Features
 ### Custom Development Support
 <details>
-<summary> Custom Durability (1.17+) [v0.2+] </summary><blockquote>
+<summary> Custom Durability </summary><blockquote>
 
-Uses nbt tags to provide a custom durability system for tools and armor. All you nned to do is set the Dbt tag and it will calculate the rest for you as you use it
+Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it does the rest for you
 
-    {data:{Durability:{Dbt:#}}}
-
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.17 to 1.20.1 | v0.2 only | {data:{Durability:{`Dbt`:`#`}}} | Sets the custom durability of an item |
+| 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`dbt`:`#`}}} | Sets the custom durability of an item |
+| 1.17 to 1.20.1 | v0.2 only | {data:{Durability:{`BaseDbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
+| 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`base_dbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
 </details>
 
 <details>
@@ -192,9 +196,9 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Calculate:**
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`input`:`#`}} <br>`/function dev:run/commands/calculate` {args:{input:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> | sets the calculator's input (defaults to 0) |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`input2`:`#`}} <br>`/function dev:run/commands/calculate` {args:{input2:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> | sets the calculator's second input (defaults to 0) |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>`/function dev:run/commands/calculate` {args:{operation:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> | sets the calculator's operation (defaults to "add") |
+| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`input`:`#`}} <br>`/function dev:run/commands/calculate` {args:{input:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`min`:`#`, `max`:`#`}}}</br> | sets the calculator's input (defaults to 0) |
+| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`input2`:`#`}} <br>`/function dev:run/commands/calculate` {args:{input2:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`min`:`#`, `max`:`#`}}}</br> | sets the calculator's second input (defaults to 0) |
+| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>`/function dev:run/commands/calculate` {args:{operation:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`min`:`#`, `max`:`#`}}}</br> | sets the calculator's operation (defaults to "add") |
 | 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`output`:`feedback`}} <br>`/function dev:run/commands/calculate` {args:{output:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{output:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{output:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{output:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> | sets the calculator's output (defaults to "feedback"). Adding "feedback:1b" anywhere within `output:{...}` will run a feedback text as well |
 
 **Disable Hoppers:**
@@ -206,7 +210,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.2 only | `/function dev:run/commands/drop_item/armor.` ... <br>`/function dev:run/commands/drop_item/container.` ...</br> <br>`/function dev:run/commands/drop_item/weapon.` ...</br> | Set an item to drop at a specified slot in a player (or entity)'s inventory |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/commands/drop_item` {name:"`armor.`\|`container.`\|`weapon.` ...", slot:"`Slot:...b`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.20.2+ | v1.3.0+ | `/function dev:run/commands/drop_item` {name:"`armor.`\|`container.`\|`weapon.` ...", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
     
 **Feedback Null:**
 | MC Version | DP Update | Command | Description |
@@ -313,7 +317,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **No Fuel:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17+ | v0.2+ | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| 1.17 to 1.20.1 | v0.2 only | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| 1.20.2+ | v1.3.0+ | {data:{`no_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
 
 **Original Name:**
 | MC Version | DP Update | NBT Tag | Description |
