@@ -17,6 +17,7 @@ Instead of being hardcoded into the datapack, genes are instead uploaded to an N
 
 <br></br>
 Commands to add genes:
+
     function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:#}
     function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:{min:#INT, max:#INT}}
     function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:{entity:"#NAME", nbt:"#PATH"}
