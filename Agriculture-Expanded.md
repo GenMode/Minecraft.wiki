@@ -100,7 +100,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 | Angler's Manual | Botanist's Manual | Rancher's Manual|
 | :-: | :-: | :-: |
-| ![](https://i.imgur.com/9HWjQ5v.png) <br>Gives info about fishing loot. Has cycleable modes between "Fish", "Treasure" and "Junk". Can also be used on the Fishing Cages</br> | ![](https://i.imgur.com/p1zj5Ls.png) <br>TBA</br> | ![](https://i.imgur.com/6Y189s6.png)  <br>Displays the genetics of breedable mobs as well as important stats such as health, age, and mutation rate</br> |
+| ![](https://i.imgur.com/9HWjQ5v.png) <br>Gives info about fishing loot. Has cycleable modes between "Fish", "Treasure" and "Junk". Can also be used on the Fishing Cages</br> | ![](https://i.imgur.com/p1zj5Ls.png) <br>TBA</br> | ![](https://i.imgur.com/UePQsQW.png)  <br>Displays the genetics of breedable mobs as well as important stats such as health, age, and mutation rate</br> |
 </details>
 
 
