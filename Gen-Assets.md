@@ -53,7 +53,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | 1.18v2.5 | Mar-13th-2023 | Updated textures for [Better Brewing](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) |
 | 1.19v2.6 | Apr-4th-2023 | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | 1.20v2.7 | Jun-19th-2023 | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| 1.20v2.8 | TBA | TBA |
+| 1.20v0.2.8 | Dec-6th-2023 | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 </display>
 
 <br></br>
