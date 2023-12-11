@@ -55,7 +55,8 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{`page`:<`1 to 9`>}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{`page`:`#`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
-| 1.17+ | v0.2+ | data:{GUI:[{page:#, `ItemCount`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
+| 1.17+ | v0.2 only | data:{GUI:[{page:#, `ItemCount`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
+| 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `item_count`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
 | 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:1b`}}}}]}]} | Sets an item in a storage to a GUI item |
 | 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:"button"`}}}}]}]} | Sets an item in a storage to a GUI button. When interacted with it will run a scoreboard update |
 | 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `ConvertData:1b`}]} | Sets a page to add temporary NBT tags under `{data:{OreDict:[...]}}` to aid in detection |
@@ -275,13 +276,12 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Copy Data:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`entity`:{`name`:`"..."`, `path`:`"..."`}}}} | When in entity form copies item from an entity's data |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`entity`:`"..."`, `nbt`:`"..."`}}} | When in entity form copies item from an entity's data |
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`item`:`"{...}"`}}} | When in entity form copies item from stored data |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`loot`:`"..."`}}} | When in entity form copies item from loot table |
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`loot_table`:`"..."`}}} | When in entity form copies item from loot table |
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`nbt`:`"{...}"`}}} | When in entity form copies nbt tags from stored data |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`storage`:{`name`:`"..."`, `path`:`"..."`}}}} | When in entity form copies item from an storage's data |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`run_command`:`"..."`}}} | Runs command before data is copied over to item |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`run_command2`:`"..."`}}} | Runs command after data is copied over to item |
+| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`storage`:`"..."`, `path`:`"..."`}}} | When in entity form copies item from an storage's data |
 
 **Delete:**
 | MC Version | DP Update | NBT Tag | Description |
@@ -331,13 +331,18 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.16+ | v0.0 to v0.2 | {data:{`ReturnItem`:`"minecraft:bowl"`}} <br>{data:{`ReturnItem`:`"minecraft:bucket"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed |
 | 1.16+ | v1.3.0+ | {data:{`return_item`:`"minecraft:bowl"`}} <br>{data:{`return_item`:`"minecraft:bucket"`}}</br> <br>{data:{`return_item`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`return_item`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed |
 
+**Run Command**
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.20.2+ | v1.3.0+ | {data:{`run_command`:"`...`"}} | Runs a command when the item is spawned |
+
 **Summon:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.2 only | {`summon`:`"..."`} | Summon an `entity` in the place of the `item` when thrown |
-| 1.20.2+ | v1.3.0+ | {summon:{`copy_motion:1b`}} | Copies motion data of the item to spawned entity (optional) |
-| 1.20.2+ | v1.3.0+ | {summon:{`position`:`"..."`}} | Specifies a location for the entity summoned to spawn at (optional) |
-| 1.20.2+ | v1.3.0+ | {summon:{`type`:`"..."`}} | Summon any `entity` in place of the `item` when thrown |
+| 1.20.2+ | v1.3.0+ | {data:{summon:{`copy_motion:1b`}}} | Copies motion data of the item to spawned entity (optional) |
+| 1.20.2+ | v1.3.0+ | {data:{summon:{`position`:`"..."`}}} | Specifies a location for the entity summoned to spawn at (optional) |
+| 1.20.2+ | v1.3.0+ | {data:{summon:{`type`:`"..."`}}} | Summon any `entity` in place of the `item` when thrown |
 
 **Use:**
 | MC Version | DP Update | NBT Tag | Description |
