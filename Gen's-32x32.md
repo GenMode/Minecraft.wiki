@@ -36,7 +36,7 @@ Note: This is very WIP but I'll be updating this periodically as I go
 
 | Preview Images |
 | :-: |
-| [![](https://i.imgur.com/AkKevl7.png "Maps and other papers")](https://i.imgur.com/B7N8GUN.png) [![](https://i.imgur.com/i6FAzjn.png "Assorted mob drops")](https://i.imgur.com/2sxWZ5J.png) [![](https://i.imgur.com/5Aq41qY.png "Powders and dusts")](https://i.imgur.com/t61FStB.png) [![](https://i.imgur.com/fiD2EKs.png "A collection of music discs")](https://i.imgur.com/DeVdUZg.png) [![](https://i.imgur.com/67wz4Lp.png "Slimes and membranes")](https://i.imgur.com/TZRuSsc.png) [![](https://i.imgur.com/JibcvYY.png "Sticks")](https://i.imgur.com/2W3BVPs.png) |
+| [![](https://i.imgur.com/AWVjpSi.png "Maps and other papers")](https://i.imgur.com/B7N8GUN.png) [![](https://i.imgur.com/24fU3vq.png "Assorted mob drops")](https://i.imgur.com/2sxWZ5J.png) [![](https://i.imgur.com/O411XNS.png "Powders and dusts")](https://i.imgur.com/t61FStB.png) [![](https://i.imgur.com/QmhhzAm.png "A collection of music discs")](https://i.imgur.com/DeVdUZg.png) [![](https://i.imgur.com/h8rNSjX.png "Slimes and membranes")](https://i.imgur.com/TZRuSsc.png) [![](https://i.imgur.com/wjrQNUx.png "Sticks")](https://i.imgur.com/2W3BVPs.png) |
 
 | Screenshots |
 | :-: |
