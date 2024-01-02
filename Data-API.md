@@ -17,9 +17,9 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.1 | v0.2 only | {data:{Durability:{`Dbt`:`#`}}} | Sets the custom durability of an item |
+| 1.17 to 1.20.2 | v0.2 only | {data:{Durability:{`Dbt`:`#`}}} | Sets the custom durability of an item |
 | 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`dbt`:`#`}}} | Sets the custom durability of an item |
-| 1.17 to 1.20.1 | v0.2 only | {data:{Durability:{`BaseDbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
+| 1.17 to 1.20.2 | v0.2 only | {data:{Durability:{`BaseDbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
 | 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`base_dbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
 </details>
 
@@ -53,21 +53,21 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{`page`:<`1 to 9`>}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
+| 1.17 to 1.20.2 | v0.2 only | data:{GUI:[{`page`:<`1 to 9`>}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{`page`:`#`}]} | **REQUIRED!!!!!** Specifies the id for a GUI page |
 | 1.17+ | v0.2 only | data:{GUI:[{page:#, `ItemCount`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `item_count`:`#`}]} | **REQUIRED!!!!!** Must match the number of GUI items |
 | 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:1b`}}}}]}]} | Sets an item in a storage to a GUI item |
 | 1.17+ | v0.2+ | data:{GUI:[{page:#, Items:[{Slot:#, Item:{tag:{data:{`GUI:"button"`}}}}]}]} | Sets an item in a storage to a GUI button. When interacted with it will run a scoreboard update |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `ConvertData:1b`}]} | Sets a page to add temporary NBT tags under `{data:{OreDict:[...]}}` to aid in detection |
+| 1.17 to 1.20.2 | v0.2 only | data:{GUI:[{page:#, `ConvertData:1b`}]} | Sets a page to add temporary NBT tags under `{data:{OreDict:[...]}}` to aid in detection |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `convert_data:1b`}]} | Sets a page to add temporary NBT tags under `{data:{OreDict:[...]}}` to aid in detection |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `DefaultHome:1b`}]} | Specified page is returned to when barrel is closed |
+| 1.17 to 1.20.2 | v0.2 only | data:{GUI:[{page:#, `DefaultHome:1b`}]} | Specified page is returned to when barrel is closed |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `default_home:1b`}]} | Specified page is returned to when barrel is closed |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `KeepItems:1b`}]} | Items are no longer returned to a player's inventory when  swapping to the specified page unless the location of an item conflicts with the other page's GUI |
+| 1.17 to 1.20.2 | v0.2 only | data:{GUI:[{page:#, `KeepItems:1b`}]} | Items are no longer returned to a player's inventory when  swapping to the specified page unless the location of an item conflicts with the other page's GUI |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `keep_items:1b`}]} | Items are no longer returned to a player's inventory when swapping to the specified page unless the location of an item conflicts with the other page's GUI |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `RetrunItems:1b`}]} | Items are returned to a player's inventory when barrel is closed |
+| 1.17 to 1.20.2 | v0.2 only | data:{GUI:[{page:#, `RetrunItems:1b`}]} | Items are returned to a player's inventory when barrel is closed |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `return_items:1b`}]} | Items are returned to a player's inventory when barrel is closed |
-| 1.17 to 1.20.1 | v0.2 only | data:{GUI:[{page:#, `StoreItems:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
+| 1.17 to 1.20.2 | v0.2 only | data:{GUI:[{page:#, `StoreItems:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
 | 1.20.2+ | v1.3.0+ | data:{GUI:[{page:#, `store_items:1b`}]} | Items placed in the barrel's inventory will be stored in the GUI page when swapping to other pages |
 </details>
 
@@ -76,38 +76,41 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/drop_items` | Clears all GUIs and drops all non-GUI items stored in the marker |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/drop_items` | Clears all GUIs and drops all non-GUI items stored in the marker |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/remove` | Clears all GUIs and drops all non-GUI items stored in the marker |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/switch_pages` {`pageA`:`#`, `pageB`:`#`} | Switches the id of both pages (also works with empty page slots) |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/remove/page_#` | Removes specified GUI page |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/remove/page_#` | Removes specified GUI page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_page` {`page`:`#`} | Removes specified GUI page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_button` {`page`:`#`, `slot`:`#`} | Sets a specific `slot` in a specific page as a GUI `button` |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_button` {`page`:`#`, `slot`:`#`} | Removes a `button` from a specific `slot` on a specific page |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_convert_nbt/page_#` | Sets the nbt tag `ConvertData:1b` on specified page |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_convert_nbt/page_#` | Sets the nbt tag `ConvertData:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_convert_data` {`page`:`#`} | Sets the nbt tag `convert_data:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_convert_data` {`page`:`#`} | Removes the nbt tag `convert_data:1b` from specified page |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_home/page_#` | Sets the nbt tag `DefaultHome:1b` on specified page |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_home/page_#` | Sets the nbt tag `DefaultHome:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_default_home` {`page`:`#`} | Sets the nbt tag `default_home:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_default_home` | Removes the nbt tag `default_home:1b` from all pages |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items/page_#` | Sets the nbt tag `KeepItems:1b` on specified page |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items/page_#` | Sets the nbt tag `KeepItems:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items` {`page`:`#`} | Sets the nbt tag `keep_items:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_keep_items` {`page`:`#`}  | Removes the nbt tag `keep_items:1b` from specified page |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_return_items/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_return_items/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_return_items` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_return_items` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
-| 1.17 to 1.20.1 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_storage/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
+| 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_storage/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_storage` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
 | 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_storage` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
 </details>
 </details>
 
 <details>
-<summary> Custom Hats (1.17+) [v0.2+] </summary><blockquote>
+<summary> Custom Hats </summary><blockquote>
+Swaps out between two items and their custom model data to simulate a hat function. Works on entities as well.
 
-Allows the ability to create an item that switches between two modes depending on where it is. When it is on your head its `id` and `CustomModelData` will match the details specified in the `hat_on` tag, when in your inventory they will match the `hat_off` tag instead. 
-
-    {data:{CustomHatData:{hat_off:{id:"minecraft:...", CustomModeldata:...}}}}
-    {data:{CustomHatData:{hat_on:{id:"minecraft:...", CustomModeldata:...}}}}
+| MC Version | DP Update | NBT Tag | Description | 
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.2+| {data:{CustomHatData:{`hat_off`:`{...}`}}} | Sets the data for the item when not on a player/entity's head |
+| 1.17+ | v0.2+| {data:{CustomHatData:{`hat_on`:`{...}`}}} | Sets the data for the item when on a player/entity's head |
+| 1.17+ | v0.2+| {data:{CustomHatData:{hat_`<on\|off>`:{`id`:`"..."`}}}} | Sets the item's ID depending on its slot location |
+| 1.17+ | v0.2+| {data:{CustomHatData:{hat_`<on\|off>`:{`CustomModelData`:`#`}}}} | Sets the item's model data depending on its slot location |
 </details>
 
 <details>
@@ -298,11 +301,11 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Fireproofing:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.1 | v0.0 to v0.1 | {data:{`Fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
-| 1.17 to 1.20.1 | v0.2 only | {data:{`fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
+| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`Fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
+| 1.17 to 1.20.2 | v0.2 only | {data:{`fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
 | 1.20.2+ | v1.3.0+ | {data:{`fireproof:1b`}} | Makes item invulnerable when set on fire |
-| 1.17 to 1.20.1 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
-| 1.17 to 1.20.1 | v0.2 only | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
+| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
+| 1.17 to 1.20.2 | v0.2 only | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
 
 **Inventory Drop**
 | MC Version | DP Update | NBT Tag | Description |
@@ -317,7 +320,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **No Fuel:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.1 | v0.2 only | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| 1.17 to 1.20.2 | v0.2 only | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
 | 1.20.2+ | v1.3.0+ | {data:{`no_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
 
 **Original Name:**
