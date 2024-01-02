@@ -25,9 +25,13 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 
 <details>
 <summary> Custom Enchantments (1.17+) </summary><blockquote>
-This doesn't make the enchantment function for you, but many actions like repairing in an anvil will clear an enchantment from the `Enchantments:[...]` tag. With this though it'll replace it as soon as it's cleared giving it a functional persistence, as well as be able to specify the name that shows up as well
+This fixes enchantments from clearing after an item is modified by readding them to the `Enchantments:[...]` item tag. This does not decide an enchantment's functionality other than that
 
-    {data:{Enchantments:[{id:"...", lvl:..., Name:'{"...":"..."}'}]}}
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.0+ | {data:{Enchantments:[{`id`:`"..."`}]}} | Sets the id data of a dummy enchantment |
+| 1.17+ | v0.0+ | {data:{Enchantments:[{`lvl`:`...`}]}} | Sets the level data of a dummy enchantment |
+| 1.17+ | v0.0+ | {data:{Enchantments:[{Name:'{"...":"..."}'}]}} | Sets the display name of a dummy enchantment |  
 </details>
 
 <details>
