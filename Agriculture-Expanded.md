@@ -71,14 +71,14 @@ A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed throug
 <summary> Fishing </summary>
 
 **Cage Loot**
-| TBA |
-| :-: |
-| |
+| Biome Group | Common | Uncommon | Rare | Very Rare |
+| :-: | :-: | :-: | :-: | :-: |
+| TBA | / | / | / | / |
 
 **Fish Loot**
-| TBA |
-| :-: |
-| |
+| Biome Group | Common | Uncommon | Rare | Very Rare |
+| :-: | :-: | :-: | :-: | :-: |
+| TBA | / | / | / | / |
 
 **Junk Loot**
 | Biome Group | Common | Uncommon | Rare | Very Rare |
@@ -89,9 +89,9 @@ A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed throug
 | TBA | / | / | / | / |
 
 **Treasure Loot**
-| TBA |
-| :-: |
-| |
+| Biome Group | Common | Uncommon | Rare | Very Rare |
+| :-: | :-: | :-: | :-: | :-: |
+| TBA | / | / | / | / |
 </details>
 
 
