@@ -54,18 +54,45 @@ You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/
 
 A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed through the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Breedable mobs are given (mostly loot-based) genetics that can be raised or lowered through [breeding](https://minecraft.fandom.com/wiki/Breeding). Each child will be produced with an average between its parents' stats then a "Mutation Rate" score will be rolled on top of that. The higher the mutation rate the more likely a gene's expression will increase or decrease from there.
 
-
 **Notes:**
 - You can customize genes with [commands](https://minecraft.fandom.com/wiki/Commands)
 - [Horse](https://minecraft.fandom.com/wiki/Horse) stats and [Panda](https://minecraft.fandom.com/wiki/Panda) genes can be viewed with the Rancher's Manual as well
 - If you want a mob exempt from the genetics system you can give it the [tag](https://minecraft.fandom.com/wiki/Commands/tag) "`data.Entity`" which disables that
 
-
 |Gallery|
 | :-: |
 | [![](https://i.imgur.com/sNSnrc9.jpg "Posted to Twitter Jul-16-2023")](https://twitter.com/DatapackGen/status/1680815080597000193) |
-
 </details>
+
+
+<br></br>
+### Gameplay
+<details>
+<summary> Fishing </summary>
+
+**Cage Loot**
+| TBA |
+| :-: |
+| |
+
+**Fish Loot**
+| TBA |
+| :-: |
+| |
+
+**Junk Loot**
+| Biome Group | Common | Uncommon | Rare | Very Rare |
+| :-: | :-: | :-: | :-: | :-: |
+| Caves | [![](https://i.imgur.com/4SNGHlV.png "Foliage 15.0% (ONLY in lush caves)")]()  | [![](https://i.imgur.com/i7wncRM.png "Bone 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Bone) [![](https://i.imgur.com/iku3R63.png "Bowl 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Bowl) [![](https://i.imgur.com/SmObU38.png "Flower Pot 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Flower_Pot) [![](https://i.imgur.com/p3h7cmH.png "Leather 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather) [![](https://i.imgur.com/OWuMH9Y.png "Leather Boots 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather_Boots) [![](https://i.imgur.com/CuZiEHH.png "Rotten Flesh 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Rotten_Flesh) [![](https://i.imgur.com/9C3h89y.png "Water Bottle 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Water_Bottle) | [![](https://i.imgur.com/86ZGR36.png "Glow Ink Sac 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Glow_Ink_Sac) [![](https://i.imgur.com/2IOfes6.png "Stick 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Stick) [![](https://i.imgur.com/nRSbcid.png "String 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/String) [![](https://i.imgur.com/CM4umNU.png "Moss Block 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Moss_Block) | [![](https://i.imgur.com/evnoh7M.png "Fishing Rods 0.5%")](https://minecraft.fandom.com/wiki/Fishing_Rod) [![](https://i.imgur.com/NLetnsR.png "Tools 0.5%")](https://minecraft.fandom.com/wiki/Tool) |
+| Deserts | [![](https://i.imgur.com/4SNGHlV.png "Foliage 15.0% (ONLY in lush caves)")]()  | [![](https://i.imgur.com/i7wncRM.png "Bone 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Bone) [![](https://i.imgur.com/iku3R63.png "Bowl 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Bowl) [![](https://i.imgur.com/SmObU38.png "Flower Pot 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Flower_Pot) [![](https://i.imgur.com/p3h7cmH.png "Leather 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather) [![](https://i.imgur.com/OWuMH9Y.png "Leather Boots 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather_Boots) [![](https://i.imgur.com/CuZiEHH.png "Rotten Flesh 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Rotten_Flesh) [![](https://i.imgur.com/9C3h89y.png "Water Bottle 11.15% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Water_Bottle) | [![](https://i.imgur.com/86ZGR36.png "Glow Ink Sac 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Glow_Ink_Sac) [![](https://i.imgur.com/2IOfes6.png "Stick 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Stick) [![](https://i.imgur.com/nRSbcid.png "String 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/String) [![](https://i.imgur.com/CM4umNU.png "Moss Block 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Moss_Block) | [![](https://i.imgur.com/evnoh7M.png "Fishing Rods 0.5%")](https://minecraft.fandom.com/wiki/Fishing_Rod) [![](https://i.imgur.com/NLetnsR.png "Tools 0.5%")](https://minecraft.fandom.com/wiki/Tool) |
+| Forests | TBA | TBA | TBA | TBA |
+
+**Treasure Loot**
+| TBA |
+| :-: |
+| |
+</details>
+
 
 <br></br>
 ### Items
