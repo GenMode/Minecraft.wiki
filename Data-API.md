@@ -11,7 +11,7 @@ This datapack was made when I realized a lot of my API's features should be more
 # Features
 ### Custom Development Support
 <details>
-<summary> Custom Durability </summary><blockquote>
+<summary> Custom Durability </summary>
 
 Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it does the rest for you
 
@@ -24,7 +24,7 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 </details>
 
 <details>
-<summary> Custom Enchantments </summary><blockquote>
+<summary> Custom Enchantments </summary>
 This fixes enchantments from clearing after an item is modified by readding them to the `Enchantments:[...]` item tag. This does not decide an enchantment's functionality other than that
 
 | MC Version | DP Update | NBT Tag | Description |
@@ -35,7 +35,7 @@ This fixes enchantments from clearing after an item is modified by readding them
 </details>
 
 <details>
-<summary> Custom GUIs </summary><blockquote>
+<summary> Custom GUIs </summary>
 
 These cutom GUIs are very modular and they only require you to have one [Barrel](https://minecraft.fandom.com/wiki/Barrel) and one [Marker](https://minecraft.fandom.com/wiki/Marker) in the same location. 
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
@@ -106,7 +106,7 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 </details>
 
 <details>
-<summary> Custom Hats </summary><blockquote>
+<summary> Custom Hats </summary>
 Swaps out between two items and their custom model data to simulate a hat function. Works on entities as well.
 
 | MC Version | DP Update | NBT Tag | Description | 
@@ -118,7 +118,7 @@ Swaps out between two items and their custom model data to simulate a hat functi
 </details>
 
 <details>
-<summary> Custom Mobs </summary><blockquote>
+<summary> Custom Mobs </summary>
 
 <details>
 <summary> Creating a Custom Mob </summary>
