@@ -94,6 +94,16 @@ Just like any other fishing rod you can fish for loot drops with them, but in th
 </details>
 
 <details>
+<summary> Loot Chests </summary><blockquote>
+
+Loot chests can sometimes be fished up when fishing. Use right-click to gain random loot
+
+| Obtainable | Unobtainable |
+| :-: | :-: |
+| ![](https://i.imgur.com/j4MRj5k.png "Note in a Bottle") | ![](https://i.imgur.com/j4MRj5k.png "Wooden Loot Chest") ![](https://i.imgur.com/j4MRj5k.png "Stone Loot Chest") ![](https://i.imgur.com/j4MRj5k.png "Iron Loot Chest") ![](https://i.imgur.com/j4MRj5k.png "Golden Loot Chest") ![](https://i.imgur.com/j4MRj5k.png "Diamond Loot Chest") ![](https://i.imgur.com/j4MRj5k.png "Netherite Loot Chest") ![](https://i.imgur.com/j4MRj5k.png "Ancient Box") ![](https://i.imgur.com/j4MRj5k.png "Basalt Cask") ![](https://i.imgur.com/j4MRj5k.png "Dungeon Crate") ![](https://i.imgur.com/j4MRj5k.png "Ice Box") ![](https://i.imgur.com/j4MRj5k.png "Jungle Crate") ![](https://i.imgur.com/j4MRj5k.png "Music Box") ![](https://i.imgur.com/j4MRj5k.png "Nether Brick Cask") ![](https://i.imgur.com/j4MRj5k.png "Captain's Chest") ![](https://i.imgur.com/j4MRj5k.png "Clay Box") ![](https://i.imgur.com/j4MRj5k.png "Stronghold Crate") |
+</details>
+
+<details>
 <summary> Manuals </summary><blockquote>
 
 Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks), manuals are used primarily for relevant information. They are activated on right-click and can be toggled on/off in the settings.
