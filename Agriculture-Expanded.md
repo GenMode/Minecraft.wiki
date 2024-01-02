@@ -48,24 +48,6 @@ You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/
 
 
 <br></br>
-### Entities
-<details>
-<summary> Genetics </summary><blockquote>
-
-A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed through the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Breedable mobs are given (mostly loot-based) genetics that can be raised or lowered through [breeding](https://minecraft.fandom.com/wiki/Breeding). Each child will be produced with an average between its parents' stats then a "Mutation Rate" score will be rolled on top of that. The higher the mutation rate the more likely a gene's expression will increase or decrease from there.
-
-**Notes:**
-- You can customize genes with [commands](https://minecraft.fandom.com/wiki/Commands)
-- [Horse](https://minecraft.fandom.com/wiki/Horse) stats and [Panda](https://minecraft.fandom.com/wiki/Panda) genes can be viewed with the Rancher's Manual as well
-- If you want a mob exempt from the genetics system you can give it the [tag](https://minecraft.fandom.com/wiki/Commands/tag) "`data.Entity`" which disables that
-
-|Gallery|
-| :-: |
-| [![](https://i.imgur.com/sNSnrc9.jpg "Posted to Twitter Jul-16-2023")](https://twitter.com/DatapackGen/status/1680815080597000193) |
-</details>
-
-
-<br></br>
 ### Gameplay
 <details>
 <summary> Fishing </summary>
@@ -94,6 +76,20 @@ A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed throug
 | TBA | / | / | / | / |
 </details>
 
+<details>
+<summary> Genetics </summary><blockquote>
+
+A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed through the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Breedable mobs are given (mostly loot-based) genetics that can be raised or lowered through [breeding](https://minecraft.fandom.com/wiki/Breeding). Each child will be produced with an average between its parents' stats then a "Mutation Rate" score will be rolled on top of that. The higher the mutation rate the more likely a gene's expression will increase or decrease from there.
+
+**Notes:**
+- You can customize genes with [commands](https://minecraft.fandom.com/wiki/Commands)
+- [Horse](https://minecraft.fandom.com/wiki/Horse) stats and [Panda](https://minecraft.fandom.com/wiki/Panda) genes can be viewed with the Rancher's Manual as well
+- If you want a mob exempt from the genetics system you can give it the [tag](https://minecraft.fandom.com/wiki/Commands/tag) "`data.Entity`" which disables that
+
+|Gallery|
+| :-: |
+| [![](https://i.imgur.com/sNSnrc9.jpg "Posted to Twitter Jul-16-2023")](https://twitter.com/DatapackGen/status/1680815080597000193) |
+</details>
 
 <br></br>
 ### Items
