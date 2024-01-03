@@ -34,13 +34,13 @@ Note: This is very WIP but I'll be updating this periodically as I go
 <br></br>
 # Gallery
 
-| Preview Images |
+| Promotional Images |
 | :-: |
-| [![](https://i.imgur.com/AWVjpSi.png "Maps and other papers")](https://i.imgur.com/B7N8GUN.png) [![](https://i.imgur.com/24fU3vq.png "Assorted mob drops")](https://i.imgur.com/2sxWZ5J.png) [![](https://i.imgur.com/O411XNS.png "Powders and dusts")](https://i.imgur.com/t61FStB.png) [![](https://i.imgur.com/QmhhzAm.png "A collection of music discs")](https://i.imgur.com/DeVdUZg.png) [![](https://i.imgur.com/h8rNSjX.png "Slimes and membranes")](https://i.imgur.com/TZRuSsc.png) [![](https://i.imgur.com/wjrQNUx.png "Sticks")](https://i.imgur.com/2W3BVPs.png) |
+| [![](https://i.imgur.com/AWVjpSi.png "Maps and other papers")](https://i.imgur.com/B7N8GUN.png) [![](https://i.imgur.com/24fU3vq.png "Assorted mob drops")](https://i.imgur.com/2sxWZ5J.png) [![](https://i.imgur.com/O411XNS.png "Powders and dusts")](https://i.imgur.com/t61FStB.png) [![](https://i.imgur.com/QmhhzAm.png "A collection of music discs")](https://i.imgur.com/DeVdUZg.png) [![](https://i.imgur.com/h8rNSjX.png "Slimes and membranes")](https://i.imgur.com/TZRuSsc.png) [![](https://i.imgur.com/wjrQNUx.png "Sticks")](https://i.imgur.com/2W3BVPs.png) [![](https://i.imgur.com/HRS44GU.png "Undead mob drops")](https://i.imgur.com/mLLw3Yt.png) |
 
 | Screenshots |
 | :-: |
-| TBA |
+| [![](https://i.imgur.com/8bhqXdM.png "Showcase of higher resolution font")](https://i.imgur.com/We2mhcM.png) [![](https://i.imgur.com/5BWKxT4.png "Forcefield redesign")](https://i.imgur.com/IRwIS64.png) [![](https://i.imgur.com/rLtBgRs.png "An older draft of a fishing rod design next to a new one")](https://i.imgur.com/fIYao1J.png)|
 
 <br></br>
 <br></br>
