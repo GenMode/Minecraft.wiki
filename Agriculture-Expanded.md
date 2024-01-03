@@ -36,7 +36,7 @@ Notes:
 <br></br>
 ### Blocks
 <details>
-<summary> Crafter </summary><blockquote>
+<summary> Crafter </summary>
 
 | Agrarian's Workbench |
 |:-:|
