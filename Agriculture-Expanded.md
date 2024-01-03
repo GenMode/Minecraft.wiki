@@ -18,7 +18,7 @@ Instead of being hardcoded into the datapack, genes are instead uploaded to an N
 <br></br>
 Commands to add genes:
 | MC Version | DP Update | Command | Macro Arguments | Description |
-| :-: | :-: | :- | :- | :- |
+| :-: | :-: | :- | :-: | :- |
 | 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`id`:`"..."`} | Sets the gene's name so it can be selected through data |
 | 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`Name`:`'{"...":"..."}'`} | Sets how the name is displayed in the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items) |
 | 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`score`:{`min:#`, `max:#`}} | Sets the range of possible values a gene can have |
