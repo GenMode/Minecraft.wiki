@@ -94,7 +94,7 @@ A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed throug
 <br></br>
 ### Items
 <details>
-<summary> Bait </summary><blockquote>
+<summary> Bait </summary>
 
 These are items that can be utilized to provide some options when catching fish. In [Fishing Cages](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks) bait is utilized to initiate loot drops while with [fishing rods](https://minecraft.fandom.com/wiki/Fishing_Rod) bait removes [Junk & Treasure](https://minecraft.fandom.com/wiki/Fishing#Junk_and_treasure0) loot drops as well as ups chances to catch larger fish
 
@@ -104,7 +104,7 @@ These are items that can be utilized to provide some options when catching fish.
 </details>
 
 <details>
-<summary> Fishing Rods </summary><blockquote>
+<summary> Fishing Rods </summary>
 
 Just like any other fishing rod you can fish for loot drops with them, but in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks) you can craft more rods with varying durability.
 
@@ -118,7 +118,7 @@ Just like any other fishing rod you can fish for loot drops with them, but in th
 </details>
 
 <details>
-<summary> Loot Chests </summary><blockquote>
+<summary> Loot Chests </summary>
 
 Loot chests can sometimes be fished up when fishing. Use right-click to gain random loot
 
@@ -128,7 +128,7 @@ Loot chests can sometimes be fished up when fishing. Use right-click to gain ran
 </details>
 
 <details>
-<summary> Manuals </summary><blockquote>
+<summary> Manuals </summary>
 
 Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#blocks), manuals are used primarily for relevant information. They are activated on right-click and can be toggled on/off in the settings.
 
