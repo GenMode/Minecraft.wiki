@@ -195,58 +195,58 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details>
 <summary> [Expand] </summary>
 
-**Array:** 
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.2+ | `/function dev:run/commands/array/cycle` | Cycles data in an array and output it to `storage dev:temp NBT.Output` (requires data in `storage dev:temp NBT.Array`) |
-| 1.16+ | v0.2+ | `/function dev:run/commands/array/remove` | Removes targeted value and output it to `storage dev:temp NBT.Output` (requires data in `storage dev:temp` under `NBT.Array` & `NBT.Target`) |
+**Array:**
+|MC Version | DP Update | Command | Macro Arguments | Description|
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.2+ | function dev:run/commands/array/cycle | / | Cycles data in an array and output it to storage dev:temp NBT.Output (requires data in storage dev:temp NBT.Array) |
+| 1.16+ | v0.2+ | function dev:run/commands/array/remove | / | Removes targeted value and output it to storage dev:temp NBT.Output (requires data in storage dev:temp under NBT.Array & NBT.Target) |
 
 **Calculate:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`input`:`#`}} <br>`/function dev:run/commands/calculate` {args:{input:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input:{`min`:`#`, `max`:`#`}}}</br> | sets the calculator's input (defaults to 0) |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`input2`:`#`}} <br>`/function dev:run/commands/calculate` {args:{input2:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{input2:{`min`:`#`, `max`:`#`}}}</br> | sets the calculator's second input (defaults to 0) |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>`/function dev:run/commands/calculate` {args:{operation:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{operation:{`min`:`#`, `max`:`#`}}}</br> | sets the calculator's operation (defaults to "add") |
-| 1.20.2 | v1.3.0 | `/function dev:run/commands/calculate` {args:{`output`:`feedback`}} <br>`/function dev:run/commands/calculate` {args:{output:{`block`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{output:{`entity`:`"..."`, `nbt`:`"..."`}}}</br> <br>`/function dev:run/commands/calculate` {args:{output:{score:{`name`:`"..."`, `objective`:`"..."`}}}}</br> <br>`/function dev:run/commands/calculate` {args:{output:{`storage`:`"..."`, `nbt`:`"..."`}}}</br> | sets the calculator's output (defaults to "feedback"). Adding "feedback:1b" anywhere within `output:{...}` will run a feedback text as well |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`input`:`#`}} <br>{args:{input:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`min:#`, `max:#`}}}</br> | sets the calculator's input (defaults to 0) |
+| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`input2`:`#`}} <br>{args:{input2:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input2:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`min:#`, `max:#`}}}</br>  | sets the calculator's second input (defaults to 0) |
+| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>{args:{operation:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{operation:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`min:#`, `max:#`}}}</br> | sets the calculator's operation (defaults to "add") |
+| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`output`:`feedback`}} <br>{args:{output:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{output:{`storage:"..."`, `nbt:"..."`}}}</br> | sets the calculator's output (defaults to "feedback"). Adding "feedback:1b" anywhere within `output:{...}` will run a feedback text as well |
 
 **Disable Hoppers:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `/function dev:run/commands/disable_connected_hoppers` | Disables [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/disable_connected_hoppers | / | Disables [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location |
     
 **Drop Item:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.17+ | v0.2 only | `/function dev:run/commands/drop_item/armor.` ... <br>`/function dev:run/commands/drop_item/container.` ...</br> <br>`/function dev:run/commands/drop_item/weapon.` ...</br> | Set an item to drop at a specified slot in a player (or entity)'s inventory |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/commands/drop_item` {name:"`armor.`\|`container.`\|`weapon.` ...", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.17+ | v0.2 only | function dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | / | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.20.2+ | v1.3.0+ | function dev:run/commands/drop_item | {name:"`armor`\|`container`\|`weapon`.`...`", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
     
 **Feedback Null:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `/function dev:run/commands/feedback_null` | Disable the feedback text from function (must be included in the code) |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/feedback_null | / | Disable the feedback text from function (must be included in the code) |
      
 **Stop Item:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `/function dev:run/commands/item_stop` | Stop moving item (run as item) |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/item_stop | / | Stop moving item (run as item) |
 
 **Tag Thrower:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `/function dev:run/commands/tag_thrower` | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/tag_thrower | / | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 
 **Tellraw:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `/function dev:run/commands/tellraw/clear` | Wipe chat clean of messages |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/tellraw/clear | / | Wipe chat clean of messages |
 
 **Remove:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `/function dev:run/commands/remove/entity` | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.3.0+ | `/function dev:run/commands/remove_entity` | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.0+ | `/function dev:run/commands/remove/item` | Removes 1 from an item's `Count` |
-| 1.16+ | v1.3.0+ | `/function dev:run/commands/remove_item` | Removes 1 from an item's `Count` |
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/remove/entity | / | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.3.0+ | function dev:run/commands/remove_entity | / | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.0+ | function dev:run/commands/remove/item | / | Removes 1 from an item's `Count` |
+| 1.16+ | v1.3.0+ | function dev:run/commands/remove_item | / | Removes 1 from an item's `Count` |
 </details>
 </details>
 
