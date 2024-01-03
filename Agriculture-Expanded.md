@@ -11,21 +11,21 @@ A lot of [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) features are u
 # Features
 ### Custom Development Support
 <details>
-<summary> Custom Genes </summary><blockquote
+<summary> Custom Genes </summary>
 
 Instead of being hardcoded into the datapack, genes are instead uploaded to an NBT [storage](https://minecraft.fandom.com/wiki/Commands/data#Storage). This allows for custom [genes](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#entities) for anyone who wants to add any. 
 
 <br></br>
 Commands to add genes:
-
-    function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:#}
-    function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:{min:#INT, max:#INT}}
-    function gen_agrex:run/genetics/add {type:"#NAMESPACE:MOB", id:"#NAME", name:"'{#NAME}'", score:{min:#INT, max:#INT}, value:{entity:"#NAME", nbt:"#PATH"}
-
-Arguments:
-- Value: This is the level of expression the gene starts on
-- Name: This is the display name for when the gene is viewed with the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Uses the JSON text format
-- Score: This sets the levels of expression the gene can have
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :- | :- |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`id`:`"..."`} | Sets the gene's name so it can be selected through data |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`Name`:`'{"...":"..."}'`} | Sets how the name is displayed in the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items) |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`score`:{`min:#`, `max:#`}} | Sets the range of possible values a gene can have |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`type`:`"#NAMESPACE:MOB"`} | Tells the gene what mob this gene belongs to |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`value`:`#`} | Sets the starting value for a gene |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {value:{`min:#`, `max:#`}} | Sets the starting value for a gene |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {value:{`entity`:`"#NAME"`, `nbt`:`"#PATH"`}} | Sets the starting value for a gene |
 
 <br></br>
 Notes:
@@ -77,7 +77,7 @@ You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/
 </details>
 
 <details>
-<summary> Genetics </summary><blockquote>
+<summary> Genetics </summary>
 
 A [mob's](https://minecraft.fandom.com/wiki/Mob) genetics can be accessed through the [Rancher's Manual](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded/#items). Breedable mobs are given (mostly loot-based) genetics that can be raised or lowered through [breeding](https://minecraft.fandom.com/wiki/Breeding). Each child will be produced with an average between its parents' stats then a "Mutation Rate" score will be rolled on top of that. The higher the mutation rate the more likely a gene's expression will increase or decrease from there.
 
