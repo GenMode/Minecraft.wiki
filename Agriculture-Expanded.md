@@ -25,7 +25,7 @@ Commands to add genes:
 | 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`type`:`"#NAMESPACE:MOB"`} | Tells the gene what mob this gene belongs to |
 | 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {`value`:`#`} | Sets the starting value for a gene |
 | 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {value:{`min:#`, `max:#`}} | Sets the starting value for a gene |
-| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {value:{`entity`:`"#NAME"`, `nbt`:`"#PATH"`}} | Sets the starting value for a gene |
+| 1.20.2+ | v1.0.0+ | function gen_agrex:run/genetics/add | {value:{`entity:"#NAME"`, `nbt:"#PATH"`}} | Sets the starting value for a gene |
 
 <br></br>
 Notes:
