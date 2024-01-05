@@ -15,7 +15,24 @@
 <details>
 <summary> Trades </summary>
 
-#TRADES
+|  | Desert | Jungle | Plains | Savanna | Snow | Swamp | Taiga |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| None | / | / | / | / | / | / | / |
+| ? | [![](https://i.imgur.com/VglFlYm.png)](test) | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+| ? | | | | | | | |
+
 </details>
 
 <br></br>
