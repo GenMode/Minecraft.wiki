@@ -12,11 +12,18 @@
 
 ### Entities
 
-#TRADES
+<details>
+<summary> Trades </summary>
 
+#TRADES
+</details>
+
+<br></br>
 ### Items
 
-#LIST
+| LIST |
+| :-: |
+| |
 
 
 
