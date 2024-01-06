@@ -447,7 +447,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 ### Settings:
 | Pack Version | Command | Macro Arguments |
-| :-: | :- | :-: | :- |
+| :-: | :- | :-: |
 | v0.0 to v0.1 | function dev:settings | - |
 | v0.2 only | function settings:data_api | - |
 | v1.3.0+ | function gamerule:data_api/developer_mode | {`set`:"<`true\|false`>"} |
