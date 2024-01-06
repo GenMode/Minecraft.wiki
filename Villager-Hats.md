@@ -12,7 +12,7 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 
 ### Entities
 
-<details>
+<details open>
 <summary> Villager Trades </summary>
 
 |  | Desert | Jungle | Plains | Savanna | Snow | Swamp | Taiga |
@@ -30,13 +30,12 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 | Shepherd | [![](https://i.imgur.com/VglFlYm.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/dNq4yt5.png "Savanna Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/rW6Hso3.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/9EsXZgE.png "Swamp Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/7rT2yo0.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) |
 | Toolsmith | [![](https://i.imgur.com/VglFlYm.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | - | - | [![](https://i.imgur.com/dNq4yt5.png "Savanna Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/rW6Hso3.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/9EsXZgE.png "Swamp Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | - |
 | Weaponsmith | [![](https://i.imgur.com/VglFlYm.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) [![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) |[![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) |[![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/dNq4yt5.png "Savanna Hat")](hhttps://github.com/GenMode/Minecraft/wiki/Villager-Hats#items)[![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/rW6Hso3.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items)[![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) | [![](https://i.imgur.com/9EsXZgE.png "Swamp Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items)[![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) |[![](https://i.imgur.com/tI08DjN.png "Weaponsmith's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) |
-
 </details>
 
 <br></br>
 ### Items
 
-<details>
+<details open>
 <summary> Hats </summary>
 
 | LIST |
