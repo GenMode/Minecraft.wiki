@@ -59,7 +59,7 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 ### Uninstall:
 | Pack Update | Command |
 | :-: | :- |
-| v1.0.0+ | `/function uninstall:villager_hats` |
+| v0.0.0+ | `/function uninstall:villager_hats` |
 </details>
 
 <br></br>
