@@ -36,10 +36,13 @@
 <br></br>
 ### Items
 
+<details>
+<summary> Hats </summary>
+
 | LIST |
 | :-: |
 | [![](https://i.imgur.com/LIACu1K.png "Desert Hat")](https://i.imgur.com/2LPUXXE.png) [![](https://i.imgur.com/XPuAeKA.png "Savanna Hat")](https://i.imgur.com/85l0lQY.png) [![](https://i.imgur.com/w6qsqMw.png "Snow Hat")](https://i.imgur.com/0aAogbV.png) [![](https://i.imgur.com/qGlvlKl.png "Swamp Hat")](https://i.imgur.com/9tPwns0.png) [![](https://i.imgur.com/iPogCkC.png "Armorer's Hat")](https://i.imgur.com/qbeEere.png) [![](https://i.imgur.com/1cN2EM9.png "Butcher's Hat")](https://i.imgur.com/mNtZufN.png) [![](https://i.imgur.com/TjiAMN9.png "Cartographer's Hat")](https://i.imgur.com/VyybDSU.png) [![](https://i.imgur.com/38XuPIM.png "Farmer's Hat")](https://i.imgur.com/wCsK5eg.png) [![](https://i.imgur.com/Wb4dNri.png "Fisherman's Hat")](https://i.imgur.com/4VPS7a5.png) [![](https://i.imgur.com/HbDBHnu.png "Fletcher's Hat")](https://i.imgur.com/sGnwbpL.png) [![](https://i.imgur.com/SA8O44j.png "Librarian's Hat")](https://i.imgur.com/SBoN9aj.png) [![](https://i.imgur.com/wMuuW21.png "Shepherd's Hat")](https://i.imgur.com/lNVEf4g.png) [![](https://i.imgur.com/iDOzybF.png "Weaponsmith's Hat")](https://i.imgur.com/hnWe0ou.png) |
-
+</details>
 
 
 <br></br>
