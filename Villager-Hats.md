@@ -12,7 +12,7 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 
 ### Entities
 
-<details open>
+<details>
 <summary> Villager Trades </summary>
 
 |  | Desert | Jungle | Plains | Savanna | Snow | Swamp | Taiga |
@@ -35,7 +35,7 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 <br></br>
 ### Items
 
-<details open>
+<details>
 <summary> Hats </summary>
 
 | LIST |
