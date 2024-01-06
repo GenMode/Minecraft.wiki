@@ -12,7 +12,7 @@
 
 ### Entities
 
-<details>
+<details open>
 <summary> Villager Trades </summary>
 
 |  | Desert | Jungle | Plains | Savanna | Snow | Swamp | Taiga |
@@ -36,7 +36,7 @@
 <br></br>
 ### Items
 
-<details>
+<details open>
 <summary> Hats </summary>
 
 | LIST |
