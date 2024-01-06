@@ -55,12 +55,12 @@ You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/
 **Cage Loot**
 | Biome Group | Common | Uncommon | Rare | Very Rare |
 | :-: | :-: | :-: | :-: | :-: |
-| TBA | / | / | / | / |
+| TBA | - | - | - | - |
 
 **Fish Loot**
 | Biome Group | Common | Uncommon | Rare | Very Rare |
 | :-: | :-: | :-: | :-: | :-: |
-| TBA | / | / | / | / |
+| TBA | - | - | - | - |
 
 **Junk Loot**
 | Biome Group | Common | Uncommon | Rare | Very Rare |
@@ -68,12 +68,12 @@ You get an Agrarian's Workbench by trowing a [log](https://minecraft.fandom.com/
 | Caves | [![](https://i.imgur.com/4SNGHlV.png "Foliage 15.0% (ONLY in lush caves)")]()  | [![](https://i.imgur.com/i7wncRM.png "Bone 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Bone) [![](https://i.imgur.com/iku3R63.png "Bowl 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Bowl) [![](https://i.imgur.com/SmObU38.png "Flower Pot 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Flower_Pot) [![](https://i.imgur.com/p3h7cmH.png "Leather 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather) [![](https://i.imgur.com/OWuMH9Y.png "Leather Boots 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather_Boots) [![](https://i.imgur.com/CuZiEHH.png "Rotten Flesh 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Rotten_Flesh) [![](https://i.imgur.com/9C3h89y.png "Water Bottle 11.1% (lush_caves: 9.3%) ")](https://minecraft.fandom.com/wiki/Water_Bottle) | [![](https://i.imgur.com/86ZGR36.png "Glow Ink Sac 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Glow_Ink_Sac) [![](https://i.imgur.com/CM4umNU.png "Moss Block 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Moss_Block) [![](https://i.imgur.com/2IOfes6.png "Stick 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/Stick) [![](https://i.imgur.com/nRSbcid.png "String 5.6% (lush_caves: 4.7%) ")](https://minecraft.fandom.com/wiki/String) | [![](https://i.imgur.com/evnoh7M.png "Fishing Rods 0.5%")](https://minecraft.fandom.com/wiki/Fishing_Rod) [![](https://i.imgur.com/NLetnsR.png "Tools 0.5%")](https://minecraft.fandom.com/wiki/Tool) |
 | Deserts | [![](https://i.imgur.com/9n7qZwP.png "Foliage 15.0% (ONLY in savannas)")]()  | [![](https://i.imgur.com/i7wncRM.png "Bone 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Bone) [![](https://i.imgur.com/iku3R63.png "Bowl 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Bowl) [![](https://i.imgur.com/SmObU38.png "Flower Pot 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Flower_Pot) [![](https://i.imgur.com/p3h7cmH.png "Leather 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather) [![](https://i.imgur.com/OWuMH9Y.png "Leather Boots 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Leather_Boots) [![](https://i.imgur.com/CuZiEHH.png "Rotten Flesh 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Rotten_Flesh) [![](https://i.imgur.com/9C3h89y.png "Water Bottle 11.1% (savanna: 9.3%) ")](https://minecraft.fandom.com/wiki/Water_Bottle) | [![](https://i.imgur.com/1yIBzpU.png "Dead Bush 5.6% (NOT in savannas) ")](https://minecraft.fandom.com/wiki/Dead_Bush) [![](https://i.imgur.com/4ftpvut.png "Ink Sac 5.6% (savanna: 4.7%) ")](https://minecraft.fandom.com/wiki/Ink_Sac) [![](https://i.imgur.com/2IOfes6.png "Stick 5.6% (savanna: 4.7%) ")](https://minecraft.fandom.com/wiki/Stick) [![](https://i.imgur.com/nRSbcid.png "String 5.6% (savanna: 4.7%) ")](https://minecraft.fandom.com/wiki/String) | [![](https://i.imgur.com/evnoh7M.png "Fishing Rods 0.5%")](https://minecraft.fandom.com/wiki/Fishing_Rod) [![](https://i.imgur.com/NLetnsR.png "Tools 0.5%")](https://minecraft.fandom.com/wiki/Tool) |
 | Forests | [![](https://i.imgur.com/8Tfr1hV.png "Foliage 15.0%")]()  | [![](https://i.imgur.com/i7wncRM.png "Bone 8.4%")](https://minecraft.fandom.com/wiki/Bone) [![](https://i.imgur.com/iku3R63.png "Bowl 8.4%")](https://minecraft.fandom.com/wiki/Bowl) [![](https://i.imgur.com/nbA6Khr.png "Feather 8.4%")](https://minecraft.fandom.com/wiki/Feather) [![](https://i.imgur.com/SmObU38.png "Flower Pot 8.4%")](https://minecraft.fandom.com/wiki/Flower_Pot) [![](https://i.imgur.com/p3h7cmH.png "Leather 8.4%")](https://minecraft.fandom.com/wiki/Leather) [![](https://i.imgur.com/OWuMH9Y.png "Leather Boots 8.4%")](https://minecraft.fandom.com/wiki/Leather_Boots) [![](https://i.imgur.com/CuZiEHH.png "Rotten Flesh 8.4%")](https://minecraft.fandom.com/wiki/Rotten_Flesh) [![](https://i.imgur.com/9C3h89y.png "Water Bottle 8.4%")](https://minecraft.fandom.com/wiki/Water_Bottle) | [![](https://i.imgur.com/4ftpvut.png "Ink Sac 4.2%")](https://minecraft.fandom.com/wiki/Ink_Sac) [![](https://i.imgur.com/CM4umNU.png "Moss Block 4.2%")](https://minecraft.fandom.com/wiki/Moss_Block) [![](https://i.imgur.com/2IOfes6.png "Stick 4.2%")](https://minecraft.fandom.com/wiki/Stick) [![](https://i.imgur.com/nRSbcid.png "String 4.2%")](https://minecraft.fandom.com/wiki/String) | [![](https://i.imgur.com/evnoh7M.png "Fishing Rods 0.5%")](https://minecraft.fandom.com/wiki/Fishing_Rod) [![](https://i.imgur.com/NLetnsR.png "Tools 0.5%")](https://minecraft.fandom.com/wiki/Tool) |
-| TBA | / | / | / | / |
+| TBA | - | - | - | - |
 
 **Treasure Loot**
 | Biome Group | Common | Uncommon | Rare | Very Rare |
 | :-: | :-: | :-: | :-: | :-: |
-| TBA | / | / | / | / |
+| TBA | - | - | - | - |
 </details>
 
 <details>
