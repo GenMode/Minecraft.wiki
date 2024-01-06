@@ -79,13 +79,9 @@
 <br></br>
 # Gallery
 
-| Promotional Images |
-| :-: |
-| TBA |
-
 | Screenshots |
 | :-: |
-| TBA |
+| [![](https://i.imgur.com/WtRWLFI.png "A chest filled with hats")](https://i.imgur.com/pJ8l8pv.png) [![](https://i.imgur.com/CKzx70U.png "Librarian hat in inventory")](https://i.imgur.com/uoB4jG2.png) [![](https://i.imgur.com/k2CIhgl.png "Villager trading a Fisherman's Hat")](https://i.imgur.com/EYgVyC1.png) [![](https://i.imgur.com/lCXy4XH.png "Wearing a Farmer's Hat")](https://i.imgur.com/Yar1nuW.png) |
 
 <br></br>
 <br></br>
