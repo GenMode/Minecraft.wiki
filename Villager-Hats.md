@@ -54,7 +54,7 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 ### Settings:
 | Pack Update | Command | Description |
 | :-: | :- | :- |
-| TBA | / | / |
+| TBA | - | - |
 
 ### Uninstall:
 | Pack Update | Command |
