@@ -111,10 +111,10 @@ Swaps out between two items and their custom model data to simulate a hat functi
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| 1.17+ | v0.2+| {data:{CustomHatData:{`hat_off`:`{...}`}}} | Sets the data for the item when not on a player/entity's head |
-| 1.17+ | v0.2+| {data:{CustomHatData:{`hat_on`:`{...}`}}} | Sets the data for the item when on a player/entity's head |
-| 1.17+ | v0.2+| {data:{CustomHatData:{hat_`<on\|off>`:{`id`:`"..."`}}}} | Sets the item's ID depending on its slot location |
-| 1.17+ | v0.2+| {data:{CustomHatData:{hat_`<on\|off>`:{`CustomModelData`:`#`}}}} | Sets the item's model data depending on its slot location |
+| 1.17+ | v0.2+ | {data:{CustomHatData:{`hat_off`:`{...}`}}} | Sets the data for the item when not on a player/entity's head |
+| 1.17+ | v0.2+ | {data:{CustomHatData:{`hat_on`:`{...}`}}} | Sets the data for the item when on a player/entity's head |
+| 1.17+ | v0.2+ | {data:{CustomHatData:{hat_`<on\|off>`:{`id`:`"..."`}}}} | Sets the item's ID depending on its slot location |
+| 1.17+ | v0.2+ | {data:{CustomHatData:{hat_`<on\|off>`:{`CustomModelData`:`#`}}}} | Sets the item's model data depending on its slot location |
 </details>
 
 <details>
@@ -167,6 +167,22 @@ Walking Model:
 - If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
 </details>
 </details>
+</details>
+
+<details>
+<summary> Custom NBT Smelting </summary>
+Merges nbt to an item's smelting output. `(Note: items won't continue smelting unless they have a valid output)`
+
+- [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1751795617951879597)
+
+| MC Version | DP Update | NBT Tag | Description | 
+| :-: | :-: | :- | :- |
+| N/A | Demo Vid | {data:{smelt_data:{`item`:`{...}`}}} | Merges item data to output when smelted  |
+| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`item`:`{...}`}}} | Merges item data to output when smelted |
+| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`entity:"..."`, `nbt:"..."`}}} | Merges output data with entity path when smelted |
+| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`loot`:`"..."`}}} | Merges item data from loot table to output when smelted |
+| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`loot_table`:`"..."`}}} | Merges item data from loot table to output when smelted |
+| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`storage:"..."`, `nbt:"..."`}}} | Merges output data with storage path when smelted |
 </details>
 
 <br></br>
@@ -257,6 +273,12 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <summary> [Expand] </summary>
 
 **MODIFIERS**
+
+**Function:**
+| MC Version | DP Update | Modifier | Description |
+| :-: | :-: | :- | :- |
+| 1.20.2+ | v0.3.0+ | dev:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| 1.20.2+ | v0.3.0+ | dev:function/dye_randomly_with_no_dye_option | Randomly dye the item (with a chance at not dying it at all) |
 
 **Set Count:**
 | MC Version | DP Update | Modifier | Description |
@@ -354,8 +376,11 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Use:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
+| 1.20.2+ | v1.3.0+ | {data:{use:{`delete:1b`}}} | Deletes item after it has been used |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`disable_riding:1b`}}} | Disables the ability to mount while holding this item (optional) |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`hand`:"`mainhand\|offhand`"}}} | Restricts use command to a specific hand (optional) |
+| 1.20.2+ | v1.3.0+ | {data:{use:{`loot`:`"..."`}}} | Summons items from a loot table |
+| 1.20.2+ | v1.3.0+ | {data:{use:{`loot_table`:`"..."`}}} | Summons items from a loot table |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`run_command`:`"..."`}}} | Runs a command when the item has been used |
 
 *The hand of the last item that ran a "use" can be checked with the scoreboard: `dev.HandUsed`*
