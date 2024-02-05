@@ -120,7 +120,7 @@ Just like any other fishing rod you can fish for loot drops with them, but in th
 <details>
 <summary> Loot Chests </summary>
 
-Loot chests can sometimes be fished up when fishing. Use right-click to gain random loot
+Loot chests can sometimes be fished up when fishing. Use right-click to get loot
 
 | Obtainable | Unobtainable |
 | :-: | :-: |
