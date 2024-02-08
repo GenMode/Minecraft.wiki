@@ -27,7 +27,7 @@
 
 |Minecraft Users|
 |:-:|
-[![](https://i.imgur.com/UvodPTP.png "M1n1M0th [Modrinth]")](https://modrinth.com/user/m1n1m0th) [![](https://i.imgur.com/qTkeefj.png "MinhEragon [CF]")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/8OXJryc.png "Mr Megaloceros [n/a]")]() [![](https://i.imgur.com/VlfEucH.png "Nieadni [Modrinth]")](https://modrinth.com/user/Nieadni) [![](https://i.imgur.com/AXiZ1om.png "Raptor002 [Twitter]")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/QjFKsxe.png "StavWasPlayZ [Modrinth]")](https://modrinth.com/user/StavWasPlayZ) [![](https://i.imgur.com/XGCdgbU.png "Troobles [PMC]")](https://www.planetminecraft.com/member/troobles) |
+[![](https://i.imgur.com/UvodPTP.png "M1n1M0th [Modrinth]")](https://modrinth.com/user/m1n1m0th) [![](https://i.imgur.com/qTkeefj.png "MinhEragon [CF]")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/VlfEucH.png "Nieadni [Modrinth]")](https://modrinth.com/user/Nieadni) [![](https://i.imgur.com/AXiZ1om.png "Raptor002 [Twitter]")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/QjFKsxe.png "StavWasPlayZ [Modrinth]")](https://modrinth.com/user/StavWasPlayZ) [![](https://i.imgur.com/XGCdgbU.png "Troobles [PMC]")](https://www.planetminecraft.com/member/troobles) |
 </details>
 
 <details open>
