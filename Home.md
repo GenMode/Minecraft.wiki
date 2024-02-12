@@ -42,8 +42,8 @@
 | [HyliaCraft](https://modrinth.com/mod/hylia_craft) | Mod | Translator | Active |
 | [New World](https://twitter.com/NewWorldMod) | Mod | Item Designer | Unreleased |
 | [Shatterfalls](https://modrinth.com/user/ShatterFalls) | Server | Consultant, ~Developer~ | Active |
-| [Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime) | Mod | Item Designer, Translator | Active |
-| [Unordinary Basics](https://modrinth.com/mod/unordinary-basics) | Mod | Item Designer, Translator | Active |
+| [Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime) | Mod | Artist, Translator | Active |
+| [Unordinary Basics](https://modrinth.com/mod/unordinary-basics) | Mod | Artist, Translator | Active |
 </details>
 
 <br></br>
