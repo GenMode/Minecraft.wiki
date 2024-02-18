@@ -147,8 +147,8 @@ The following are tags you can give to an item in an armor stand's head or item 
 
 <details>
 <summary> Custom NBT Smelting </summary>
-Merges nbt to an item's smelting output. `(Note: items won't continue smelting unless they have a valid output)`
 
+Merges nbt to an item's smelting output. `(Note: items won't continue smelting unless they have a valid output)`
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1751795617951879597)
 
 | MC Version | DP Update | NBT Tag | Description | 
