@@ -118,55 +118,31 @@ Swaps out between two items and their custom model data to simulate a hat functi
 </details>
 
 <details>
-<summary> Custom Mobs </summary><blockquote>
+<summary> Custom Mobs </summary>
 
-<details>
-<summary> Creating a Custom Mob </summary>
-
-In order to make a custom mob you need a base [Mob](https://minecraft.fandom.com/wiki/Mob) and an [Armor Stand](https://minecraft.fandom.com/wiki/Armor_Stand). Both being invisible is preferable but not required. You must then give them both matching [scores](https://minecraft.fandom.com/wiki/Scoreboard) on the [objectives](https://minecraft.fandom.com/wiki/Scoreboard#Objectives) `dev.MobUUID` (for the base mob) and `dev.MobUUID2` (for the armor stand). This will teleport and rotate the Armor Stand to the Mob's location as well as allow it to change models based off of data. The armor stand will also die if the Mob no longer exists 
-</details>
-
-<details>
-<summary> How to prevent scoreboard UUID conflicts </summary>
-
-
-Sometimes when adding a scoreboard UUID it's hard to make sure it doesn't conflict with another mob. To bypass that I personally like to use the following command in my datapacks
-
-    /execute store result score <target entity> <objective> run scoreboard players add $CountUp dev.Settings 1
-What this does is add up to a dummy score each time its run then copies it to the targeted entity. Using this I've had little concern for conflicting IDs as it'll keep going up until it reaches the scoreboard max limit. 
-</details>
-
-<details>
-<summary> Setting up entity models </summary>
-
-As with most custom mobs they're based on having an item with a model applied through [CustomModelData](https://mcmodels.net/how-to-tutorials/resource-pack-tutorials/what-is-custommodeldata-2/) on the armor stand. This datapack works the same way, but it also provides an ability to automatically switch between states. It does this by reading stored data on an item in an armor stand's head. The following will list the OPTIONAL states and the corresponding data to modify
-
-Death Animations:
-
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:1b, id:"...", CustomModelData:...}
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:2b, id:"...", CustomModelData:...}
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:3b, id:"...", CustomModelData:...}
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.death[{Frame:1b}] set value {Frame:4b, id:"...", CustomModelData:...}
-Hurt Model:
-
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.hurt set value {id:"...", CustomModelData:...}
-Sitting Model:
-
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.sitting set value {id:"...", CustomModelData:...}
-Standing Model:
-
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.standing set value {id:"...", CustomModelData:...}
-Walking Model:
-
-    /data modify entity <target entity> ArmorItems[3].tag.data.CustomEntityData.walking set value {id:"...", CustomModelData:...}
-</details>
-
-<details>
-<summary> Misc features </summary>
-
+To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need a base mob and an entity that displays the model
+- In `v1.3.0+` you just need an [Item Display](https://minecraft.fandom.com/wiki/Display) that has the tag `data.MOBMODEL` riding the base mob.
+- In `v0.1 to v0.2` you need the base mob and an [Armor Stand](https://minecraft.fandom.com/wiki/Armor_Stand) with both having the same score on the [objectives](https://minecraft.fandom.com/wiki/Scoreboard#Objectives) `dev.MobUUID` & `dev.MobUUID2` respectively
 - If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
-</details>
-</details>
+
+The following are tags you can give to an item in an armor stand's head or item display (depending on the update) to set what models get swapped to
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"fallback"`, `item:{...}` }]}}} | Swaps to data if all other conditions fail |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | {data:{CustomEntityData:{standing:{`id:"..."`, `CustomModelData:...`} }}} | Swaps to model when base mob is standing |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"standing"`, `item:{...}`}]}}} | Swaps to model when base mob is standing |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | {data:{CustomEntityData:{sitting:{`id:"..."`, `CustomModelData:...`} }}} | Swaps to model when base mob is sitting |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"sitting"`, `item:{...}`}]}}} | Swaps to model when base mob is sitting |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"suffocating"`, `item:{...}` }]}}} | Swaps to model when base mob is outside of water |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | {data:{CustomEntityData:{walking:{`id:"..."`, `CustomModelData:...`} }}} | Swaps to model when base mob is moving |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"moving"`, `item:{...}`}]}}} | Swaps to model when base mob is moving |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | {data:{CustomEntityData:{hurt:{`id:"..."`, `CustomModelData:...`}}}} | Swaps to model when base mob is hurt |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[`model:"hurt"`, `item:{...}` }]}}} | Swaps to model when base mob is hurt |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"sitting_hurt"`, `item:{...}`}]}}} | Swap to model when base mob is hurt while sitting 
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"suffocating_hurt"`}]}}} | Swap to model when base mob is hurt while outside of water |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | {data:{CustomEntityData:{death:[{`Frame:1b to 4b`, `id:"..."`, `CustomModelData:...`}]}}} | Swaps into 4 frames of models when base mob dies |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"dead"`, `frames:[{item:{...}}, ...]`]}}} | Swaps into frames when base mob dies |
+| 1.20.2+ | v1.3.0 | {data:{CustomEntityData:{animations:[{`model:"suffocating_dead"`, `frames:[{item:{...}}, ...]`]}}} | Swaps into frames when base mob dies while outside water |
 </details>
 
 <details>
