@@ -71,7 +71,7 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 
 | Version ID | Release Date | Information |
 | :- | :- | :-: |
-|1.20v0.0.0| Jan-27th-2024  | TBA |
+|1.20v0.0.0| Jan-27th-2024  | **MISC:** <br>Launched "Gen's Villager Hats"</br> <br>**ITEMS:**</br> <br>Added `Desert Hat` • Added `Savanna Hat` • Added `Snow Hat` • Added `Swamp Hat` • Added `Armorer's Hat` • Added `Butcher's Hat` • Added `Cartographer's Hat` • Added `Farmer's Hat` • Added `Fisherman's Hat` • Added `Fletcher's Hat` • Added `Librarian's Hat` • Added `Shepherd's Hat` • Added `Weaponsmith's Hat`</br> |
 </details>
 
 <br></br>
