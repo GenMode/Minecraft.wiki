@@ -35,7 +35,7 @@ A lot of blocks can cause clutter especially if you don't use them anymore. With
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/fA8BlsS.png "Bed being salvaged into Wool")](https://i.imgur.com/67XC7Kw.png) [![](https://imgur.com/q7TbMtG.png "Beacon being salvaged into Obsidian")](https://i.imgur.com/tJw2dI1.png) [![]( "")]() [![]( "")]() [![]( "")]() [![]( "")]() |
+| [![](https://i.imgur.com/fA8BlsS.png "Bed being salvaged into Wool")](https://i.imgur.com/67XC7Kw.png) [![](https://imgur.com/q7TbMtG.png "Beacon being salvaged into Obsidian")](https://i.imgur.com/tJw2dI1.png) [![](https://i.imgur.com/WwXrLWP.png "Cartography Table being salvaged into Paper")](https://i.imgur.com/wxkoTLz.png) [![](https://i.imgur.com/nlRghg3.png "Enchanting Table being salvaged into Diamond")](https://i.imgur.com/36JsZ4g.png) [![](https://i.imgur.com/1ECDVtH.png "Piston being salvaged into Planks")](https://i.imgur.com/iJoJHin.png) [![](https://i.imgur.com/lSVKiJ6.png "Recovery Compass being salvaged into Echo Shards")](https://i.imgur.com/QBNfSvY.png) |
 
 <br></br>
 <br></br>
