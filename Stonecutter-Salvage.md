@@ -30,7 +30,7 @@ If blocks aren't used anymore they can become clutter. With this datapack you ca
 <details open>
 <summary> [Collapse] </summary>
 
-| Version ID | Release Date | Information |
+| Version ID | Release Date | Changelog |
 | :- | :- | :-: |
 | 1.15v0.0 | Jun-30th-2020 | Uploaded `"Salvaging Overhaul"` Datapack |
 | 1.16v0.1 | Aug-22nd-2020 | **RECIPES:**<br>Added `Coarse Dirt -> Dirt` • Added `Crying Obsidian -> Obsidian` • Added `Crimson Slab -> Crimson Planks` • Added `Warped Slab -> Warped Planks` • Added `Blackstone Slab -> Blackstone` • Added `Polished Blackstone Slab -> Blackstone` • Added `Polished Blackstone Brick Slab -> Polished Blackstone Brick` • Added `Chain Salvaging in the Blast Furnace` • Added `Netherite Salvaging in the Blast Furnace` • Added `Lodestone Salvaging in the Stonecutter` • Added `Respawn Anchor salvaging in the Stonecutter` • Added `Target Salvaging in the Stonecutter` • Added `Carrot on a Stick -> Fishing Rod`</br> |
