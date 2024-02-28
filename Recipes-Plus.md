@@ -34,7 +34,7 @@ Material blocks are normally a storage item as they can be crafted between their
 <details open>
 <summary> [Collapse] </summary>
 
-| Version ID | Release Date | Information |
+| Version ID | Release Date | Changelog |
 | :- | :- | :-: |
 |  |  |  |
 </details>
