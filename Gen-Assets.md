@@ -23,7 +23,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 <details open>
 <summary> [Collapse] </summary>
 
-| Version ID | Release Data | Information |
+| Version ID | Release Data | Changelog |
 | :- | :- | :-: |
 | 1.15v0.0 | Jun-30th-2020 | Added support for [Personal Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
 | 1.16v0.1 | Jun-30th-2020 | Renamed to "GenData Resources" • Added support for [REDACTED]() |
