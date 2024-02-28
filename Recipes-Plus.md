@@ -12,19 +12,45 @@ This datapack intends to add common sense additions like dye mixing or slabs to 
 # Features
 ### Recipes
 
-<details open>
+<details>
 <summary> Block Consistency </summary>
+
 Material blocks are normally a storage item as they can be crafted between their block form and their material form. Now recipes have been added to blocks that should function like this as well
 
-<br></br>
 | Gallery |
 | :-: |
 | [![](https://i.imgur.com/kkKoXkq.png)](https://i.imgur.com/P70FEH6.png) |
 
-| List |
+| Blocks That Now Can Return Their Materials |
 | :-: |
 | [![](https://i.imgur.com/ztvfohe.png "Block of Amethyst")](https://minecraft.fandom.com/wiki/Block_of_Amethyst) [![](https://i.imgur.com/mTwE2j3.png "Block of Quartz")](https://minecraft.fandom.com/wiki/Block_of_Quartz) [![](https://i.imgur.com/yHTrIsA.png "Blue Ice")](https://minecraft.fandom.com/wiki/Blue_Ice) [![](https://i.imgur.com/dRLRPrz.png "Bricks")](https://minecraft.fandom.com/wiki/Bricks) [![](https://i.imgur.com/rtiAd5z.png "Clay")](https://minecraft.fandom.com/wiki/Clay) [![](https://i.imgur.com/l7NWeZs.png "Glowstone")](https://minecraft.fandom.com/wiki/Glowstone) [![](https://i.imgur.com/oG9C1eQ.png "Honeycomb Block")](https://minecraft.fandom.com/wiki/Honeycomb_Block) [![](https://i.imgur.com/nLxXD2P.png "Melon")](https://minecraft.fandom.com/wiki/Melon) [![](https://i.imgur.com/rr9o8ji.png "Nether Bricks")](https://minecraft.fandom.com/wiki/Nether_Bricks) [![](https://i.imgur.com/plgy3F2.png "Packed Ice")](https://minecraft.fandom.com/wiki/Packed_Ice) [![](https://i.imgur.com/jjnghBo.png "Snow Block")](https://minecraft.fandom.com/wiki/Snow_Block) |
 </details>
+
+
+<details open>
+<summary> Environmental Crafting </summary>
+
+Things like [Cobblestone from Lava and Water](https://minecraft.fandom.com/wiki/Tutorials/Cobblestone_farming) or [Basalt farming](https://minecraft.fandom.com/wiki/Tutorials/Basalt_farming) can now be done inside the crafting table as well as outside.
+
+| Gallery |
+| :-: |
+| [![](https://i.imgur.com/cvuzfFb.png)](https://i.imgur.com/aLRr5Ra.png) |
+
+| Materials Now Craftable In The Crafting Table |
+| :-: |
+| [![](https://i.imgur.com/cfmiUrv.png "Basalt")](https://minecraft.fandom.com/wiki/Basalt) [![](https://i.imgur.com/ctKuEWz.png "Cobblestone")](https://minecraft.fandom.com/wiki/Cobblestone) [![](https://i.imgur.com/oIYkHfv.png "Concrete")](https://minecraft.fandom.com/wiki/Concrete) [![](https://i.imgur.com/LlLahBn.png "Exposed Copper Blocks")](https://minecraft.fandom.com/wiki/Block_of_Copper) [![](https://i.imgur.com/mzMlZ4W.png "Mud")](https://minecraft.fandom.com/wiki/Mud) [![](https://i.imgur.com/bvAgS7M.png "Obsidian")](https://minecraft.fandom.com/wiki/) [![](https://i.imgur.com/eDOZ9Xw.png "Oxidized Copper Blocks")](https://minecraft.fandom.com/wiki/Block_of_Copper) [![](https://i.imgur.com/jSaFWeN.png "Stone")](https://minecraft.fandom.com/wiki/Stone) [![](https://i.imgur.com/l0HKAEO.png "Weathered Copper Blocks")](https://minecraft.fandom.com/wiki/Block_of_Copper) [![](https://i.imgur.com/YXROJQw.png "Wet Sponge")](https://minecraft.fandom.com/wiki/Sponge) |
+
+</details>
+
+
+
+
+
+
+
+
+
+
 
 
 <br></br>
