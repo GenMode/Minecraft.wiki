@@ -468,7 +468,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details open>
 <summary> [Collapse] </summary>
 
-| Version ID | Release Date | Information |
+| Version ID | Release Date | Changelog |
 | :- | :- | :-: |
 |1.19v0.0| Jun-6th-2023 | **MISC:**<br>Launched "Developer Resources" • Added `settings book`</br><br></br> <br>**FUNCTIONS:**</br><br>Added `disable_connected_hoppers` • Added `feedback_null` • Added `item_stop` • Added `remove/...` • Added `tag_thrower` • Added `tellraw/clear`</br><br></br> <br>**ITEM MODIFIERS:**</br><br>Added `set_count/...` • Added `set_damage/...`</br><br></br> <br>**ITEM NBT TAGS:**</br><br>Added `Duarbility` • Added `Effects` • Added `Enchantments` • Added `Fireproof` • Added `OriginalName` • Added `ReturnItem`</br><br></br> <br>**OBJECTIVES:**</br><br>Added `dev.SetLight`</br><br></br> <br>**PREDICATES:**</br><br>Added `effects/...` • Added `has_inventory_space` • Added `is_riding` • Added `is_sneaking` • Added `in_void` • Added `light/...` • Added `random_chance/...`</br> |
 | 1.20v0.1 | Jun-12th-2023 | **MISC:**<br>Added `Custom Mob Support`</br><br></br> <br>**OBJECTIVES:**</br><br>Added `dev.MaxHealth`</br><br></br> <br>**PREDICATES:**</br><br>Added `is_baby` • Added `is_dead` • Added `is_hurt` • Added `is_moving` • Added `is_sitting`</br>  |
