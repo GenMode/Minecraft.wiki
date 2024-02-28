@@ -14,7 +14,7 @@ This datapack intends to add common sense additions like dye mixing or slabs to 
 
 <details open>
 <summary> Block Consistency </summary>
-Pure material blocks are normally a storage item as they can be crafted between their block form and their material form. Now recipes have been added to some blocks that have no recipe to return their materials
+Material blocks are normally a storage item as they can be crafted between their block form and their material form. Now recipes have been added to blocks that should function like this as well
 
 <br></br>
 | Gallery |
