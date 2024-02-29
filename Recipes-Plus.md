@@ -40,17 +40,25 @@ Things like [Cobblestone from Lava and Water](https://minecraft.fandom.com/wiki/
 | [![](https://i.imgur.com/cvuzfFb.png)](https://i.imgur.com/aLRr5Ra.png) |
 </details>
 
-<details open>
+<details>
 <summary> Material Consistency </summary>
 
 Things like Cobblestone Stairs can now be smelted, Granite Walls can now be polished, and more changes.
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/Pr7KICF.png "Stone Slabs being smelted in the Furnace")](https://i.imgur.com/ZMq9pFx.png) [![](https://i.imgur.com/2l3yl7E.png "Cobblestone Wall having Moss added to it")](https://i.imgur.com/8BI7iNt.png) [![](https://i.imgur.com/gcEGAao.png "Polished Deepslate Slabs being turned into Bricks")](https://i.imgur.com/qLEmq9m.png) [![]( "")]() [![]( "")]() [![]( "")]() [![]( "")]() |
+| [![](https://i.imgur.com/Pr7KICF.png "Stone Slabs being smelted in the Furnace")](https://i.imgur.com/ZMq9pFx.png) [![](https://i.imgur.com/2l3yl7E.png "Cobblestone Wall having Moss added to it")](https://i.imgur.com/8BI7iNt.png) [![](https://i.imgur.com/gcEGAao.png "Polished Deepslate Slabs being turned into Bricks")](https://i.imgur.com/qLEmq9m.png) |
 </details>
 
+<details>
+<summary> Material Reverting </summary>
 
+Some items can now be cleared or salvaged into other materials.
+
+| Sample |
+| :-: |
+| [![](https://i.imgur.com/NQ5mPhd.png "Beetroot Soup being emptied")](https://i.imgur.com/r92zAIP.png) [![](https://i.imgur.com/1ZdoGrQ.png "Potion being cleared leaving a Glass Bottle")](https://i.imgur.com/Fk2Yokj.png) [![](https://i.imgur.com/yd3zQoK.png "A stick being salvaged from a Sapling")](https://i.imgur.com/zjS6g6W.png) [![](https://i.imgur.com/Kmp9ZGm.png "Moss being removed from Mossy Stone Brick Stairs")](https://i.imgur.com/7oNkdFB.png) [![](https://i.imgur.com/PuzIIf4.png "Leather binding being removed from a Book")](https://i.imgur.com/yDWJySG.png) [![](https://i.imgur.com/hf3VMNp.png "Filled Map being cleared")](https://i.imgur.com/bxCNuH2.png) |
+</details>
 
 
 
