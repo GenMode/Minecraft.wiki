@@ -71,6 +71,16 @@ Some items can now be cleared or salvaged into other materials.
 </details>
 
 <details>
+<summary> Pottery Sherd Copying </summary>
+
+If you mix a Pottery Sherd with 4 bricks in the crafting table you can duplicate it for future uses
+
+| Sample |
+| :-: |
+| [![](https://i.imgur.com/UxOObwH.png "Angler Pottery Sherd duping")](https://i.imgur.com/Y9oWPyV.png) |
+</details>
+
+<details>
 <summary> Stairs to Slabs and Slabs to Blocks </summary>
 
 All stairs are now able to be crafted into their slab variants and all slabs can now be crafted into their block variants
