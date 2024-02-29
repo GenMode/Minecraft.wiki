@@ -27,6 +27,16 @@ Material blocks are normally a storage item as they can be crafted between their
 </details>
 
 <details>
+<summary> Dyes </summary>
+
+Many recipes have now been added to dyes so that you can mix more together as well as 1.20's universal dyeing being backported so it can be used in earlier versions.
+
+| Sample |
+| :-: | 
+| [![](https://i.imgur.com/ZoLHvr4.png "Green Dye recipe")](https://i.imgur.com/nPXi4YQ.png) [![](https://i.imgur.com/8bjYOKg.png "Brown Dye recipe")](https://i.imgur.com/TrH9KqH.png) [![](https://i.imgur.com/ZApjvGS.png "Alternative Gray Dye recipe")](https://i.imgur.com/V9xxQY2.png) |
+</details>
+
+<details>
 <summary> Environmental Crafting </summary>
 
 Things like [Cobblestone from Lava and Water](https://minecraft.fandom.com/wiki/Tutorials/Cobblestone_farming) or [Basalt farming](https://minecraft.fandom.com/wiki/Tutorials/Basalt_farming) can now be done inside the crafting table as well as outside.
@@ -60,7 +70,15 @@ Some items can now be cleared or salvaged into other materials.
 | [![](https://i.imgur.com/NQ5mPhd.png "Beetroot Soup being emptied")](https://i.imgur.com/r92zAIP.png) [![](https://i.imgur.com/1ZdoGrQ.png "Potion being cleared leaving a Glass Bottle")](https://i.imgur.com/Fk2Yokj.png) [![](https://i.imgur.com/yd3zQoK.png "A stick being salvaged from a Sapling")](https://i.imgur.com/zjS6g6W.png) [![](https://i.imgur.com/Kmp9ZGm.png "Moss being removed from Mossy Stone Brick Stairs")](https://i.imgur.com/7oNkdFB.png) [![](https://i.imgur.com/PuzIIf4.png "Leather binding being removed from a Book")](https://i.imgur.com/yDWJySG.png) [![](https://i.imgur.com/hf3VMNp.png "Filled Map being cleared")](https://i.imgur.com/bxCNuH2.png) |
 </details>
 
+<details open>
+<summary> Other Recipes </summary>
 
+A number of recipes for previously uncraftable items 
+
+| List |
+| :-: |
+| [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) [![]( "")](https://minecraft.fandom.com/wiki/) |
+</details>
 
 
 
