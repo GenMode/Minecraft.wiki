@@ -70,6 +70,16 @@ Some items can now be cleared or salvaged into other materials.
 | [![](https://i.imgur.com/NQ5mPhd.png "Beetroot Soup being emptied")](https://i.imgur.com/r92zAIP.png) [![](https://i.imgur.com/1ZdoGrQ.png "Potion being cleared leaving a Glass Bottle")](https://i.imgur.com/Fk2Yokj.png) [![](https://i.imgur.com/yd3zQoK.png "A stick being salvaged from a Sapling")](https://i.imgur.com/zjS6g6W.png) [![](https://i.imgur.com/Kmp9ZGm.png "Moss being removed from Mossy Stone Brick Stairs")](https://i.imgur.com/7oNkdFB.png) [![](https://i.imgur.com/PuzIIf4.png "Leather binding being removed from a Book")](https://i.imgur.com/yDWJySG.png) [![](https://i.imgur.com/hf3VMNp.png "Filled Map being cleared")](https://i.imgur.com/bxCNuH2.png) |
 </details>
 
+<details>
+<summary> Stairs to Slabs and Slabs to Blocks </summary>
+
+All stairs are now able to be crafted into their slab variants and all slabs can now be crafted into their block variants
+
+| Sample |
+| :-: |
+| [![](https://i.imgur.com/VSlRdKT.png "Polished Granite Slabs from stairs")](https://i.imgur.com/WbKeEBG.png) [![](https://i.imgur.com/rHyI6ld.png "Birch Slabs being turned back into a block")](https://i.imgur.com/PtJIOle.png) [![](https://i.imgur.com/DvCvl7J.png "Crimson Stairs turning into Crimson Slabs")](https://i.imgur.com/rxrcFGE.png) [![](https://i.imgur.com/Tu8VVDW.png "Blackstone Slabs becoming Blackstone")](https://i.imgur.com/ePB1MFr.png) [![](https://i.imgur.com/DLwZu6Q.png "Red Nether Brick Slabs")](https://i.imgur.com/W2aJIPZ.png) |
+</details>
+
 <details open>
 <summary> Other Recipes </summary>
 
