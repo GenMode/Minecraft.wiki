@@ -125,7 +125,13 @@ The following is a list of previously uncraftable items that now have been given
 
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
-|  |  |  |
+| 1.15v0.0 | Jun-30th-2020 | Uploaded `"Crafting Overhaul"` Datapack  |
+| 1.16v0.1 | Jul-23rd-2020 | **MISC:**<br>Changed Name to `"Crafting Tweaks"`</br><br></br> <br>**RECIPES:**</br><br>Added 9 alternate minecart recipes • Added ability to convert `Torches` into `Soulfire Torches` • Added ability to convert `Lanterns` into `Soulfire Lanterns` • Added ability to convert `Campfire` into `Soulfire Campfires` • Added new `Blackstone` recipes to the `Stonecutter` • Added new `Nether Bricks` recipes to the `Stonecutter` • Added new `Quartz` recipes to the `Stonecutter`</br><br>Made `Gilded Blackstone` smelt-able • Made `Crimson Fungi` smelt-able into `Red Dye` • Made `Warped Fungi` smelt-able into `Cyan Dye` • Made `Sand` based recipes interchangeable with `Soul Sand` • Made `Polished Blackstone` interchangable with `Stone` • Made `Chiseled Polished Blackstone` interchangeable with `Chiseled Stone`</br><br>Removed `Bottle` Smelting • Removed `Dye Smelting` • Metal recipes are no longer exclusive to `Blast Furnace` • Food recipes are no longer exclusive to `Smoker` • Stonecutter recipes are no longer exclusive to `Stonecutter` </br> |
+| 1.16v0.2 | Apr-3rd-2021 | **RECIPES:**<br>Added ability to craft `Bookshelves` with any book variant • Added ability to craft `Chainmail Helmet` with `Chain` • Added ability to craft `Chainmail Chestplate` with `Chain` • Added ability to craft `Chainmail Leggings` with `Chain` • Added ability to craft `Chainmail Boots` with `Chain`</br> |
+| 1.17v0.3 | Jul-23rd-2022 | **MISC:**<br>Added `Copper` Rusting • Organized Files • Updated to `1.17` </br> |
+| 1.18v0.4 | Jul-30th-2022 | Updated to `1.18`  |
+| 1.19v0.4.1 | TBA | Made compatible with `1.19` |
+| 1.20v0.5.0 | TBA | **MISC:**<br></br><br></br> |
 </details>
 
 <br></br>
