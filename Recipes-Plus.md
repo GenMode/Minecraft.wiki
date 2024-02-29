@@ -71,6 +71,16 @@ Some items can now be cleared or salvaged into other materials.
 </details>
 
 <details>
+<summary> More Stonecutting </summary>
+
+There are now 100+ stonecutting recipes aimed at filling out gaps left by vanilla recipes
+
+| Sample |
+| :-: |
+| [![](https://i.imgur.com/TbmE5iU.png "Smooth Stone in the Stonecutter")](https://i.imgur.com/mcy60pQ.png) [![](https://i.imgur.com/re8AMaU.png "Granite Stairs stonecutting")](https://i.imgur.com/tgsssaS.png) [![](https://i.imgur.com/M7rC3hv.png "Blackstone Wall stonecutting")](https://i.imgur.com/xGoARRa.png) [![](https://i.imgur.com/V5muEUX.png "Deepslate Slab stonecutting")](https://i.imgur.com/1NWurXt.png)  |
+</details>
+
+<details>
 <summary> Pottery Sherd Copying </summary>
 
 If you mix a Pottery Sherd with 4 bricks in the crafting table you can duplicate it for future uses
