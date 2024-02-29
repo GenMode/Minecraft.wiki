@@ -100,7 +100,7 @@ All stairs are now able to be crafted into their slab variants and all slabs can
 | [![](https://i.imgur.com/VSlRdKT.png "Polished Granite Slabs from stairs")](https://i.imgur.com/WbKeEBG.png) [![](https://i.imgur.com/rHyI6ld.png "Birch Slabs being turned back into a block")](https://i.imgur.com/PtJIOle.png) [![](https://i.imgur.com/DvCvl7J.png "Crimson Stairs turning into Crimson Slabs")](https://i.imgur.com/rxrcFGE.png) [![](https://i.imgur.com/Tu8VVDW.png "Blackstone Slabs becoming Blackstone")](https://i.imgur.com/ePB1MFr.png) [![](https://i.imgur.com/DLwZu6Q.png "Red Nether Brick Slabs")](https://i.imgur.com/W2aJIPZ.png) |
 </details>
 
-<details open>
+<details>
 <summary> Other Recipes </summary>
 
 The following is a list of previously uncraftable items that now have been given recipes
