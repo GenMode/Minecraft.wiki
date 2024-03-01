@@ -22,8 +22,8 @@ Note: This is very WIP but I'll be updating this periodically as I go
 <br></br>
 # History
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 | Version ID | Release Data | Changelog |
 | :- | :- | :-: |
