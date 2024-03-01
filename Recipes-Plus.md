@@ -120,8 +120,8 @@ The following is a list of previously uncraftable items that now have been given
 <br></br>
 # History
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
