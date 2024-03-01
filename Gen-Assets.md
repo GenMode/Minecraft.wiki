@@ -20,8 +20,8 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 <br></br>
 # History
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 | Version ID | Release Data | Changelog |
 | :- | :- | :-: |
