@@ -465,8 +465,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 # History
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
