@@ -27,8 +27,8 @@ If blocks aren't used anymore they can become clutter. With this datapack you ca
 <br></br>
 # History
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
