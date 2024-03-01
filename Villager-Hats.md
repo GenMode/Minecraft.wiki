@@ -66,8 +66,8 @@ It's unfair that villagers get hats and WE DON'T! Now they sell you them. When a
 <br></br>
 # History
 
-<details open>
-<summary> [Collapse] </summary>
+<details>
+<summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
