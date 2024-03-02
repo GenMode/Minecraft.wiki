@@ -54,7 +54,7 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 ### Settings:
 | Pack Update | Command | Description |
 | :-: | :- | :- |
-| TBA | - | - |
+| TBA | TBA | TBA |
 
 ### Uninstall:
 | Pack Update | Command |
