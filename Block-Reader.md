@@ -39,7 +39,7 @@ If you hover over a block it will display the name of it on your screen
 | Pack Version | Command | Macro Arguments | Description |
 | :-: | :- | :-: | :- |
 | v1.5.0+ | function gamerule:block_reader/display_color | {`set`:`"..."`} | Changes the color of the displayed text |
-| v1.5.0+ | function gamerule:block_reader/display_mode | {`set`:"<`always\|item`>"} | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` |
+| v1.5.0+ | function gamerule:block_reader/display_mode | {`set`:`"<always\|item>"`} | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` |
 
 ### Uninstall:
 | Pack Version | Command |
