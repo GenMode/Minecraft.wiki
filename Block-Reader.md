@@ -15,7 +15,10 @@ This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc
 <details>
 <summary> Custom Blocks </summary>
 
-Give any entity the `data.Block` tag and it will show up as a block when hovered over. Use this to allow custom blocks to be read by this datapack.
+| MC Version | DP Update | Tag | Description |
+| :-: | :-: | :-: | :- |
+| 1.17 to 1.20.1 | v0.2 to v0.4.1 | `data.Block` | Allows entity with the tag to have its name displayed when looked at |
+| 1.20.2 | v1.5.0 | `data.BLOCK` | Allows entity with the tag to have its name displayed when looked at |
 </details>
 
 <br></br>
