@@ -191,8 +191,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Array:**
 |MC Version | DP Update | Command | Macro Arguments | Description|
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.2+ | function dev:run/commands/array/cycle | - | Cycles data in an array and output it to storage dev:temp NBT.Output (requires data in storage dev:temp NBT.Array) |
-| 1.16+ | v0.2+ | function dev:run/commands/array/remove | - | Removes targeted value and output it to storage dev:temp NBT.Output (requires data in storage dev:temp under NBT.Array & NBT.Target) |
+| 1.16+ | v0.2+ | function dev:run/commands/array/cycle | | Cycles data in an array and output it to storage dev:temp NBT.Output (requires data in storage dev:temp NBT.Array) |
+| 1.16+ | v0.2+ | function dev:run/commands/array/remove | | Removes targeted value and output it to storage dev:temp NBT.Output (requires data in storage dev:temp under NBT.Array & NBT.Target) |
 
 **Calculate:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
@@ -205,41 +205,41 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Disable Hoppers:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/disable_connected_hoppers | - | Disables [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location |
+| 1.16+ | v0.0+ | function dev:run/commands/disable_connected_hoppers | | Disables [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location |
     
 **Drop Item:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.17+ | v0.2 only | function dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | - | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.17+ | v0.2 only | function dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an item to drop at a specified slot in a player (or entity)'s inventory |
 | 1.20.2+ | v1.3.0+ | function data:run/commands/drop_item | {name:"`armor`\|`container`\|`weapon`.`...`", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
     
 **Feedback Null:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/feedback_null | - | Disable the feedback text from function (must be included in the code) |
+| 1.16+ | v0.0+ | function dev:run/commands/feedback_null | | Disable the feedback text from function (must be included in the code) |
      
 **Stop Item:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/item_stop | - | Stop moving item (run as item) |
+| 1.16+ | v0.0+ | function dev:run/commands/item_stop | | Stop moving item (run as item) |
 
 **Tag Thrower:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/tag_thrower | - | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| 1.16+ | v0.0+ | function dev:run/commands/tag_thrower | | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 
 **Tellraw:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/tellraw/clear | - | Wipe chat clean of messages |
+| 1.16+ | v0.0+ | function dev:run/commands/tellraw/clear | | Wipe chat clean of messages |
 
 **Remove:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/remove/entity | - | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.3.0+ | function dev:run/commands/remove_entity | - | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.0+ | function dev:run/commands/remove/item | - | Removes 1 from an item's `Count` |
-| 1.16+ | v1.3.0+ | function data:run/commands/remove_item | - | Removes 1 from an item's `Count` |
+| 1.16+ | v0.0+ | function dev:run/commands/remove/entity | | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.3.0+ | function dev:run/commands/remove_entity | | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.0+ | function dev:run/commands/remove/item | | Removes 1 from an item's `Count` |
+| 1.16+ | v1.3.0+ | function data:run/commands/remove_item | | Removes 1 from an item's `Count` |
 </details>
 </details>
 
@@ -450,8 +450,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 ### Settings:
 | Pack Version | Command | Macro Arguments |
 | :-: | :- | :-: |
-| v0.0 to v0.1 | function dev:settings | - |
-| v0.2 only | function settings:data_api | - |
+| v0.0 to v0.1 | function dev:settings | |
+| v0.2 only | function settings:data_api | |
 | v1.3.0+ | function gamerule:data_api/developer_mode | {`set`:"<`true\|false`>"} |
 
 ### Uninstall:
