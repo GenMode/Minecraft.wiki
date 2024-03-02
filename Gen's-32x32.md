@@ -28,7 +28,7 @@ Note: This is very WIP but I'll be updating this periodically as I go
 | Version ID | Release Data | Changelog |
 | :- | :- | :-: |
 | 1.20v0.0 | Oct-10th-2023 | **LANG:**<br>added Roman Numerals from 11 - 255</br><br></br> <br>**MODELS:**</br><br>modified Banner Patterns to have one texture and one overlay</br><br></br> <br>**ITEMS:**</br><br>Added Banner Patterns • Added Blaze Rod • Added Bone • Added dusts/meals/powders • Added Egg • Added Feather • Added Ghast Tear • Added hides/leathers • Added Ink Sacs • Added Inventory GUI • Added Maps • Added Paper • Added Rabbit Foot • Added Rotten Flesh • Made armor slots invisible</br> |
-</display>
+</details>
 
 <br></br>
 <br></br>
