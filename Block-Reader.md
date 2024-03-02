@@ -37,7 +37,13 @@ If you hover over a block it will display the name of it on your screen
 
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
-|  |  |  |
+| 1.16v0.0 | Dec-6th-2020 | Added `1.15` Building Blocks  |
+| 1.16v0.1 | Mar-6th-2021 | Misc updates in an attempt to make it run faster  |
+| 1.17v0.2 | May-15h-2023 | Updated to `1.17` • Optimized Code • Renamed to `"Block Viewer"` • Added `mode` settings • Added `color` settings • Made `translation` compatible |
+| 1.18v0.3 | May-22nd-2023 | Updated to `1.18` • Optimized Code |
+| 1.19v0.4 | May-31-2023 | Updated to `1.19` • Optimized Code |
+| 1.20v1.4.1 | TBA | Made compatible with `1.20` |
+| 1.20v1.5.0 | TBA | **MISC:**<br>Renamed to `"Block Reader"` • `Display color` setting now supports `hex`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `gen_read:seethrough`</br><br></br> |
 </details>
 
 <br></br>
