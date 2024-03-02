@@ -27,7 +27,7 @@ This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc
 <details>
 <summary> Block Reading </summary>
 
-If you hover over a block it will display the name of it on your screen
+If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will display the name of it on your screen
 </details>
 
 
