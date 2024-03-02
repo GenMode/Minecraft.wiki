@@ -15,7 +15,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 |:-|:-:|
 | Passive | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
 | Neutral | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.fandom.com/wiki/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.fandom.com/wiki/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.fandom.com/wiki/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.fandom.com/wiki/Wolf) |
-| Hostile | N/A |
+| Hostile | |
 
 <br></br>
 <br></br>
