@@ -105,7 +105,7 @@ Just like any other fishing rod you can fish for loot drops with them, but in th
 
 | Stone | Iron | Gold | Diamond | Netherite | Obsidian |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| ![](https://i.imgur.com/Ku4pMCo.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 142</br> | ![](https://i.imgur.com/s0kv9AC.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 271</br>  | ![](https://i.imgur.com/Mkfq6rj.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 35</br> | ![](https://i.imgur.com/y0PJBRc.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 1693</br> | ![](https://i.imgur.com/5ABdIPl.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): 2203</br> | ![](https://i.imgur.com/TzUKr9f.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): N/A</br> |
+| ![](https://i.imgur.com/Ku4pMCo.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): `142`</br> | ![](https://i.imgur.com/s0kv9AC.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): `271`</br>  | ![](https://i.imgur.com/Mkfq6rj.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): `35`</br> | ![](https://i.imgur.com/y0PJBRc.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): `1693`</br> | ![](https://i.imgur.com/5ABdIPl.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): `2203`</br> | ![](https://i.imgur.com/TzUKr9f.png) <br>[Durability](https://minecraft.fandom.com/wiki/Durability): `N/A`</br> |
 </details>
 
 <details>
