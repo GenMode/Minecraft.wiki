@@ -66,13 +66,18 @@ If you hover over a block it will display the name of it on your screen
 | 1.20v1.5.0 | TBA | **MISC:**<br>Renamed to `"Block Reader"` • `Display color` setting now supports `hex`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `gen_read:seethrough`</br><br></br> |
 </details>
 
+
 <br></br>
 <br></br>
 # Gallery
 
+| Promotional Images |
+| :-: |
+| [![](https://i.imgur.com/tkLQaN3.png "An older prototype version of the pack")](https://i.imgur.com/GUEX1dA.png) |
+
 | Screenshots |
 | :-: |
-|  |
+| [![](https://i.imgur.com/5N5yVhh.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/jhLjcVG.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/WSPVkSI.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yLRlBJ4.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) |
 
 <br></br>
 <br></br>
