@@ -215,27 +215,27 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
     
 **Feedback Null:**
 | MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/feedback_null |Disable the feedback text from function (must be included in the code) |
+| :-: | :-: | :- | :- |
+| 1.16+ | v0.0+ | function dev:run/commands/feedback_null |D isable the feedback text from function (must be included in the code) |
      
 **Stop Item:**
 | MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :-: | :- |
+| :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | function dev:run/commands/item_stop | Stop moving item (run as item) |
 
 **Tag Thrower:**
 | MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :-: | :- |
+| :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | function dev:run/commands/tag_thrower | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 
 **Tellraw:**
 | MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :-: | :- |
+| :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | function dev:run/commands/tellraw/clear | Wipe chat clean of messages |
 
 **Remove:**
 | MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :-: | :- |
+| :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | function dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v0.3.0+ | function dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v0.0+ | function dev:run/commands/remove/item | Removes 1 from an item's `Count` |
