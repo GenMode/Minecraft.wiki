@@ -48,8 +48,9 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | 1.17+ | v0.2+ | dev.GUI | -1 | Manually initializes a GUI page, making the items present in the barrel unremovable by the player |
 | 1.17+ | v0.2+ | dev.GUI | 0 | Sets the GUI to an "Editing..." page allowing for the creation of more pages |
 | 1.17+ | v0.2 only | dev.GUI | 1..9 | Sets the GUI to a page with a corresponding id |
-| 1.20.2+ | v1.3.0+ | dev.GUI | 1.. | Sets the GUI to a page with a corresponding id |
-| 1.17+ | v0.2+ | dev.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
+| 1.20.2+ | v1.3.0+ | data.GUI | 1.. | Sets the GUI to a page with a corresponding id |
+| 1.17+ | v0.2 only | dev.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
+| 1.20.2+ | v0.3.0+ | data.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
 </details>
 
 <details>
@@ -81,27 +82,27 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/drop_items` | Clears all GUIs and drops all non-GUI items stored in the marker |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/remove` | Clears all GUIs and drops all non-GUI items stored in the marker |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/switch_pages` {`pageA`:`#`, `pageB`:`#`} | Switches the id of both pages (also works with empty page slots) |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/remove` | Clears all GUIs and drops all non-GUI items stored in the marker |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/switch_pages` {`pageA`:`#`, `pageB`:`#`} | Switches the id of both pages (also works with empty page slots) |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/remove/page_#` | Removes specified GUI page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_page` {`page`:`#`} | Removes specified GUI page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_button` {`page`:`#`, `slot`:`#`} | Sets a specific `slot` in a specific page as a GUI `button` |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_button` {`page`:`#`, `slot`:`#`} | Removes a `button` from a specific `slot` on a specific page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_page` {`page`:`#`} | Removes specified GUI page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/set_button` {`page`:`#`, `slot`:`#`} | Sets a specific `slot` in a specific page as a GUI `button` |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_button` {`page`:`#`, `slot`:`#`} | Removes a `button` from a specific `slot` on a specific page |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_convert_nbt/page_#` | Sets the nbt tag `ConvertData:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_convert_data` {`page`:`#`} | Sets the nbt tag `convert_data:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_convert_data` {`page`:`#`} | Removes the nbt tag `convert_data:1b` from specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/set_to_convert_data` {`page`:`#`} | Sets the nbt tag `convert_data:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_convert_data` {`page`:`#`} | Removes the nbt tag `convert_data:1b` from specified page |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_home/page_#` | Sets the nbt tag `DefaultHome:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_default_home` {`page`:`#`} | Sets the nbt tag `default_home:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_default_home` | Removes the nbt tag `default_home:1b` from all pages |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/set_as_default_home` {`page`:`#`} | Sets the nbt tag `default_home:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_default_home` | Removes the nbt tag `default_home:1b` from all pages |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items/page_#` | Sets the nbt tag `KeepItems:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_keep_items` {`page`:`#`} | Sets the nbt tag `keep_items:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_keep_items` {`page`:`#`}  | Removes the nbt tag `keep_items:1b` from specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/set_to_keep_items` {`page`:`#`} | Sets the nbt tag `keep_items:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_keep_items` {`page`:`#`}  | Removes the nbt tag `keep_items:1b` from specified page |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_to_return_items/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_to_return_items` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_return_items` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/set_to_return_items` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_return_items` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
 | 1.17 to 1.20.2 | v0.2 only | `/function dev:run/blocks/containers/gui/pages/set_as_storage/page_#` | Sets the nbt tag `ReturnItems:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/set_as_storage` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
-| 1.20.2+ | v1.3.0+ | `/function dev:run/blocks/containers/gui/pages/remove_storage` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/set_as_storage` {`page`:`#`} | Sets the nbt tag `return_items:1b` on specified page |
+| 1.20.2+ | v1.3.0+ | `/function data:run/blocks/containers/gui/pages/remove_storage` {`page`:`#`}  | Removes the nbt tag `return_items:1b` from specified page |
 </details>
 </details>
 
@@ -196,10 +197,10 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Calculate:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`input`:`#`}} <br>{args:{input:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`min:#`, `max:#`}}}</br> | sets the calculator's input (defaults to 0) |
-| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`input2`:`#`}} <br>{args:{input2:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input2:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`min:#`, `max:#`}}}</br>  | sets the calculator's second input (defaults to 0) |
-| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>{args:{operation:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{operation:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`min:#`, `max:#`}}}</br> | sets the calculator's operation (defaults to "add") |
-| 1.20.2 | v1.3.0 | function dev:run/commands/calculate | {args:{`output`:`feedback`}} <br>{args:{output:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{output:{`storage:"..."`, `nbt:"..."`}}}</br> | sets the calculator's output (defaults to "feedback"). Adding "feedback:1b" anywhere within `output:{...}` will run a feedback text as well |
+| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`input`:`#`}} <br>{args:{input:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`min:#`, `max:#`}}}</br> | sets the calculator's input (defaults to 0) |
+| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`input2`:`#`}} <br>{args:{input2:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input2:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`min:#`, `max:#`}}}</br>  | sets the calculator's second input (defaults to 0) |
+| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>{args:{operation:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{operation:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`min:#`, `max:#`}}}</br> | sets the calculator's operation (defaults to "add") |
+| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`output`:`feedback`}} <br>{args:{output:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{output:{`storage:"..."`, `nbt:"..."`}}}</br> | sets the calculator's output (defaults to "feedback"). Adding "feedback:1b" anywhere within `output:{...}` will run a feedback text as well |
 
 **Disable Hoppers:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
@@ -210,7 +211,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
 | 1.17+ | v0.2 only | function dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | - | Set an item to drop at a specified slot in a player (or entity)'s inventory |
-| 1.20.2+ | v1.3.0+ | function dev:run/commands/drop_item | {name:"`armor`\|`container`\|`weapon`.`...`", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.20.2+ | v1.3.0+ | function data:run/commands/drop_item | {name:"`armor`\|`container`\|`weapon`.`...`", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
     
 **Feedback Null:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
@@ -238,7 +239,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.16+ | v0.0+ | function dev:run/commands/remove/entity | - | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v0.3.0+ | function dev:run/commands/remove_entity | - | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v0.0+ | function dev:run/commands/remove/item | - | Removes 1 from an item's `Count` |
-| 1.16+ | v1.3.0+ | function dev:run/commands/remove_item | - | Removes 1 from an item's `Count` |
+| 1.16+ | v1.3.0+ | function data:run/commands/remove_item | - | Removes 1 from an item's `Count` |
 </details>
 </details>
 
