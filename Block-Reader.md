@@ -47,7 +47,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 ### Uninstall:
 | Pack Version | Command |
 | :-: | :- |
-| v0.5.0+ | `/function uninstall:block_reader` |
+| v1.5.0+ | `/function uninstall:block_reader` |
 </details>
 
 
