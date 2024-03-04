@@ -66,7 +66,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | 1.18v0.3 | May-22nd-2023 | Updated to `1.18` • Optimized Code |
 | 1.19v0.4 | May-31-2023 | Updated to `1.19` • Optimized Code |
 | 1.20v1.0.0 | Mar-4-2024 | Made compatible with `1.20` |
-| 1.20v1.0.1 | TBA | Fixed bug; `vines` are now displayed correctly |
+| 1.20v1.0.1 | TBA | Fixed bug with `vines` not displaying correctly |
 | 1.20v1.1.0 | TBA | **MISC:**<br>Renamed to `"Block Reader"` • `Display color` setting now supports `hex`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `gen_read:seethrough`</br><br></br> |
 </details>
 
