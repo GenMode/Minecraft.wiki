@@ -188,12 +188,6 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <details>
 <summary> [Expand] </summary>
 
-**Array:**
-|MC Version | DP Update | Command | Description|
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.2+ | function dev:run/commands/array/cycle | Cycles data in an array and output it to storage dev:temp NBT.Output (requires data in storage dev:temp NBT.Array) |
-| 1.16+ | v0.2+ | function dev:run/commands/array/remove | Removes targeted value and output it to storage dev:temp NBT.Output (requires data in storage dev:temp under NBT.Array & NBT.Target) |
-
 **Calculate:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
