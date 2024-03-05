@@ -50,7 +50,7 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 | 1.17+ | v0.2 only | dev.GUI | 1..9 | Sets the GUI to a page with a corresponding id |
 | 1.20.2+ | v1.3.0+ | data.GUI | 1.. | Sets the GUI to a page with a corresponding id |
 | 1.17+ | v0.2 only | dev.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
-| 1.20.2+ | v0.3.0+ | data.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
+| 1.20.2+ | v1.3.0+ | data.GUIbutton | 0..26 | Is activated when a player interacts with a `GUI:"button"` item. The score corresponds to which slot the `button` was located in |
 </details>
 
 <details>
@@ -155,11 +155,11 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | N/A | Demo Vid | {data:{smelt_data:{`item`:`{...}`}}} | Merges item data to output when smelted  |
-| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`item`:`{...}`}}} | Merges item data to output when smelted |
-| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`entity:"..."`, `nbt:"..."`}}} | Merges output data with entity path when smelted |
-| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`loot`:`"..."`}}} | Merges item data from loot table to output when smelted |
-| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`loot_table`:`"..."`}}} | Merges item data from loot table to output when smelted |
-| 1.20.2+ | v0.3.0+ | {data:{CustomSmeltData:{`storage:"..."`, `nbt:"..."`}}} | Merges output data with storage path when smelted |
+| 1.20.2+ | v1.3.0+ | {data:{CustomSmeltData:{`item`:`{...}`}}} | Merges item data to output when smelted |
+| 1.20.2+ | v1.3.0+ | {data:{CustomSmeltData:{`entity:"..."`, `nbt:"..."`}}} | Merges output data with entity path when smelted |
+| 1.20.2+ | v1.3.0+ | {data:{CustomSmeltData:{`loot`:`"..."`}}} | Merges item data from loot table to output when smelted |
+| 1.20.2+ | v1.3.0+ | {data:{CustomSmeltData:{`loot_table`:`"..."`}}} | Merges item data from loot table to output when smelted |
+| 1.20.2+ | v1.3.0+ | {data:{CustomSmeltData:{`storage:"..."`, `nbt:"..."`}}} | Merges output data with storage path when smelted |
 </details>
 
 <br></br>
@@ -231,7 +231,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | function dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.3.0+ | function dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v1.3.0+ | function dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v0.0+ | function dev:run/commands/remove/item | Removes 1 from an item's `Count` |
 | 1.16+ | v1.3.0+ | function data:run/commands/remove_item | Removes 1 from an item's `Count` |
 </details>
@@ -248,8 +248,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Function:**
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2+ | v0.3.0+ | dev:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-| 1.20.2+ | v0.3.0+ | dev:function/dye_randomly_with_no_dye_option | Randomly dye the item (with a chance at not dying it at all) |
+| 1.20.2+ | v1.3.0+ | dev:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| 1.20.2+ | v1.3.0+ | dev:function/dye_randomly_with_no_dye_option | Randomly dye the item (with a chance at not dying it at all) |
 
 **Set Count:**
 | MC Version | DP Update | Modifier | Description |
