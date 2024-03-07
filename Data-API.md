@@ -350,8 +350,6 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.20.2+ | v1.3.0+ | {data:{use:{`delete:1b`}}} | Deletes item after it has been used |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`disable_riding:1b`}}} | Disables the ability to mount while holding this item (optional) |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`hand`:"`mainhand\|offhand`"}}} | Restricts use command to a specific hand (optional) |
-| 1.20.2+ | v1.3.0+ | {data:{use:{`loot`:`"..."`}}} | Summons items from a loot table |
-| 1.20.2+ | v1.3.0+ | {data:{use:{`loot_table`:`"..."`}}} | Summons items from a loot table |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`run_command`:`"..."`}}} | Runs a command when the item has been used |
 
 *The hand of the last item that ran a "use" can be checked with the scoreboard: `dev.HandUsed`*
