@@ -298,11 +298,11 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Fireproofing:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
+| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
+| 1.17 to 1.20.2 | v0.2 only | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
 | 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`Fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
 | 1.17 to 1.20.2 | v0.2 only | {data:{`fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
 | 1.20.2+ | v1.3.0+ | {data:{`fireproof:1b`}} | Makes item invulnerable when set on fire |
-| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
-| 1.17 to 1.20.2 | v0.2 only | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
 
 **Inventory Drop**
 | MC Version | DP Update | NBT Tag | Description |
