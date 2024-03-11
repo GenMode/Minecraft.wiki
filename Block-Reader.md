@@ -9,7 +9,7 @@ This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc
 <details>
 <summary> Compatability </summary>
 
-This should be compatible with all datapacks/mods, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
+This should be compatible with all projects, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
 
 <br>
 
