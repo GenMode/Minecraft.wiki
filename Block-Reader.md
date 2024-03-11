@@ -2,7 +2,7 @@
 *Welcome to the Block Reader wiki*
 | Block Reader |
 |:-:|
-| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.0.0](https://modrinth.com/datapack/block-reader/version/1.0.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
+| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.1.0](https://modrinth.com/datapack/block-reader/version/1.1.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
@@ -81,8 +81,8 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | 1.18v0.3 | May-22nd-2023 | Updated to `1.18` • Optimized Code |
 | 1.19v0.4 | May-31-2023 | Updated to `1.19` • Optimized Code |
 | 1.20v1.0.0 | Mar-4-2024 | Made compatible with `1.20` |
-| 1.20v1.0.1 | TBA | Fixed bug with `vines` not displaying correctly |
-| 1.20v1.1.0 | TBA | **MISC:**<br>Renamed to `"Block Reader"` • `Display color` setting now supports `hex`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `gen_read:seethrough`</br><br></br> |
+| 1.20v1.0.1 | Mar-10-2024 | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
+| 1.20v1.1.0 | TBA | Renamed to `"Block Reader"` • `Display color` setting now supports `hex` |
 </details>
 
 
