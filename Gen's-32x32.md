@@ -14,7 +14,7 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 | TBA | TBA |
 </details>
 
-Note: This is very WIP but I'll be updating this periodically as I go
+**Note:** This is very WIP but I'll be updating this periodically as I go
 
 
 <br></br>
