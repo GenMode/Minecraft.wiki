@@ -6,6 +6,21 @@
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
+<details>
+<summary> Compatability </summary>
+
+This should be compatible with all datapacks/mods, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
+
+<br>
+
+| Datapacks | Mods |
+| :-: | :-: |
+| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://modrinth.com/mod/cobblemon) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) |
+
+*Projects with special compatibility*
+
+</details>
+
 
 <br></br>
 <br></br>
