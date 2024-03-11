@@ -6,16 +6,15 @@
 
 Since I've made a lot of resourcepacks for personal use over the years and have done item textures for a number of mods I thought it was time to make one of these to release to the public.
 
-Note: This is very WIP but I'll be updating this periodically as I go
+<details>
+<summary> Compatability </summary>
 
-
-<br></br>
-<br></br>
-# Features
-### Compatability
 | Datapacks | Mods |
 | :-: | :-: |
 | TBA | TBA |
+</details>
+
+Note: This is very WIP but I'll be updating this periodically as I go
 
 
 <br></br>
