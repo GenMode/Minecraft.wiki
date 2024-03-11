@@ -82,7 +82,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | 1.19v0.4 | May-31-2023 | Updated to `1.19` • Optimized Code |
 | 1.20v1.0.0 | Mar-4-2024 | Made compatible with `1.20` |
 | 1.20v1.1.0 | Mar-10-2024 | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
-| 1.20v1.1.1 | Mar-10-2024 | Fixed bug where `Dead Bush` is displayed incorrectly |
+| 1.20v1.1.1 | TBA | Fixed bug where `Dead Bush` is displayed incorrectly |
 | 1.20v1.1.0 | TBA | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
 </details>
 
