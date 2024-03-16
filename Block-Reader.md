@@ -15,7 +15,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | Datapacks | Mods |
 | :-: | :-: |
-| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://modrinth.com/mod/cobblemon) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) |
+| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://cobblemon.com/en) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) |
 
 *Projects with special compatibility*
 
