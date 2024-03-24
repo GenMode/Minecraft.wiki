@@ -84,7 +84,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | 1.20v1.1.0 | Mar-10th-2024 | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
 | 1.20v1.1.1 | Mar-6th-2024 | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
 | 1.20v1.1.2 | Mar-6th-2024 | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
-| 1.20v1.1.0 | TBA | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
+| 1.20v1.2.0 | TBA | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
 </details>
 
 
