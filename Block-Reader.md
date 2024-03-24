@@ -15,7 +15,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | Datapacks | Mods |
 | :-: | :-: |
-| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://cobblemon.com/en) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) |
+| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://cobblemon.com/en) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) |
 
 *Projects with special compatibility*
 
@@ -82,8 +82,8 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | 1.19v0.4 | May-31st-2023 | Updated to `1.19` • Optimized Code |
 | 1.20v1.0.0 | Mar-4th-2024 | Made compatible with `1.20` |
 | 1.20v1.1.0 | Mar-10th-2024 | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
-| 1.20v1.1.1 | Mar-6th-2024 | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
-| 1.20v1.1.2 | Mar-6th-2024 | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
+| 1.20v1.1.1 | Mar-16th-2024 | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
+| 1.20v1.1.2 | Mar-24th-2024 | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
 | 1.20v1.2.0 | TBA | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
 </details>
 
