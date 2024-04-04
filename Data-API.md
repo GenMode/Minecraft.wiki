@@ -205,8 +205,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | dev:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
-| 1.16+ | v0.0+ | data_api:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | dev:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
+| 1.20.2+ | v1.3.0+ | data_api:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
 </details>
 
 <details>
@@ -218,6 +218,17 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.20.2+ | v1.3.0+ | data_api:run/commands/drop_item | {slot:"`<armor\|container\|weapon>`.`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
 </details>
 
+<details> 
+<summary> Remove Entity </summary>
+
+| MC Version | DP Update | Command | Description |
+| :-: | :-: | :- | :- |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.20.2+ | v1.3.0+ | data_api:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | dev:run/commands/remove/item | Removes 1 from an item entity's `Count` |
+| 1.20.2+ | v1.3.0+ | data_api:run/commands/remove_item | Removes 1 from an item entity's `Count` |
+</details>
+
 <details>
 <summary> Tag Thrower </summary>
 
@@ -225,17 +236,6 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | :-: | :-: | :- | :- |
 | 1.16 to 1.20.2 | v0.0 to v0.2 | dev:run/commands/tag_thrower | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 | 1.20.2+ | VANILLA | REMOVED | Made obsolete by macros |
-</details>
-
-<details> 
-<summary> Remove Entity </summary>
-
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v1.3.0+ | dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.0+ | dev:run/commands/remove/item | Removes 1 from an item entity's `Count` |
-| 1.16+ | v1.3.0+ | data:run/commands/remove_item | Removes 1 from an item entity's `Count` |
 </details>
 
 
@@ -250,7 +250,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | :-: | :-: | :- | :- |
 | 1.20.2+ | v1.3.0+ | data_api:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 | 1.17 to 1.20.2 | v0.2 only | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-| 1.20.2+ | v0.3.0+ | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| 1.20.2+ | v1.3.0+ | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 </details>
 
 <details>
@@ -259,7 +259,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.0 to v0.2 | dev:set_count/`<add\|remove\|set>`_# | Adds, removes, or sets an item's `Count` nbt |
-| 1.20.2+ | v0.3.0+ | data_api:set_count/`<add\|remove\|set>`/... | Adds, removes, or sets an item's `Count` nbt |
+| 1.20.2+ | v1.3.0+ | data_api:set_count/`<add\|remove\|set>`/... | Adds, removes, or sets an item's `Count` nbt |
 </details>
 
 <details>
@@ -274,19 +274,14 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 
 <br></br>
-### Item NBT Tags
+### NBT Tags
 
 <details>
 <summary> Copy Data </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`entity`:`"..."`, `nbt`:`"..."`}}} | When in entity form copies item from an entity's data |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`item`:`"{...}"`}}} | When in entity form copies item from stored data |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`loot`:`"..."`}}} | When in entity form copies item from loot table |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`loot_table`:`"..."`}}} | When in entity form copies item from loot table |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`nbt`:`"{...}"`}}} | When in entity form copies nbt tags from stored data |
-| 1.20.2+ | v1.3.0+ | {data:{copy_data:{`storage`:`"..."`, `path`:`"..."`}}} | When in entity form copies item from an storage's data |
+| 1.20.2+ | v1.3.0+ | {data:{`copy_data`:`{...}`}} | When dropped or spawned the item will copy from the data provided <br></br><br>Can use the following Parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}` |
 </details>
 
 <details>
@@ -294,7 +289,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.2+ | {data:{`delete:1b`}} | Item gets deleted when in its entity form |
+| 1.16+ | v0.2+ | {data:{`delete:1b`}} | Item gets deleted when in it's dropped or spawned |
 </details>
 
 
@@ -311,8 +306,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0 to v0.2 | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
-| 1.16+ | v1.3.0+ | {data:{Effects:[{`id:"data:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
+| 1.20.2+ | v1.3.0+ | {data:{Effects:[{`id:"data:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
 | 1.16+ | v0.0+ | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds saturation when consumed |
 </details>
 
@@ -344,7 +339,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 </details>
 
 <details>
-<summary> Prevent Being Used As Fuel </summary>
+<summary> Prevent Fuel Use </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
@@ -366,7 +361,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2+ | v1.3.0+ | {data:{`run_command`:"`...`"}} | Runs a command when the item is spawned |
+| 1.20.2+ | v1.3.0+ | {data:{`run_command`:"`...`"}} | Runs a command when the item is dropped or spawned |
 </details>
 
 <details>
@@ -374,10 +369,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.2 only | {`summon`:`"..."`} | Summon an `entity` in the place of the `item` when thrown |
-| 1.20.2+ | v1.3.0+ | {data:{summon:{`copy_motion:1b`}}} | Copies motion data of the item to spawned entity (optional) |
-| 1.20.2+ | v1.3.0+ | {data:{summon:{`position`:`"..."`}}} | Specifies a location for the entity summoned to spawn at (optional) |
-| 1.20.2+ | v1.3.0+ | {data:{summon:{`type`:`"..."`}}} | Summon any `entity` in place of the `item` when thrown |
+| 1.16 to 1.20.2 | v0.2 only | {`summon`:`"..."`} | Summons an `entity` when the item is dropped or spawned |
+| 1.20.2 | v1.3.0+ | {data:{`summon`:`{...}`}} | Summons an `entity` when the item is dropped or spawned <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
 </details>
 
 <details>
@@ -385,12 +378,9 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2+ | v1.3.0+ | {data:{use:{`delete:1b`}}} | Deletes item after it has been used |
-| 1.20.2+ | v1.3.0+ | {data:{use:{`disable_riding:1b`}}} | Disables the ability to mount while holding this item (optional) |
-| 1.20.2+ | v1.3.0+ | {data:{use:{`hand`:"`mainhand\|offhand`"}}} | Restricts use command to a specific hand (optional) |
-| 1.20.2+ | v1.3.0+ | {data:{use:{`run_command`:`"..."`}}} | Runs a command when the item has been used |
+| 1.20.2+ | v1.3.0+ | {data:{`use`:`{...}`}} | Sets a use function for an item <br></br><br>Can use the following parameters:</br><br>`{delete:1b}`, `{disable_riding:1b}`, `{hand:"<mainhand\|offhand>"}`, `{run_command:"..."}` |
 
-*The hand of the last item that ran a "use" can be checked with the scoreboard: `dev.HandUsed`*
+*The hand of the last item that ran a "use" can be checked with the scoreboard objective: `item.HandUsed`*
 </details>
 
 
@@ -419,7 +409,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.0 to v0.2 | `dev.SetLight` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
-| 1.20.2+ | v0.3.0+ | `set.Light` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
+| 1.20.2+ | v1.3.0+ | `set.Light` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
 </details>
 
 
@@ -441,7 +431,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0 | `dev:entity_properties/effects/...` | Checks if entity has specified potion effect |
-| 1.20.2+ | v0.3.0+ | `data_api:entity_properties/effects/...` | Checks if entity has specified potion effect |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/effects/...` | Checks if entity has specified potion effect |
 </details>
 
 <details>
@@ -473,7 +463,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16 to 1.20.2 | v0.0 to v0.2 | `dev:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
-| 1.20.2+ | v0.3.0+ | `data_api:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
+| 1.20.2+ | v1.3.0+ | `data_api:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
 </details>
 
 
