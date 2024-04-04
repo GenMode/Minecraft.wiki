@@ -53,7 +53,7 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 
 | Pack Update | Command | Description |
 | :-: | :- | :- |
-| TBA | TBA | TBA |
+| `TBA` | TBA | TBA |
 </details>
 
 <details>
@@ -61,7 +61,7 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 
 | Pack Update | Command |
 | :-: | :- |
-| v0.0.0+ | `/function uninstall:villager_hats` |
+| `v0.0.0+` | /function uninstall:villager_hats |
 </details>
 
 <br></br>
@@ -74,7 +74,7 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 | Version ID | Release Date | Changelog |
 | :- | :- | :-: |
 | `1.20v0.0.0` | `Jan-27th-2024`  | **MISC:**<br>Launched "Gen's Villager Hats"</br><br></br> <br>**ITEMS:**</br> <br>Added `Desert Hat` • Added `Savanna Hat` • Added `Snow Hat` • Added `Swamp Hat` • Added `Armorer's Hat` • Added `Butcher's Hat` • Added `Cartographer's Hat` • Added `Farmer's Hat` • Added `Fisherman's Hat` • Added `Fletcher's Hat` • Added `Librarian's Hat` • Added `Shepherd's Hat` • Added `Weaponsmith's Hat`</br> |
-| 1.20v0.01 | Feb-26th-2024 | Misc bug fixes |
+| `1.20v0.01` | `Feb-26th-2024` | Misc bug fixes |
 </details>
 
 <br></br>
