@@ -189,51 +189,39 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <summary> [Expand] </summary>
 
 **Calculate:**
-| MC Version | DP Update | Command | Macro Arguments | Description |
-| :-: | :-: | :- | :-: | :- |
-| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`input`:`#`}} <br>{args:{input:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input:{`min:#`, `max:#`}}}</br> | sets the calculator's input (defaults to 0) |
-| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`input2`:`#`}} <br>{args:{input2:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{input2:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{input2:{`min:#`, `max:#`}}}</br>  | sets the calculator's second input (defaults to 0) |
-| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`operation`:`"add\|subtract\|multiply\|divide\|square\|sqrt"`}} <br>{args:{operation:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{operation:{`storage:"..."`, `nbt:"..."`}}}</br> <br>{args:{operation:{`min:#`, `max:#`}}}</br> | sets the calculator's operation (defaults to "add") |
-| 1.20.2 | v1.3.0 | function data:run/commands/calculate | {args:{`output`:`feedback`}} <br>{args:{output:{`block:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{`entity:"..."`, `nbt:"..."`}}}</br> <br>{args:{output:{score:{`name:"..."`, `objective:"..."`}}}}</br> <br>{args:{output:{`storage:"..."`, `nbt:"..."`}}}</br> | sets the calculator's output (defaults to "feedback"). Adding "feedback:1b" anywhere within `output:{...}` will run a feedback text as well |
-
-**Disable Hoppers:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :-: | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/disable_connected_hoppers | Disables [hoppers](https://minecraft.fandom.com/wiki/Hopper) connected to selected location |
+| MC Version | DP Update | Command | Description | Macro Arguments |
+| :-: | :-: | :- | :- | :- |
+| 1.20.2+ | v1.3.0+ | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `"0"` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br>, |
     
 **Drop Item:**
 | MC Version | DP Update | Command | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| 1.17+ | v0.2 only | function dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an item to drop at a specified slot in a player (or entity)'s inventory |
-| 1.20.2+ | v1.3.0+ | function data:run/commands/drop_item | {name:"`armor`\|`container`\|`weapon`.`...`", nbt:"`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.17 to 1.20.2 | v0.2 only | dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.20.2+ | v1.3.0+ | data_api:run/commands/drop_item | {slot:"`<armor\|container\|weapon>`.`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
     
-**Feedback Null:**
+**Disable Feedback:**
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/feedback_null |D isable the feedback text from function (must be included in the code) |
+| 1.16+ | v0.0+ | dev:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
+| 1.16+ | v0.0+ | data_api:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
      
-**Stop Item:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/item_stop | Stop moving item (run as item) |
-
 **Tag Thrower:**
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/tag_thrower | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| 1.16+ | v0.0+ | dev:run/commands/tag_thrower | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 
 **Tellraw:**
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/tellraw/clear | Wipe chat clean of messages |
+| 1.16+ | v0.0+ | dev:run/commands/tellraw/clear | Wipe chat clean of messages |
 
 **Remove:**
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | function dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v1.3.0+ | function dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.0+ | function dev:run/commands/remove/item | Removes 1 from an item's `Count` |
-| 1.16+ | v1.3.0+ | function data:run/commands/remove_item | Removes 1 from an item's `Count` |
+| 1.16+ | v0.0+ | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v1.3.0+ | dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
+| 1.16+ | v0.0+ | dev:run/commands/remove/item | Removes 1 from an item's `Count` |
+| 1.16+ | v1.3.0+ | data:run/commands/remove_item | Removes 1 from an item's `Count` |
 </details>
 </details>
 
@@ -248,26 +236,21 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Function:**
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| 1.20.2+ | v1.3.0+ | dev:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-| 1.20.2+ | v1.3.0+ | dev:function/dye_randomly_with_no_dye_option | Randomly dye the item (with a chance at not dying it at all) |
+| 1.20.2+ | v1.3.0+ | data_api:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| 1.17 to 1.20.2 | v0.2 only | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| 1.20.2+ | v0.3.0+ | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 
 **Set Count:**
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| 1.17+ | v0.0+ | dev:set_count/add_# | Adds to an item's `Count` |
-| 1.17+ | v0.0+ | dev:set_count/remove_# | Removes from an item's `Count` |
-| 1.17+ | v0.0+ | dev:set_count/set_# | Sets an item's `Count` |
+| 1.17 to 1.20.2 | v0.0 to v0.2 | dev:set_count/`<add\|remove\|set>`_# | Adds, removes, or sets an item's `Count` nbt |
+| 1.20.2+ | v0.3.0+ | data_api:set_count/`<add\|remove\|set>`/... | Adds, removes, or sets an item's `Count` nbt |
 
 **Set Damage:**
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.0+ | dev:set_damage/add/... | Adds to an item's damage value |
 | 1.17+ | v0.0+ | dev:set_damage/remove/... | Removes an amount from an item's damage value |
-    
-**Set NBT:**
-| MC Version | DP Update | Modifier | Description |
-| :-: | :-: | :- | :- |
-| 1.17+ | v0.2+ | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 
 <br></br>
 <br></br>
@@ -298,10 +281,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Fireproofing:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
-| 1.17 to 1.20.2 | v0.2 only | {data:{`fire_cmd`:`...`}} | Sets `custom_model_data` of the temporary `netherite_scrap` |
-| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`Fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
-| 1.17 to 1.20.2 | v0.2 only | {data:{`fireproof:1b`}} | Turns into `netherite_scrap` when on fire; returns to normal in your inventory |
+| 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
+| 1.17 to 1.20.2 | v0.2 only| {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
 | 1.20.2+ | v1.3.0+ | {data:{`fireproof:1b`}} | Makes item invulnerable when set on fire |
 
 **Inventory Drop**
@@ -328,8 +309,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Return Item:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0 to v0.2 | {data:{`ReturnItem`:`"minecraft:bowl"`}} <br>{data:{`ReturnItem`:`"minecraft:bucket"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`ReturnItem`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed |
-| 1.16+ | v1.3.0+ | {data:{`return_item`:`"minecraft:bowl"`}} <br>{data:{`return_item`:`"minecraft:bucket"`}}</br> <br>{data:{`return_item`:`"minecraft:glass_bottle"`}}</br> <br>{data:{`return_item`:`"minecraft:stick`"}}</br> | Returns a specified item when consumed |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | {data:{`ReturnItem`:`"minecraft:<bowl\|bucket\|glass_bottle\|stick>"`}} | Returns a specified item when consumed |
+| 1.20.2+ | v1.3.0+ | {data:{`return_item`:`"minecraft:<bowl\|bucket\|glass_bottle\|stick>"`}} | Returns a specified item when consumed |
 
 **Run Command**
 | MC Version | DP Update | NBT Tag | Description |
@@ -376,8 +357,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Set Light:**
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| 1.17+ | v0.0 | `dev.SetLight` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing (light level depends on the score)
-
+| 1.17 to 1.20.2 | v0.0 to v0.2 | `dev.SetLight` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
+| 1.20.2+ | v0.3.0+ | `set.Light` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
 </details>
 
 <br></br>
@@ -400,6 +381,7 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0 | `dev:entity_properties/effects/...` | Checks if entity has specified potion effect |
+| 1.20.2+ | v0.3.0+ | `data_api:entity_properties/effects/...` | Checks if entity has specified potion effect |
 
 **Flags:**
 | MC Version | DP Update | Predicate | Description |
@@ -418,7 +400,6 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | `dev:location_check/in_void` | Checks if current location is in the void |
 
-
 **Light Level:**
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
@@ -429,7 +410,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 **Random Chance:**
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `dev:random_chance/#_of_#` | Is randomly true between two values (1 to 20) | 
+| 1.16 to 1.20.2 | v0.0 to v0.2 | `dev:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
+| 1.20.2+ | v0.3.0+ | `data_api:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
 </details>
 
 <br></br>
@@ -440,11 +422,11 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <summary> [Expand] </summary>
 
 ### Settings:
-| Pack Version | Command | Macro Arguments |
-| :-: | :- | :-: |
-| v0.0 to v0.1 | function dev:settings | |
-| v0.2 only | function settings:data_api | |
-| v1.3.0+ | function gamerule:data_api/developer_mode | {`set`:"<`true\|false`>"} |
+| Pack Version | Command | Description | Macro Arguments |
+| :-: | :- | :- | :-: | 
+| v0.0 to v0.1 | `/function dev:settings` | Summons settings book | |
+| v0.2 only | `/function settings:data_api` | Summons settings book | |
+| v1.3.0+ | `/function gamerule:data_api/developer_mode` | Toggles "developer mode" | {`set`:"<`true\|false`>"} |
 
 ### Uninstall:
 | Pack Version | Command |
