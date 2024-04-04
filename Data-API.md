@@ -443,14 +443,25 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.2+ | `dev:entity_properties/flags/has_been_bred` | Checks if mob has been bread within the last tick |
-| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_baby` | Checks if mob is in its baby form |
-| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_dead` | Checks if a player is dead |
-| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_hurt` | Checks if mob has been hurt |
-| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_moving` | Checks if mob is moving |
-| 1.16+ | v0.0+ | `dev:entity_properties/flags/is_riding` | Checks if player is currently riding something |
-| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_sitting` | Checks if mob is sitting down |
-| 1.16+ | v0.1+ | `dev:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
+| 1.16 to 1.20.2 | v0.2 only | `dev:entity_properties/flags/has_been_bred` | Checks if mob has been bread within the last tick |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/has_been_bred` | Checks if mob has been bread within the last tick |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_baby` | Checks if mob is in its baby form |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_baby` | Checks if mob is in its baby form |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_dead` | Checks if a player is dead |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_dead` | Checks if a player is dead |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_hurt` | Checks if mob has been hurt |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_hurt` | Checks if mob has been hurt |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_moving` | Checks if mob is moving |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_moving` | Checks if mob is moving |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_on_fire` | Checks if mob is burning |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | `dev:entity_properties/flags/is_riding` | Checks if player is currently riding something |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_riding` | Checks if player is currently riding something |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_sitting` | Checks if mob is sitting down |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sitting` | Checks if mob is sitting down |
+| 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sprinting | Checks if player is sprinting |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_swimming | Checks if player is swimming |
 </details>
 
 <details>
