@@ -23,9 +23,9 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.2 only | {data:{Durability:{`Dbt`:`#`}}} | Sets the custom durability of an item |
-| 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`dbt`:`#`}}} | Sets the custom durability of an item |
+| 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`durability`:`#`}}} | Sets the custom durability of an item |
 | 1.17 to 1.20.2 | v0.2 only | {data:{Durability:{`BaseDbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
-| 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`base_dbt`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
+| 1.20.2+ | v1.3.0+ | {data:{CustomDurabilityData:{`base_durability`:`#`}}} | Sets the vanilla durability of an item (OPTIONAL) |
 </details>
 
 <details>
@@ -113,14 +113,10 @@ These cutom GUIs are very modular and they only require you to have one [Barrel]
 
 <details>
 <summary> Custom Hats </summary>
-Swaps out between two items and their custom model data to simulate a hat function. Works on entities as well.
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| 1.17+ | v0.2+ | {data:{CustomHatData:{`hat_off`:`{...}`}}} | Sets the data for the item when not on a player/entity's head |
-| 1.17+ | v0.2+ | {data:{CustomHatData:{`hat_on`:`{...}`}}} | Sets the data for the item when on a player/entity's head |
-| 1.17+ | v0.2+ | {data:{CustomHatData:{hat_`<on\|off>`:{`id`:`"..."`}}}} | Sets the item's ID depending on its slot location |
-| 1.17+ | v0.2+ | {data:{CustomHatData:{hat_`<on\|off>`:{`CustomModelData`:`#`}}}} | Sets the item's model data depending on its slot location |
+| 1.17+ | v0.2+ | {data:{CustomHatData:{`hat_<on\|off>`:`{...}`}}} | Sets the data for an item when on/off the player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:#}` |
 </details>
 
 <details>
@@ -345,6 +341,14 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.2 only | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
 | 1.20.2+ | v1.3.0+ | {data:{`no_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+</details>
+
+<details>
+<summary> Prevent Stacking </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.20.2+ | v1.3.0+ | {data:{`no_stack:1b`}} | Prevents an item from stacking with other items of the same kind |
 </details>
 
 <details>
