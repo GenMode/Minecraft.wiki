@@ -6,9 +6,14 @@
 
 This datapack was made when I realized a lot of my API's features should be more accessible to the public. [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) severely lacks tools for developers and with this I hope that issue will be at the very least lessened.
 
+
+
+
+
 <br></br>
 <br></br>
 # Features
+
 ### Custom Development Support
 <details>
 <summary> Custom Durability </summary>
@@ -162,101 +167,118 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | 1.20.2+ | v1.3.0+ | {data:{CustomSmeltData:{`storage:"..."`, `nbt:"..."`}}} | Merges output data with storage path when smelted |
 </details>
 
+
+
 <br></br>
 ### Blocks
 
 <details>
-<summary> [Expand] </summary>
-
-**Block Entities** `1.17+`
+<summary> Block Entities </summary>
 
 Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
 
-| DP Update | Block |
-| :-: | :-: |
-| v0.2+ | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) |
-| v0.2+ | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  |
-| v0.2+ | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) |
-| v0.2+ | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) |
-| v0.2+ | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) |
-| v0.2+ | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) |
+| MC Version | DP Update | Block |
+| :-: | :-: | :-: |
+| 1.17+ | v0.2+ | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) |
+| 1.17+ | v0.2+ | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  |
+| 1.17+ | v0.2+ | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) |
+| 1.17+ | v0.2+ | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) |
+| 1.17+ | v0.2+ | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) |
+| 1.17+ | v0.2+ | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) |
 </details>
+
+
 
 <br></br>
 ### Functions
 
 <details>
-<summary> [Expand] </summary>
+<summary> Calculate </summary>
 
-**Calculate:**
 | MC Version | DP Update | Command | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
 | 1.20.2+ | v1.3.0+ | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `"0"` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br>, |
-    
-**Drop Item:**
-| MC Version | DP Update | Command | Macro Arguments | Description |
-| :-: | :-: | :- | :-: | :- |
-| 1.17 to 1.20.2 | v0.2 only | dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an item to drop at a specified slot in a player (or entity)'s inventory |
-| 1.20.2+ | v1.3.0+ | data_api:run/commands/drop_item | {slot:"`<armor\|container\|weapon>`.`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
-    
-**Disable Feedback:**
+</details>
+
+<details>
+<summary> Disable Feedback </summary>
+
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | dev:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
 | 1.16+ | v0.0+ | data_api:run/commands/feedback_null | Disable the feedback text from a function (must be included in the code) |
-     
-**Tag Thrower:**
+</details>
+
+<details>
+<summary> Drop Item </summary>
+
+| MC Version | DP Update | Command | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| 1.17 to 1.20.2 | v0.2 only | dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+| 1.20.2+ | v1.3.0+ | data_api:run/commands/drop_item | {slot:"`<armor\|container\|weapon>`.`...`"} | Set an item to drop at a specified slot in a player (or entity)'s inventory |
+</details>
+
+<details>
+<summary> Tag Thrower </summary>
+
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | dev:run/commands/tag_thrower | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| 1.16 to 1.20.2 | v0.0 to v0.2 | dev:run/commands/tag_thrower | Tags thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| 1.20.2+ | VANILLA | REMOVED | Made obsolete by macros |
+</details>
 
-**Tellraw:**
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | dev:run/commands/tellraw/clear | Wipe chat clean of messages |
+<details> 
+<summary> Remove Entity </summary>
 
-**Remove:**
 | MC Version | DP Update | Command | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0+ | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
 | 1.16+ | v1.3.0+ | dev:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| 1.16+ | v0.0+ | dev:run/commands/remove/item | Removes 1 from an item's `Count` |
-| 1.16+ | v1.3.0+ | data:run/commands/remove_item | Removes 1 from an item's `Count` |
+| 1.16+ | v0.0+ | dev:run/commands/remove/item | Removes 1 from an item entity's `Count` |
+| 1.16+ | v1.3.0+ | data:run/commands/remove_item | Removes 1 from an item entity's `Count` |
 </details>
-</details>
+
+
 
 <br></br>
-### Items 
+### Item Modifiers
 
 <details>
-<summary> [Expand] </summary>
+<summary> Functions </summary>
 
-**MODIFIERS**
-
-**Function:**
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | 1.20.2+ | v1.3.0+ | data_api:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 | 1.17 to 1.20.2 | v0.2 only | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 | 1.20.2+ | v0.3.0+ | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+</details>
 
-**Set Count:**
+<details>
+<summary> Set Count </summary>
+
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.0 to v0.2 | dev:set_count/`<add\|remove\|set>`_# | Adds, removes, or sets an item's `Count` nbt |
 | 1.20.2+ | v0.3.0+ | data_api:set_count/`<add\|remove\|set>`/... | Adds, removes, or sets an item's `Count` nbt |
+</details>
 
-**Set Damage:**
+<details>
+<summary> Set Damage </summary>
+
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.0+ | dev:set_damage/add/... | Adds to an item's damage value |
 | 1.17+ | v0.0+ | dev:set_damage/remove/... | Removes an amount from an item's damage value |
+</details>
+
+
 
 <br></br>
-<br></br>
-**NBT TAGS**
+### Item NBT Tags
 
-**Copy Data:**
+<details>
+<summary> Copy Data </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`entity`:`"..."`, `nbt`:`"..."`}}} | When in entity form copies item from an entity's data |
@@ -265,67 +287,102 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`loot_table`:`"..."`}}} | When in entity form copies item from loot table |
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`nbt`:`"{...}"`}}} | When in entity form copies nbt tags from stored data |
 | 1.20.2+ | v1.3.0+ | {data:{copy_data:{`storage`:`"..."`, `path`:`"..."`}}} | When in entity form copies item from an storage's data |
+</details>
 
-**Delete:**
+<details>
+<summary> Delete </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.2+ | {data:{`delete:1b`}} | Item gets deleted when in its entity form |
+</details>
 
-**Effects:**
+
+<details>
+<summary> Drop From Inventory </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.2+ | {data:{`inv_drop:1b`}} | The item falls out of the player's inventory |
+</details>
+
+<details>
+<summary> Effects </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0 to v0.2 | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
 | 1.16+ | v1.3.0+ | {data:{Effects:[{`id:"data:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the effects of vanilla foods when consumed |
 | 1.16+ | v0.0+ | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds saturation when consumed |
+</details>
 
-**Fireproofing:**
+<details>
+<summary> Fireproofing </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.0 to v0.1 | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
 | 1.17 to 1.20.2 | v0.2 only| {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
 | 1.20.2+ | v1.3.0+ | {data:{`fireproof:1b`}} | Makes item invulnerable when set on fire |
+</details>
 
-**Inventory Drop**
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| 1.17+ | v0.2+ | {data:{`inv_drop:1b`}} | The item falls out of the player's inventory |
-
-**No Equip:**
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| 1.17+ | v0.2+ | {data:{`no_equip:1b`}} | Prevents item from being worn by entities
-
-**No Fuel:**
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| 1.17 to 1.20.2 | v0.2 only | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
-| 1.20.2+ | v1.3.0+ | {data:{`no_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+<details>
+<summary> Original Name </summary>
 
 **Original Name:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.0+ | {display:{`OriginalName`:`'{"...":"..."}'`}} | If item's `display` name matches this value it will not show up when placed in an item frame |
+</details>
 
-**Return Item:**
+<details>
+<summary> Prevent Equipping </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.17+ | v0.2+ | {data:{`no_equip:1b`}} | Prevents item from being worn by entities |
+</details>
+
+<details>
+<summary> Prevent Being Used As Fuel </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| 1.17 to 1.20.2 | v0.2 only | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| 1.20.2+ | v1.3.0+ | {data:{`no_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+</details>
+
+<details>
+<summary> Return Item </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16 to 1.20.2 | v0.0 to v0.2 | {data:{`ReturnItem`:`"minecraft:<bowl\|bucket\|glass_bottle\|stick>"`}} | Returns a specified item when consumed |
 | 1.20.2+ | v1.3.0+ | {data:{`return_item`:`"minecraft:<bowl\|bucket\|glass_bottle\|stick>"`}} | Returns a specified item when consumed |
+</details>
 
-**Run Command**
+<details>
+<summary> Run Command </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.20.2+ | v1.3.0+ | {data:{`run_command`:"`...`"}} | Runs a command when the item is spawned |
+</details>
 
-**Summon:**
+<details>
+<summary> Summon </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.2 only | {`summon`:`"..."`} | Summon an `entity` in the place of the `item` when thrown |
 | 1.20.2+ | v1.3.0+ | {data:{summon:{`copy_motion:1b`}}} | Copies motion data of the item to spawned entity (optional) |
 | 1.20.2+ | v1.3.0+ | {data:{summon:{`position`:`"..."`}}} | Specifies a location for the entity summoned to spawn at (optional) |
 | 1.20.2+ | v1.3.0+ | {data:{summon:{`type`:`"..."`}}} | Summon any `entity` in place of the `item` when thrown |
+</details>
 
-**Use:**
+<details>
+<summary> Use </summary>
+
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | 1.20.2+ | v1.3.0+ | {data:{use:{`delete:1b`}}} | Deletes item after it has been used |
@@ -334,56 +391,62 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.20.2+ | v1.3.0+ | {data:{use:{`run_command`:`"..."`}}} | Runs a command when the item has been used |
 
 *The hand of the last item that ran a "use" can be checked with the scoreboard: `dev.HandUsed`*
-
-
 </details>
-    
+
+
+
 <br></br>
-### Objectives
+### Scoreboard Objectives
 
 <details>
-<summary> [Expand] </summary>
+<summary> Attributes </summary>
 
-**Attributes:**
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
 | 1.17+ | v0.1 | `dev.MaxHealth` | Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
+</details>
 
-**Display Light:**
+<details>
+<summary> Display Light </summary>
+
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| 1.20+ | v0.2+ | `dev.DsplLight` | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. Set to -1 to initialize
+| 1.20+ | v0.2+ | `dev.DsplLight` | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. Set to -1 to initialize |
+</details>
 
-**Set Light:**
+<details>
+<summary> Set Light </summary>
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
 | 1.17 to 1.20.2 | v0.0 to v0.2 | `dev.SetLight` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
 | 1.20.2+ | v0.3.0+ | `set.Light` | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
 </details>
 
+
+
 <br></br>
 ### Predicates
 
 <details>
-<summary> [Expand] </summary>
+<summary> Attributes </summary>
 
-**Attributes:**
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0 | `dev:entity_properties/attributes/...` | Checks if entity has a specified attribute |
+</details>
 
-**Block is lit:**
-| MC Version | DP Update | Predicate | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.2+ | `dev:location_check/is_lit` | Checks if block state at current location is `lit=true` |
+<details>
+<summary> Effects </summary>
 
-**Effects:**
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.0 | `dev:entity_properties/effects/...` | Checks if entity has specified potion effect |
 | 1.20.2+ | v0.3.0+ | `data_api:entity_properties/effects/...` | Checks if entity has specified potion effect |
+</details>
 
-**Flags:**
+<details>
+<summary> Flags </summary>
+
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16+ | v0.2+ | `dev:entity_properties/flags/has_been_bred` | Checks if mob has been bread within the last tick |
@@ -394,50 +457,58 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.16+ | v0.0+ | `dev:entity_properties/flags/is_riding` | Checks if player is currently riding something |
 | 1.16+ | v0.1+ | `dev:entity_properties/flags/is_sitting` | Checks if mob is sitting down |
 | 1.16+ | v0.1+ | `dev:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
+</details>
 
-**In Void:**
+<details>
+<summary> Light Level </summary>
+
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `dev:location_check/in_void` | Checks if current location is in the void |
+| 1.16+ | v0.0+ | `dev:location_check/light/<is\|max\|min>_`... | Checks if the current location's light level is either a specific value, above a specific value, or below a specific value |
+</details>
 
-**Light Level:**
-| MC Version | DP Update | Predicate | Description |
-| :-: | :-: | :- | :- |
-| 1.16+ | v0.0+ | `dev:location_check/light/is_`... | Checks if the current location's light level is a specific value |
-| 1.16+ | v0.0+ | `dev:location_check/light/max_`... | Checks if the current location's light level is equal to or under a specific value |
-| 1.16+ | v0.0+ | `dev:location_check/light/min_`... | Checks if the current location's light level is equal to or above a specific value |
+<details>
+<summary> Random Chance </summary>
 
-**Random Chance:**
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | 1.16 to 1.20.2 | v0.0 to v0.2 | `dev:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
 | 1.20.2+ | v0.3.0+ | `data_api:random_chance/#_of_#` | Is randomly true between two values (1 to 20) |
 </details>
 
+
+
+
+
 <br></br>
 <br></br>
 # Settings & Commands
 
 <details>
-<summary> [Expand] </summary>
+<summary> Options </summary>
 
-### Settings:
 | Pack Version | Command | Description | Macro Arguments |
 | :-: | :- | :- | :-: | 
 | v0.0 to v0.1 | `/function dev:settings` | Summons settings book | |
 | v0.2 only | `/function settings:data_api` | Summons settings book | |
 | v1.3.0+ | `/function gamerule:data_api/developer_mode` | Toggles "developer mode" | {`set`:"<`true\|false`>"} |
+</details>
 
-### Uninstall:
+<details>
+<summary> Uninstall </summary>
+
 | Pack Version | Command |
 | :-: | :- |
-| v0.0 to v0.1 | `/function uninstall:developer_resources`
+| v0.0 to v0.1 | `/function uninstall:developer_resources` |
 | v0.2+ | `/function uninstall:data_api` |
-
 </details>
-<br></br>
-<br></br>
 
+
+
+
+
+<br></br>
+<br></br>
 # History
 
 <details>
