@@ -46,7 +46,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 <summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
-| :-: | :-: | :-: |
+| :-: | :-: | :- |
 | `1.16v0.0` | `Jul-6th-2020` | Added baby [bees](https://minecraft.fandom.com/wiki/Bee), [chickens](https://minecraft.fandom.com/wiki/Chicken), [cows](https://minecraft.fandom.com/wiki/Cow), [pigs](https://minecraft.fandom.com/wiki/Pig), [sheeps](https://minecraft.fandom.com/wiki/Sheep) |
 | `1.16v0.1` | `Feb-20th-2021` | Added moving and hurt animations to models |
 | `1.16v0.2` | `Jul-17th-2021` | Added baby [llamas](https://minecraft.fandom.com/wiki/Llama) and trader llamas |
