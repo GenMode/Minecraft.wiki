@@ -32,8 +32,8 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | MC Version | DP Update | Tag | Description |
 | :-: | :-: | :-: | :- |
-| 1.17 to 1.20.1 | v0.2 to v0.4.1 | `data.Block` | Allows an entity with the tag to have its name displayed when looked at |
-| 1.20.2 | v1.5.0 | `data.BLOCK` | Allows an entity with the tag to have its name displayed when looked at |
+| `1.17 to 1.20.1` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
+| `1.20.2` | `v1.5.0` | data.BLOCK | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
 </details>
 
 <br></br>
@@ -51,18 +51,18 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 # Settings & Commands
 
 <details>
-<summary> [Expand] </summary>
+<summary> Options </summary>
 
-### Settings:
-| Pack Version | Command | Macro Arguments | Description |
+| Pack Version | Command | Description | Macro Arguments |
 | :-: | :- | :-: | :- |
-| v1.5.0+ | function gamerule:block_reader/display_color | {`set`:`"..."`} | Changes the color of the displayed text |
-| v1.5.0+ | function gamerule:block_reader/display_mode | {`set`:"<`always\|item>`"} | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` |
+| `v1.5.0+` | function gamerule:block_reader/display_color | Changes the `color` of the displayed text | {`set`:`"..."`} |
+| `v1.5.0+` | function gamerule:block_reader/display_mode | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` | {`set`:"<`always\|item>`"} |
+</details>
 
 ### Uninstall:
 | Pack Version | Command |
 | :-: | :- |
-| v1.5.0+ | `/function uninstall:block_reader` |
+| `v1.5.0+` | /function uninstall:block_reader |
 </details>
 
 
@@ -74,18 +74,18 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 <summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
-| :- | :- | :-: |
-| 1.16v0.0 | Dec-6th-2020 | Added `1.15` Building Blocks  |
-| 1.16v0.1 | Mar-6th-2021 | Misc updates in an attempt to make it run faster  |
-| 1.17v0.2 | May-15h-2023 | Updated to `1.17` • Optimized Code • Renamed to `"Block Viewer"` • Added `mode` settings • Added `color` settings • Made `translation` compatible |
-| 1.18v0.3 | May-22nd-2023 | Updated to `1.18` • Optimized Code |
-| 1.19v0.4 | May-31st-2023 | Updated to `1.19` • Optimized Code |
-| 1.20v1.0.0 | Mar-4th-2024 | Made compatible with `1.20` |
-| 1.20v1.1.0 | Mar-10th-2024 | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
-| 1.20v1.1.1 | Mar-16th-2024 | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
-| 1.20v1.1.2 | Mar-24th-2024 | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
-| 1.20v1.1.3 | Mar-31st-2024 | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility for `Loot Balls` • Fixed `mints` from `Cobblemon` not displaying coreectly</br> |
-| 1.20v1.2.0 | TBA | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
+| :-: | :-: | :-: |
+| `1.16v0.0` | `Dec-6th-2020` | Added `1.15` Building Blocks  |
+| `1.16v0.1` | `Mar-6th-2021` | Misc updates in an attempt to make it run faster  |
+| `1.17v0.2` | `May-15h-2023` | Updated to `1.17` • Optimized Code • Renamed to `"Block Viewer"` • Added `mode` settings • Added `color` settings • Made `translation` compatible |
+| `1.18v0.3` | `May-22nd-2023` | Updated to `1.18` • Optimized Code |
+| `1.19v0.4` | `May-31st-2023` | Updated to `1.19` • Optimized Code |
+| `1.20v1.0.0` | `Mar-4th-2024` | Made compatible with `1.20` |
+| `1.20v1.1.0` | `Mar-10th-2024` | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
+| `1.20v1.1.1` | `Mar-16th-2024` | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
+| `1.20v1.1.2` | `Mar-24th-2024` | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
+| `1.20v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility for `Loot Balls` • Fixed `mints` from `Cobblemon` not displaying coreectly</br> |
+| `1.20v1.2.0` | `TBA` | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
 </details>
 
 
