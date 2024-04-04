@@ -13,27 +13,29 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 *A list of babies that were modified*
 | Temperment | Mob |
 |:-|:-:|
-| Passive | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
-| Neutral | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.fandom.com/wiki/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.fandom.com/wiki/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.fandom.com/wiki/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.fandom.com/wiki/Wolf) |
-| Hostile | |
+| `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
+| `Neutral` | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.fandom.com/wiki/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.fandom.com/wiki/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.fandom.com/wiki/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.fandom.com/wiki/Wolf) |
+| `Hostile` | |
 
 <br></br>
 <br></br>
 # Settings & Commands
 
 <details>
-<summary> [Expand] </summary>
+<summary> Options </summary>
 
-### Settings:
 | Pack Update | Command |
 | :-: | :- |
-| v0.6 only | `/function gen_baby:settings` |
-| v0.6.1+ | `/function settings:better_babies` |
+| `v0.6 only` | /function gen_baby:settings |
+| `v0.6.1+` | /function settings:better_babies |
+</details>
 
-### Uninstall:
+<details>
+<summary> Uninstall </sumamry>
+
 | Pack Update | Command |
 | :-: | :- |
-| v0.6+ | `/function uninstall:better_babies` |
+| `v0.6+` | /function uninstall:better_babies |
 </details>
 
 <br></br>
@@ -44,16 +46,16 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 <summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
-| :- | :- | :-: |
-|1.16v0.0| Jul-6th-2020 | Added baby [bees](https://minecraft.fandom.com/wiki/Bee), [chickens](https://minecraft.fandom.com/wiki/Chicken), [cows](https://minecraft.fandom.com/wiki/Cow), [pigs](https://minecraft.fandom.com/wiki/Pig), [sheeps](https://minecraft.fandom.com/wiki/Sheep) |
-|1.16v0.1| Feb-20th-2021 | Added moving and hurt animations to models |
-|1.16v0.2| Jul-17th-2021 | Added baby [llamas](https://minecraft.fandom.com/wiki/Llama) and trader llamas |
-|1.17v0.3| Jun-11th-2022 | Added baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
-|1.18v0.4| Jan-30th-2023 | Added baby [Goat](https://minecraft.fandom.com/wiki/Goat) and updated baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
-|1.19v0.5| Apr-10th-2023 | Added death animations, added baby [Sheep](https://minecraft.fandom.com/wiki/Sheep), fixed MANY bugs |
-|1.20v0.6| Jun-19th-2023 | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
-| 1.20v0.6.1 | Dec-6th-2023 | Misc bug fixes  |
-| 1.20v0.6.2 | Jan-1st-2024 | Fixed bug where adult bees sometimes won't fly |
+| :-: | :-: | :-: |
+| `1.16v0.0` | `Jul-6th-2020` | Added baby [bees](https://minecraft.fandom.com/wiki/Bee), [chickens](https://minecraft.fandom.com/wiki/Chicken), [cows](https://minecraft.fandom.com/wiki/Cow), [pigs](https://minecraft.fandom.com/wiki/Pig), [sheeps](https://minecraft.fandom.com/wiki/Sheep) |
+| `1.16v0.1` | `Feb-20th-2021` | Added moving and hurt animations to models |
+| `1.16v0.2` | `Jul-17th-2021` | Added baby [llamas](https://minecraft.fandom.com/wiki/Llama) and trader llamas |
+| `1.17v0.3` | `Jun-11th-2022` | Added baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
+| `1.18v0.4` | `Jan-30th-2023` | Added baby [Goat](https://minecraft.fandom.com/wiki/Goat) and updated baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
+| `1.19v0.5` | `Apr-10th-2023` | Added death animations, added baby [Sheep](https://minecraft.fandom.com/wiki/Sheep), fixed MANY bugs |
+| `1.20v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
+| `1.20v0.6.1` | `Dec-6th-2023` | Misc bug fixes  |
+| `1.20v0.6.2` | `Jan-1st-2024` | Fixed bug where adult bees sometimes won't fly |
 </details>
 
 <br></br>
