@@ -163,7 +163,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 <summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
-| :-: | :-: | :-: |
+| :-: | :-: | :- |
 | `1.20v1.0.0` | `TBA` | TBA |
 </details>
 
