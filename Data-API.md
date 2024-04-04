@@ -460,8 +460,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 | 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sitting` | Checks if mob is sitting down |
 | 1.16 to 1.20.2 | v0.1 to v0.2 | `dev:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
 | 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sneaking` | Checks if player is pressing SHIFT |
-| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sprinting | Checks if player is sprinting |
-| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_swimming | Checks if player is swimming |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_sprinting` | Checks if player is sprinting |
+| 1.20.2+ | v1.3.0+ | `data_api:entity_properties/flags/is_swimming` | Checks if player is swimming |
 </details>
 
 <details>
