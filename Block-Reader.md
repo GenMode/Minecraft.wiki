@@ -74,7 +74,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 <summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
-| :-: | :-: | :-: |
+| :-: | :-: | -: |
 | `1.16v0.0` | `Dec-6th-2020` | Added `1.15` Building Blocks  |
 | `1.16v0.1` | `Mar-6th-2021` | Misc updates in an attempt to make it run faster  |
 | `1.17v0.2` | `May-15h-2023` | Updated to `1.17` • Optimized Code • Renamed to `"Block Viewer"` • Added `mode` settings • Added `color` settings • Made `translation` compatible |
