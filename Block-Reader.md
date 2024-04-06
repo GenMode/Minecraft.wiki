@@ -55,14 +55,14 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 
 | Pack Version | Command | Description | Macro Arguments |
 | :-: | :- | :-: | :- |
-| `v1.5.0+` | function gamerule:block_reader/display_color | Changes the `color` of the displayed text | {`set`:`"..."`} |
-| `v1.5.0+` | function gamerule:block_reader/display_mode | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` | {`set`:"<`always\|item>`"} |
+| `v1.2.0+` | function gamerule:block_reader/display_color | Changes the `color` of the displayed text | {`set`:`"..."`} |
+| `v1.2.0+` | function gamerule:block_reader/display_mode | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` | {`set`:"<`always\|item>`"} |
 </details>
 
 ### Uninstall:
 | Pack Version | Command |
 | :-: | :- |
-| `v1.5.0+` | /function uninstall:block_reader |
+| `v1.2.0+` | /function uninstall:block_reader |
 </details>
 
 
