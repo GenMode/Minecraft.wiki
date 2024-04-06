@@ -15,7 +15,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | Datapacks | Mods |
 | :-: | :-: |
-| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://cobblemon.com/en) [![](https://i.imgur.com/Vd9hdIO.png "Cobblemon - Loot Balls")](https://github.com/ResistorCat/cobblemon-loot-balls) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) |
+| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon")](https://cobblemon.com/en) [![](https://i.imgur.com/Vd9hdIO.png "Cobblemon - Loot Balls")](https://github.com/ResistorCat/cobblemon-loot-balls) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/peZwkWW.png "Gravestones")](https://modrinth.com/mod/pneumono_gravestones) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) |
 
 *Projects with special compatibility*
 
