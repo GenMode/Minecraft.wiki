@@ -32,7 +32,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | MC Version | DP Update | Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.1` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
+| `1.17 to 1.20.2` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
 | `1.20.2+` | `v1.2.0+` | data.BLOCK | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
 </details>
 
