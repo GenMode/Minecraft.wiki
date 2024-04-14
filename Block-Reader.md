@@ -2,7 +2,7 @@
 *Welcome to the Block Reader wiki*
 | Block Reader |
 |:-:|
-| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.1.4](https://modrinth.com/datapack/block-reader/version/1.1.4)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
+| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.1.5](https://modrinth.com/datapack/block-reader/version/1.1.5)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
@@ -15,7 +15,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | Datapacks | Mods |
 | :-: | :-: |
-| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/Vd9hdIO.png "Cobblemon - Loot Balls")](https://github.com/ResistorCat/cobblemon-loot-balls) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/peZwkWW.png "Gravestones [Modrinth]")](https://modrinth.com/mod/pneumono_gravestones) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft [Modrinth]")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) |
+| TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/Vd9hdIO.png "Cobblemon - Loot Balls")](https://github.com/ResistorCat/cobblemon-loot-balls) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/peZwkWW.png "Gravestones [Modrinth]")](https://modrinth.com/mod/pneumono_gravestones) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft [Modrinth]")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
 *Projects with special compatibility*
 
@@ -88,6 +88,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | `1.20v1.1.2` | `Mar-24th-2024` | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
 | `1.20v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility for `Loot Balls` • Fixed `mints` from `Cobblemon` not displaying coreectly</br> |
 | `1.20v1.1.4` | `Apr-6th-2024` | **MISC:**<br>Fixed bug where `Sweet Berry Bushes` displaying incorrectly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Gravestones`</br> |
+| `1.20v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • Fixed `Cave Vines Plant` not displaying correctly • Fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Waystones`</br> |
 | `1.20v1.2.0` | `TBA` | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
 </details>
 
