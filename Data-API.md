@@ -30,7 +30,7 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 
 <details>
 <summary> Custom Enchantments </summary>
-This fixes enchantments from clearing after an item is modified by readding them to the `Enchantments:[...]` item tag. This does not decide an enchantment's functionality other than that
+This fixes enchantments from clearing after an item is modified by re-adding them to the `Enchantments:[...]` item tag. This does not decide an enchantment's functionality or anything other than that
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
