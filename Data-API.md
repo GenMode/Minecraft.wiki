@@ -30,7 +30,8 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 
 <details>
 <summary> Custom Enchantments </summary>
-This fixes enchantments from clearing after an item is modified by re-adding them to the `Enchantments:[...]` item tag. This does not decide an enchantment's functionality or anything other than that
+
+Fixes invalid enchantment clearing by recopying them to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
@@ -136,22 +137,36 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 <details>
 <summary> Block Entities </summary>
 
-Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data: `@e[type=minecraft:marker, nbt={data:{BlockID:"..."}}]
+The following [blocks](https://minecraft.fandom.com/wiki/Block) can now be targeted with markers that have nbt data associated with them. 
 
-| MC Version | DP Update | Block |
-| :-: | :-: | :-: |
-| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) |
-| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  |
-| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) |
-| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) |
-| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) |
-| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) |
+Minecraft  can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data
+
+| MC Version | DP Update | Block | Can Be Crafted On? <br>`v1.3.0+` |
+| :-: | :-: | :-: | :-: |
+| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.fandom.com/wiki/Anvil) | Yes |
+| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | No |
+| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | No |
+| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.fandom.com/wiki/Composter) | No |
+| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | No |
+| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | Yes |
+| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) | Yes |
+| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | No |
+| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | No |
+| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) | Yes |
 </details>
 
 
 
 <br></br>
 ### Functions
+
+<details>
+<summary> Attribute </summary>
+
+| MC Version | DP Update | Function | Description | Macro Arguments |
+| :-: | :-: | :- | :- | :- |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/attribute | Sets an attribute that persists even after death | {`name`:`"..."`, `set`:`...`} |
+</details>
 
 <details>
 <summary> Calculate </summary>
@@ -204,12 +219,20 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 <br></br>
 ### Item Modifiers
 
+
 <details>
-<summary> Functions </summary>
+<summary> Dye Randomly </summary>
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | `1.20.2+` | `v1.3.0+` | data_api:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+</details>
+
+<details>
+<summary> Set Color </summary>
+
+| MC Version | DP Update | Modifier | Description |
+| :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 | `1.20.2+` | `v1.3.0+` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
 </details>
@@ -219,8 +242,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_# | Adds, removes, or sets an item's `Count` nbt |
-| `1.20.2+` | `v1.3.0+` | data_api:set_count/`<add\|remove\|set>`/... | Adds, removes, or sets an item's `Count` nbt |
+| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an item's `count` nbt |
+| `1.20.2+` | `v1.3.0+` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an item's `count` nbt |
 </details>
 
 <details>
@@ -228,8 +251,16 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.0+` | dev:set_damage/add/... | Adds to an item's damage value |
-| `1.17+` | `v0.0+` | dev:set_damage/remove/... | Removes an amount from an item's damage value |
+| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_damage/`<add\|remove\|set>`/`...` | Adds, removes, or sets an item's [damage](https://minecraft.fandom.com/wiki/Damage) nbt |
+| `1.20.2+` | `v1.3.0+` | data_api:set_damage/`<add\|remove\|set>`_`...` | Adds, removes, or sets an item's [damage](https://minecraft.fandom.com/wiki/Damage) nbt |
+</details>
+
+<details>
+<summary> Set Potion Color </summary>
+
+| MC Version | DP Update | Modifier | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.3.0+` | data_api:function/set_potion_color/... | Set an item's CustomPotionColor based on [effect](https://minecraft.fandom.com/wiki/Effect_colors/Potions_table) colors |
 </details>
 
 
@@ -358,11 +389,12 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 ### Scoreboard Objectives
 
 <details>
-<summary> Attributes </summary>
+<summary> Attribute </summary>
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.1` | dev.MaxHealth | Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
+| `1.17 to 1.20.2` | `v0.1 to v0.2` | dev.MaxHealth | Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
+| `1.20.2+` | `v1.3.0+` | CHANGED | Has been turned into a [function](https://minecraft.fandom.com/wiki/Function) instead |
 </details>
 
 <details>
@@ -370,7 +402,8 @@ Minecraft [blocks](https://minecraft.fandom.com/wiki/Block) can't be targeted in
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.20+` | `v0.2+` | dev.DsplLight | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. Set to -1 to initialize |
+| `1.20 to 1.20.2` | `v0.2` | dev.DsplLight | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.20.2+` | `v1.3.0` | match.Brightness | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
 </details>
 
 <details>
