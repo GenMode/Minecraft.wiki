@@ -398,7 +398,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Display Light </summary>
+<summary> Match Brightness </summary>
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
