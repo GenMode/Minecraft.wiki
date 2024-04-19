@@ -2,7 +2,7 @@
 *Welcome to the Data API wiki*
 | Data API |
 |:-:|
-|[![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.2](https://modrinth.com/datapack/developer-resources/version/0.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/data-api)</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br>|
+| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.2](https://modrinth.com/datapack/developer-resources/version/0.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/data-api)</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br> |
 
 This datapack was made when I realized a lot of my API's features should be more accessible to the public. [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) severely lacks tools for developers and with this I hope that issue will be at the very least lessened.
 
@@ -15,6 +15,17 @@ This datapack was made when I realized a lot of my API's features should be more
 # Features
 
 ### Custom Development Support
+
+<details>
+<summary> Custom Armor Color </summary>
+
+Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from breaking when crafted with dyes
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.3.0+` | {data:{`CustomArmorColor`:`...`}} | Copies data back to the color nbt tag when item enters player inventory |
+</details>
+
 <details>
 <summary> Custom Durability </summary>
 
@@ -327,7 +338,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.2+` | {data:{`no_equip:1b`}} | Prevents item from being worn by entities |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:1b`}} | Prevents item from being worn by entities |
+| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:1b`}} | Prevents item from being worn by entities |
 </details>
 
 <details>
@@ -425,7 +437,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16+` | `v0.0` | dev:entity_properties/attributes/... | Checks if entity has a specified [attribute](https://minecraft.fandom.com/wiki/Attribute) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.fandom.com/wiki/Attribute) |
+| `1.20.2+` | `v1.3.0+` | data_api:attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.fandom.com/wiki/Attribute) |
 </details>
 
 <details>
@@ -433,8 +446,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/... | Checks if entity has specified potion effect |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/effects/... | Checks if entity has specified potion effect |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if entity has specified potion effect |
+| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if entity has specified potion effect |
 </details>
 
 <details>
@@ -442,25 +455,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/has_been_bred | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) has been bread within the last tick |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/has_been_bred | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) has been bread within the last tick |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | dev:entity_properties/flags/is_baby | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is in its baby form |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_baby | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is in its baby form |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | dev:entity_properties/flags/is_dead | Checks if a [player](https://minecraft.fandom.com/wiki/Player) is dead |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_dead | Checks if a [player](https://minecraft.fandom.com/wiki/Player) is dead |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | dev:entity_properties/flags/is_hurt | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) has been hurt |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_hurt | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) has been hurt |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | dev:entity_properties/flags/is_moving | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is moving |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_moving | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is moving |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_on_fire | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is burning |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/flags/is_riding | Checks if [player](https://minecraft.fandom.com/wiki/Player) is currently riding something |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_riding | Checks if [player](https://minecraft.fandom.com/wiki/Player) is currently riding something |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | dev:entity_properties/flags/is_sitting | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is sitting down |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_sitting | Checks if [mob](https://minecraft.fandom.com/wiki/Mob) is sitting down |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | dev:entity_properties/flags/is_sneaking | Checks if [player](https://minecraft.fandom.com/wiki/Player) is pressing SHIFT |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_sneaking | Checks if [player](https://minecraft.fandom.com/wiki/Player) is pressing SHIFT |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_sprinting | Checks if [player](https://minecraft.fandom.com/wiki/Player) is sprinting |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/is_swimming | Checks if [player](https://minecraft.fandom.com/wiki/Player) is swimming |
+| `1.16 to 1.20.2` | `v0.1` | dev:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
+| `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`,`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
+| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sneaking`, `is_sprinting`, `is_swimming` |
 </details>
 
 <details>
@@ -468,7 +465,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16+` | `v0.0+` | dev:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's light level is either a specific value, above a specific value, or below a specific value |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's light level is either a specific value, above a specific value, or below a specific value |
+| `1.20.2+` | `v1.3.0+` | data_api:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's light level is either a specific value, above a specific value, or below a specific value |
 </details>
 
 <details>
@@ -476,8 +474,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:random_chance/#\_of\_# | Is randomly true between two values (1 to 20) |
-| `1.20.2+` | `v1.3.0+` | data_api:random_chance/#\_of\_# | Is randomly true between two values (1 to 20) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:random_chance/`...`\_of\_`...` | Is randomly true between two values (1 to 20) |
+| `1.20.2+` | `v1.3.0+` | data_api:random_chance/`...`\_of\_`...` | Is randomly true between two values (1 to 20) |
 </details>
 
 
