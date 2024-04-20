@@ -89,7 +89,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | `1.20v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility for `Loot Balls` • Fixed `mints` from `Cobblemon` not displaying coreectly</br> |
 | `1.20v1.1.4` | `Apr-6th-2024` | **MISC:**<br>Fixed bug where `Sweet Berry Bushes` displaying incorrectly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Gravestones`</br> |
 | `1.20v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • Fixed `Cave Vines Plant` not displaying correctly • Fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Waystones`</br> |
-| `1.20v1.1.6` | `Apr-20th-2024` | Fixed reload text |
+| `1.20v1.1.6` | `Apr-20th-2024` | Fixed `reload` text |
 | `1.20v1.2.0` | `TBA` | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
 </details>
 
