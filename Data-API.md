@@ -55,7 +55,7 @@ Fixes invalid enchantment clearing by recopying them to the `Enchantments:[..]` 
 Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](https://minecraft.fandom.com/wiki/Marker) in the same location
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 
-**Scores: (run as Marker entity)**
+**Scores: (run as Marker)**
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev.GUI | `-1` initializes a gui page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..9` swaps to designated page</br> |
@@ -63,7 +63,7 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 | `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when player interacts with a `GUI:"button"`; the score corresponds to the slot the `button` item was in |
 | `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when player interacts with a `gui:"button"`; the score corresponds to the slot the `button` item was in |
 
-**NBT Tags (Item):**
+**NBT Tags: (Item)**
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI:1b`}} | Marks the item as a "gui" item; cannot be taken by the player |
@@ -104,14 +104,14 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 - If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
 - In `v1.3.0+` the `display mob` (item_display) is no longer teleported to the `base mob`, it now needs to be riding it instead
 
-**Animations**
+**Animations:**
 
 | MC Version | DP Update | NBT Tag | Description | Display Entity |
 | :-: | :-: | :-: | :- | :-: |
 | `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData`:`{...}`}}}]} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
 | `1.20.2+` | `v1.3.0+` | {item:{tag:{data:{CustomEntityData:{`animations`:`[{...}]`}}}}} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"dead_suffocating", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"hurt_suffocating"`, `model:"moving"`, `model:"sitting"`, `model:"standing"`, `model:"suffocating"` </br> | item_display |
 
-**Custom Bucket Items**
+**Custom Bucket Items:**
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
