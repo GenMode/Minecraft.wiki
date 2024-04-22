@@ -99,29 +99,18 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 <details>
 <summary> Custom Mobs </summary>
 
-To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need a base mob and an entity that displays the model
-- In `v1.3.0+` you just need an [Item Display](https://minecraft.fandom.com/wiki/Display) that has the tag `data.MOBMODEL` riding the base mob.
-- In `v0.1 to v0.2` you need the base mob and an [Armor Stand](https://minecraft.fandom.com/wiki/Armor_Stand) with both having the same score on the [objectives](https://minecraft.fandom.com/wiki/Scoreboard#Objectives) `dev.MobUUID` & `dev.MobUUID2` respectively
+To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisible entity as the `base mob` and another to `display` the model with custom model data
+- In `v0.1 to 0.2` the `base mob` and the `display mob` (armor_stand) need to have equal scores on the scoreboard objectives `dev.MobUUID` & `dev.MobUUID2`
 - If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
+- In `v1.3.0+` you can set a custom bucket item in the nbt tag `{item:{tag:{data:{CustomBucketData:{...}}}}}`
+- In `v1.3.0+` the `display mob` (item_display) is no longer teleported to the `base mob`, it now needs to be riding it instead
 
-The following are tags you can give to an item in an armor stand's head or item display (depending on the update) to set what models get swapped to
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"fallback"`, `item:{...}` }]}}} | Swaps to data if all other conditions fail |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {data:{CustomEntityData:{standing:{`id:"..."`, `CustomModelData:...`} }}} | Swaps to model when base mob is standing |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"standing"`, `item:{...}`}]}}} | Swaps to model when base mob is standing |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {data:{CustomEntityData:{sitting:{`id:"..."`, `CustomModelData:...`} }}} | Swaps to model when base mob is sitting |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"sitting"`, `item:{...}`}]}}} | Swaps to model when base mob is sitting |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"suffocating"`, `item:{...}` }]}}} | Swaps to model when base mob is outside of water |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {data:{CustomEntityData:{walking:{`id:"..."`, `CustomModelData:...`} }}} | Swaps to model when base mob is moving |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"moving"`, `item:{...}`}]}}} | Swaps to model when base mob is moving |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {data:{CustomEntityData:{hurt:{`id:"..."`, `CustomModelData:...`}}}} | Swaps to model when base mob is hurt |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[`model:"hurt"`, `item:{...}` }]}}} | Swaps to model when base mob is hurt |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"sitting_hurt"`, `item:{...}`}]}}} | Swap to model when base mob is hurt while sitting 
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"suffocating_hurt"`}]}}} | Swap to model when base mob is hurt while outside of water |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {data:{CustomEntityData:{death:[{`Frame:1b to 4b`, `id:"..."`, `CustomModelData:...`}]}}} | Swaps into 4 frames of models when base mob dies |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"dead"`, `frames:[{item:{...}}, ...]`]}}} | Swaps into frames when base mob dies |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomEntityData:{animations:[{`model:"suffocating_dead"`, `frames:[{item:{...}}, ...]`]}}} | Swaps into frames when base mob dies while outside water |
+**Animations**
+
+| MC Version | DP Update | NBT Tag | Description | Display Entity |
+| :-: | :-: | :-: | :- | :-: |
+| `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData:{...}`}}}]} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
+| `1.20.2+` | `v1.3.0+` | {item:{tag:{data:{CustomEntityData:{`animations`:[{`...`}]}}}}} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"dead_suffocating", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"hurt_suffocating"`, `model:"moving"`, `model:"sitting"`, `model:"standing"`, `model:"suffocating"` </br> | item_display |
 </details>
 
 <details>
