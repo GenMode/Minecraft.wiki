@@ -115,7 +115,7 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {item:{tag:{data:{`CustomBucketData`:{`...`}}}}} | Designates an item that's returned when the mob is caught in a bucket <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}` |
+| `1.20.2+` | `v1.3.0+` | {item:{tag:{data:{CustomEntitydata:{`CustomBucketData`:{`...`}}}}}} | Designates an item that's returned when the mob is caught in a bucket <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}` |
 </details>
 
 <details>
