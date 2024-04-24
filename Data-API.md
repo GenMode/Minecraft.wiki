@@ -273,6 +273,14 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 ### NBT Tags
 
 <details>
+<summary> Allow Placing in Chiseled Bookshelf </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.3.0+` | {data:{`is_book:1b`}} | Allows item to be placed in a chiseled bookshelf on right-click |
+</details>
+
+<details>
 <summary> Copy Data </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
@@ -383,7 +391,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`use`:`{...}`}} | Sets a use function for an item <br></br><br>Can use the following parameters:</br><br>`is_book:1b`, `delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
+| `1.20.2+` | `v1.3.0+` | {data:{`use`:`{...}`}} | Sets a use function for an item <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
 
 *The hand of the last item that ran a "use" can be checked with the scoreboard objective: `item.HandUsed`*
 </details>
