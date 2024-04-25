@@ -33,10 +33,8 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{Durability:{`Dbt`:`#`}}} | Sets the custom [durability](https://minecraft.fandom.com/wiki/Durability) of an item |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomDurabilityData:{`durability`:`#`}}} | Sets the custom [durability](https://minecraft.fandom.com/wiki/Durability) of an item |
-| `1.17 to 1.20.2` | `v0.2` | {data:{Durability:{`BaseDbt`:`#`}}} | Sets the vanilla [durability](https://minecraft.fandom.com/wiki/Durability) of an item (OPTIONAL) |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomDurabilityData:{`base_durability`:`#`}}} | Sets the vanilla [durability](https://minecraft.fandom.com/wiki/Durability)` of an item (OPTIONAL) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:{`...`}} | Sets custom tool durability <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:# (optional)`, `Dbt:#`</br> |
+| `1.20.2` | `v1.3.0+` | {data:{`CustomDurabilityData`:{`...}`}} | Sets custom tool durability <br></br><br>Can use the following parameters:</br> <br>`base_durability:# (optional)`, `durability:#`</br> |
 </details>
 
 <details>
