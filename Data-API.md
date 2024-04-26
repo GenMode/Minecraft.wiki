@@ -17,7 +17,7 @@ This datapack was made when I realized a lot of my API's features should be more
 ### Custom Development Support
 
 <details>
-<summary> Custom Armor Color </summary>
+<summary> Armor Color </summary>
 
 Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from breaking when crafted with dyes
 
@@ -27,7 +27,7 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 </details>
 
 <details>
-<summary> Custom Durability </summary>
+<summary> Durability </summary>
 
 Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it does the rest for you
 
@@ -38,7 +38,7 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 </details>
 
 <details>
-<summary> Custom Enchantments </summary>
+<summary> Enchantments </summary>
 
 Fixes invalid enchantment clearing by recopying them to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore
 
@@ -48,7 +48,7 @@ Fixes invalid enchantment clearing by recopying them to the `Enchantments:[..]` 
 </details>
 
 <details>
-<summary> Custom GUIs </summary>
+<summary> GUIs </summary>
 
 Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](https://minecraft.fandom.com/wiki/Marker) in the same location
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
@@ -85,9 +85,8 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 | `1.20.2+` | `v1.3.0+` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Sets a specific page to run a particular task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`#`} |
 </details>
 
-
 <details>
-<summary> Custom Hats </summary>
+<summary> Hats </summary>
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
@@ -95,7 +94,7 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 </details>
 
 <details>
-<summary> Custom Mobs </summary>
+<summary> Mobs </summary>
 
 To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisible entity as the `base mob` and another to `display` the model with custom model data
 - In `v0.1 to 0.2` the `base mob` and the `display mob` (armor_stand) need to have equal scores on the scoreboard objectives `dev.MobUUID` & `dev.MobUUID2`
@@ -117,7 +116,7 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 </details>
 
 <details>
-<summary> Custom Music Discs </summary>
+<summary> Music Discs </summary>
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
@@ -125,7 +124,7 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 </details>
 
 <details>
-<summary> Custom Smelting Outputs </summary>
+<summary> Smelting Outputs </summary>
 
 Merges nbt to an item's smelting output. `(Note: items won't continue smelting unless they have a valid output)`
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1751795617951879597)
