@@ -106,7 +106,7 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 | MC Version | DP Update | NBT Tag | Description | Display Entity |
 | :-: | :-: | :-: | :- | :-: |
 | `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData`:`{...}`}}}]} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
-| `1.20.2+` | `v1.3.0+` | {item:{tag:{data:{CustomEntityData:{`animations`:`[{...}]`}}}}} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"dead_suffocating", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"hurt_suffocating"`, `model:"moving"`, `model:"sitting"`, `model:"standing"`, `model:"suffocating"` </br> | item_display |
+| `1.20.2+` | `v1.3.0+` | {item:{tag:{data:{CustomEntityData:{`animations`:`[{...}]`}}}}} | Designates item data for model states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}, `model:"crouching"``, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"dead_suffocating", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"hurt_suffocating"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"`, `model:"suffocating"` </br> | item_display |
 
 **Custom Bucket Items:**
 
