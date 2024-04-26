@@ -463,7 +463,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.1` | dev:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
 | `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`,`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
-| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sneaking`, `is_sprinting`, `is_swimming` |
+| `1.20.2+` | `v1.3.0+` | data_api:entity_properties/flags/`...` | Checks the specified state of an entity <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming` |
 </details>
 
 <details>
