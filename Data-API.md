@@ -117,7 +117,15 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 </details>
 
 <details>
-<summary> Custom NBT Smelting </summary>
+<summary> Custom Music Discs </summary>
+
+| MC Version | DP Update | NBT Tag | Description | 
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.3.0+` | {data:{`CustomRecordData`:`{...}`}} | Sets data for custom music discs <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
+</details>
+
+<details>
+<summary> Custom Smelting Outputs </summary>
 
 Merges nbt to an item's smelting output. `(Note: items won't continue smelting unless they have a valid output)`
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1751795617951879597)
