@@ -2,7 +2,7 @@
 *Welcome to the Block Reader wiki*
 | Block Reader |
 |:-:|
-| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.1.6](https://modrinth.com/datapack/block-reader/version/1.1.6)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
+| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.2.0](https://modrinth.com/datapack/block-reader/version/1.2.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
@@ -90,7 +90,7 @@ If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will dis
 | `1.20v1.1.4` | `Apr-6th-2024` | **MISC:**<br>Fixed bug where `Sweet Berry Bushes` displaying incorrectly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Gravestones`</br> |
 | `1.20v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • Fixed `Cave Vines Plant` not displaying correctly • Fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Waystones`</br> |
 | `1.20v1.1.6` | `Apr-20th-2024` | Fixed `reload` text |
-| `1.20v1.2.0` | `TBA` | Renamed to `"Block Reader"` • Setting `display_color` now supports `hex` |
+| `1.20v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • Setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
 </details>
 
 
