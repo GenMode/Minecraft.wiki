@@ -354,7 +354,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
-| `1.20.2+` | `v1.3.0+` | {data:{`no_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| `1.20.2+` | `v1.3.0+` | {data:{`prevent_fuel:1b`}} | Prevents item from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
 </details>
 
 <details>
