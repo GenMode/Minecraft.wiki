@@ -277,7 +277,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 ### NBT Tags
 
 <details>
-<summary> Allow Placing in Bookshelf </summary>
+<summary> Allow in Bookshelf </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
