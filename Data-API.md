@@ -132,11 +132,10 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `N/A` | `Demo Vid` | {data:{smelt_data:{`item`:`{...}`}}} | Merges item data to output when smelted  |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomSmeltData:{`item`:`{...}`}}} | Merges item data to output when smelted |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomSmeltData:{`entity:"..."`, `nbt:"..."`}}} | Merges output data with entity path when smelted |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomSmeltData:{`loot`:`"..."`}}} | Merges item data from loot table to output when smelted |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomSmeltData:{`loot_table`:`"..."`}}} | Merges item data from loot table to output when smelted |
-| `1.20.2+` | `v1.3.0+` | {data:{CustomSmeltData:{`storage:"..."`, `nbt:"..."`}}} | Merges output data with storage path when smelted |
+| `1.20.2+` | `v1.3.0+` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when smelted <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br>
+
+
+
 </details>
 
 
@@ -290,7 +289,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the item will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}` |
+| `1.20.2+` | `v1.3.0+` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the item will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
 
 <details>
