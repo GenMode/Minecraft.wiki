@@ -281,7 +281,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`is_book:1b`}} | Allows item to be placed in a chiseled bookshelf on right-click |
+| `1.20.2+` | `v1.3.0+` | {data:{`book:1b`}} | Allows item to be placed in a chiseled bookshelf on right-click |
 </details>
 
 <details>
