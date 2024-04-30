@@ -335,7 +335,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`compost`:`...`}} | Allows item to be interacted with the [composter](https://minecraft.fandom.com/wiki/Composter) <br></br><br>Can use the following parameters:</br><br>`#`, `false`, `true` |
+| `1.20.2+` | `v1.3.0+` | {data:{`compost`:`...`}} | Allows item to be interacted with the [composter](https://minecraft.fandom.com/wiki/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
 </details>
 
 <details>
