@@ -155,6 +155,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.fandom.com/wiki/Anvil) | `Yes` |
 | `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | `No` |
 | `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | `No` |
+| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) | `No` |
 | `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.fandom.com/wiki/Composter) | `{data:{output:{...}}}` |
 | `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | `No` |
 | `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | `Yes` |
