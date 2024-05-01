@@ -154,14 +154,14 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :-: | :-: | :-: |
 | `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.fandom.com/wiki/Anvil) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | `N/A` |
-| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) | `N/A` |
+| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | |
+| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) | |
 | `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.fandom.com/wiki/Composter) | `{data:{output:{...}}}` |
-| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | `N/A` |
+| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | |
 | `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | `{data:{Items:{...}}}` |
-| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | `N/A` |
+| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | |
 | `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) | `{data:{Items:[{...}]}}` |
 </details>
 
