@@ -150,19 +150,19 @@ The following [blocks](https://minecraft.fandom.com/wiki/Block) can now be targe
 
 Minecraft  can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data
 
-| MC Version | DP Update | Block | Can Be Crafted On? <br>`v1.3.0+` |
+| MC Version | DP Update | Block | Important NBT Data <br>`v1.3.0+` |
 | :-: | :-: | :-: | :-: |
-| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.fandom.com/wiki/Anvil) | `Yes` |
-| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | `No` |
-| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | `No` |
-| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) | `No` |
+| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.fandom.com/wiki/Anvil) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | `N/A` |
+| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) | `N/A` |
 | `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.fandom.com/wiki/Composter) | `{data:{output:{...}}}` |
-| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | `No` |
-| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | `Yes` |
-| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) | `Yes` |
-| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | `No` |
-| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | `No` |
-| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) | `Yes` |
+| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | `N/A` |
+| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | `{data:{Items:{...}}}` |
+| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | `N/A` |
+| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) | `{data:{Items:[{...}]}}` |
 </details>
 
 
@@ -341,10 +341,17 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 <details>
 <summary> Original Name </summary>
 
-**Original Name:**
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17+` | `v0.0+` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If item's `display` name matches this value it will not show up when placed in an item frame |
+</details>
+
+<details>
+<summary> Place on Crafter </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.3.0+` | {data:{`craftable_on`:`["..."]`}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option to make custom crafting recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:smithing_table"`
 </details>
 
 <details>
