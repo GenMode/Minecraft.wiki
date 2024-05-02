@@ -23,7 +23,7 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`CustomArmorColor`:`...`}} | Copies data back to the color nbt tag when item enters player inventory |
+| `1.20.2+` | `v1.3.0+` | {data:{`CustomArmorColor`:`...`}} | Copies data back to the color [nbt tag](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) when item enters player inventory |
 </details>
 
 <details>
@@ -33,18 +33,16 @@ Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it do
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:`{...}`} | Sets custom tool durability <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:# (optional)`, `Dbt:#`</br> |
-| `1.20.2` | `v1.3.0+` | {data:{`CustomDurabilityData`:`{...}`}} | Sets custom tool durability <br></br><br>Can use the following parameters:</br> <br>`base_durability:# (optional)`, `durability:#`</br> |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:`{...}`} | Sets custom tool [durability](https://minecraft.fandom.com/wiki/Durability) <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:# (optional)`, `Dbt:#`</br> |
+| `1.20.2` | `v1.3.0+` | {data:{`CustomDurabilityData`:`{...}`}} | Sets custom tool [durability](https://minecraft.fandom.com/wiki/Durability) <br></br><br>Can use the following parameters:</br> <br>`base_durability:# (optional)`, `durability:#`</br> |
 </details>
 
 <details>
 <summary> Enchantments </summary>
 
-Fixes invalid enchantment clearing by recopying them to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore
-
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.0+` | {data:{`Enchantments`:`[{...}]`}} | Fixes enchantments clearing by re-adding them to the `Enchantments:[...]` tag <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}`
+| `1.17+` | `v0.0+` | {data:{`Enchantments`:`[{...}]`}} | Fixes invalid [enchantment](https://minecraft.fandom.com/wiki/Enchanting) clearing by recopying them to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}`
 </details>
 
 <details>
