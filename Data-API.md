@@ -29,8 +29,6 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 <details>
 <summary> Durability </summary>
 
-Uses nbt tags to change the durability of armor/tools. Set the dbt tag and it does the rest for you
-
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:`{...}`} | Sets custom tool [durability](https://minecraft.fandom.com/wiki/Durability) <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:# (optional)`, `Dbt:#`</br> |
