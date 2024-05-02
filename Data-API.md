@@ -415,7 +415,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 
 <br></br>
-### Scoreboard Objectives
+### Objectives
 
 <details>
 <summary> Attribute </summary>
