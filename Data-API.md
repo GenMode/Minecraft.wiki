@@ -160,7 +160,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | |
 | `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | |
+| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | `{data:{RecipeUsed:{}}}` |
 | `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | |
 | `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) | `{data:{Items:[{...}]}}` |
 </details>
