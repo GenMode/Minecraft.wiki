@@ -212,7 +212,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Tag Thrower </summary>
+<summary> †Tag Thrower  </summary>
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
