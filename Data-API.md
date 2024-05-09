@@ -512,7 +512,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :- | :- | :-: | 
 | `v0.0 to v0.1` | /function dev:settings | Summons `settings book` | |
 | `v0.2` | /function settings:data_api | Summons `settings book` | |
-| `v1.3.0+` | /function gamerule:data_api/developer_mode | Toggles `"developer mode"` | {`set`:"<`true\|false`>"} |
+| `v1.3.0+` | /function gamerule:data_api/developer_mode | Toggles `"developer mode"` | {`set`:`"<true\|false>"`} |
 </details>
 
 <details>
