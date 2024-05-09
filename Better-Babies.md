@@ -6,6 +6,10 @@
 
 I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter because [Mojang](https://minecraft.fandom.com/wiki/Mojang_Studios) hasn't done it yet and needs to.
 
+
+
+
+
 <br></br>
 <br></br>
 # Features
@@ -13,9 +17,12 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 *List of modified babies*
 | Temperment | Mob |
 |:-|:-:|
-| `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
+| `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/RvTf0k0.png "Fox")](https://minecraft.fandom.com/wiki/Fox) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
 | `Neutral` | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.fandom.com/wiki/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.fandom.com/wiki/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.fandom.com/wiki/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.fandom.com/wiki/Wolf) |
-| `Hostile` | |
+
+
+
+
 
 <br></br>
 <br></br>
@@ -38,6 +45,10 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 | `v0.6+` | /function uninstall:better_babies |
 </details>
 
+
+
+
+
 <br></br>
 <br></br>
 # History
@@ -57,6 +68,10 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 | `1.20v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
 | `1.20v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.fandom.com/wiki/Bee) sometimes won't fly |
 </details>
+
+
+
+
 
 <br></br>
 <br></br>
