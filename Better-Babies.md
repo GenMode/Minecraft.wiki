@@ -54,8 +54,8 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 | `1.18v0.4` | `Jan-30th-2023` | Added baby [Goat](https://minecraft.fandom.com/wiki/Goat) and updated baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
 | `1.19v0.5` | `Apr-10th-2023` | Added death animations, added baby [Sheep](https://minecraft.fandom.com/wiki/Sheep), fixed MANY bugs |
 | `1.20v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
-| `1.20v0.6.1` | `Dec-6th-2023` | Misc bug fixes  |
-| `1.20v0.6.2` | `Jan-1st-2024` | Fixed bug where adult bees sometimes won't fly |
+| `1.20v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
+| `1.20v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult `bees` sometimes won't fly |
 </details>
 
 <br></br>
