@@ -10,7 +10,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 <br></br>
 # Features
 ### Entities
-*A list of babies that were modified*
+*List of modified babies*
 | Temperment | Mob |
 |:-|:-:|
 | `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
