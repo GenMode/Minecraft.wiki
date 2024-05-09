@@ -29,12 +29,13 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 # Settings & Commands
 
 <details>
-<summary> Options </summary>
+<summary> Options: </summary>
 
-| Pack Update | Command |
-| :-: | :- |
-| `v0.6 only` | /function gen_baby:settings |
-| `v0.6.1+` | /function settings:better_babies |
+| Pack Update | Command | Description | Macro Arguments |
+| :-: | :- | :- | :- |
+| `v0.6` | /function gen_baby:settings | Summons `settings book` | |
+| `v0.6.1 to v0.6.2` | /function settings:better_babies | Summons `settings book` | |
+| `v0.7.0+` | /function gamerule:better_babies/baby_`<mob>` | Toggles a `baby mob`'s model | {set:`"<true\|false>"`} |
 </details>
 
 <details>
