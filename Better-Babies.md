@@ -29,7 +29,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 # Settings & Commands
 
 <details>
-<summary> Options: </summary>
+<summary> Options </summary>
 
 | Pack Update | Command | Description | Macro Arguments |
 | :-: | :- | :- | :- |
