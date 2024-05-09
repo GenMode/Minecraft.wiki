@@ -31,7 +31,7 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 </details>
 
 <details>
-<summary> Uninstall </sumamry>
+<summary> Uninstall </summary>
 
 | Pack Update | Command |
 | :-: | :- |
