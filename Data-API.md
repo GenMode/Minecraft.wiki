@@ -190,7 +190,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.fandom.com/wiki/Function) (must be included in the code) |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.fandom.com/wiki/Function) (must be included in the code) |
+| `1.20.2` | `v1.3.0 to v1.3.2` | data_api:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.fandom.com/wiki/Function) (must be included in the code) |
+| `1.20.3+` | `BROKEN` | REMOVED | New feedback text runs before `function` not after |
 </details>
 
 <details>
