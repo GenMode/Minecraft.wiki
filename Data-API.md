@@ -185,7 +185,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Disable Feedback </summary>
+<summary> † Disable Feedback </summary>
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
