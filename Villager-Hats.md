@@ -78,7 +78,8 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 | `1.20v0.0.0` | `Jan-27th-2024`  | **MISC:**<br>Launched `"Gen's Villager Hats"`</br><br></br> <br>**ITEMS:**</br> <br>Added `Desert Hat` • Added `Savanna Hat` • Added `Snow Hat` • Added `Swamp Hat` • Added `Armorer's Hat` • Added `Butcher's Hat` • Added `Cartographer's Hat` • Added `Farmer's Hat` • Added `Fisherman's Hat` • Added `Fletcher's Hat` • Added `Librarian's Hat` • Added `Shepherd's Hat` • Added `Weaponsmith's Hat`</br> |
 | `1.20v0.0.1` | `Feb-26th-2024` | Misc bug fixes |
 | `1.20v0.1.0` | `May-15th-2024` | **MISC:**<br>Made `hat models` less "squished" lol • Transferred assets</br> <br></br><br>**ITEMS:**</br><br>Added `Wandering Trader's Hat`</br><br>Updated `Cartographer's Hat` texture • Updated `Librarian's Hat` texture • Updated `Weaponsmith's Hat` texture</br> |
-| `1.20v0.1.1` | `May-18th-2024` | Made compatible with latest version of [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) | 
+| `1.20v0.1.1` | `May-18th-2024` | Made compatible with latest version of [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
+| `1.20v0.1.2` | `TBA` | Fixed bug where [villagers](https://minecraft.fandom.com/wiki/Villager) that don't spawn at `level 5` don't sell hats |
 </details>
 
 <br></br>
