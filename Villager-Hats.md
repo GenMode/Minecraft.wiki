@@ -80,7 +80,7 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 | `1.20v0.1.0` | `May-15th-2024` | **MISC:**<br>Made `hat models` less "squished" lol • Transferred assets</br> <br></br><br>**ITEMS:**</br><br>Added `Wandering Trader's Hat`</br><br>Updated `Cartographer's Hat` texture • Updated `Librarian's Hat` texture • Updated `Weaponsmith's Hat` texture</br> |
 | `1.20v0.1.1` | `May-18th-2024` | Made compatible with latest version of [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20v0.1.2` | `May-22nd-2024` | Fixed bug where `pack tooltip` displayed untranslated • Fixed bug where only [villagers](https://minecraft.fandom.com/wiki/Villager) that spawn at `level 5` sell hats |
-| `1.20v0.1.3` | `TBA` | Misc `Fixes` |
+| `1.20v0.1.3` | `TBA` | Misc `fixes` |
 </details>
 
 <br></br>
