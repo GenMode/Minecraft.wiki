@@ -81,6 +81,7 @@ It's unfair that [villagers](https://minecraft.fandom.com/wiki/Villager) get hat
 | `1.20v0.1.1` | `May-18th-2024` | Made compatible with latest version of [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20v0.1.2` | `May-22nd-2024` | Fixed bug where `pack tooltip` displayed untranslated • Fixed bug where only [villagers](https://minecraft.fandom.com/wiki/Villager) that spawn at `level 5` sell hats |
 | `1.20v0.1.3` | `TBA` | Misc `fixes` |
+| `1.20v0.1.4` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` • Fixed `bug` where `hats` stack under certain conditions |
 </details>
 
 <br></br>
