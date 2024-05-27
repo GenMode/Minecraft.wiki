@@ -57,7 +57,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.20.2.9` | `Jan-27th-2024` | Added textures for [Gen's Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
 | `1.20v0.2.10` | `May-11th-2024` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20v0.2.11` | `May-15th-2024` | Updated textures for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
-| `1.20v0.2.12` | `May-26th-2024` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20v0.2.12` | `May-26th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 </display>
 
 <br></br>
