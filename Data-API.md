@@ -340,11 +340,12 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Original Name </summary>
+<summary> † Original Name </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.0+` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If [item](https://minecraft.fandom.com/wiki/Item)'s `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.fandom.com/wiki/Item_Frame) |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If [item](https://minecraft.fandom.com/wiki/Item)'s `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.fandom.com/wiki/Item_Frame) |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `{"minecraft:item_name":"..."}` |
 </details>
 
 <details>
