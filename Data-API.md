@@ -312,13 +312,14 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Effects </summary>
+<summary> † Effects </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
-| `1.20.2+` | `v1.3.0+` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
-| `1.16+` | `v0.0+` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.fandom.com/wiki/Saturation) when consumed |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
+| `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.fandom.com/wiki/Saturation) when consumed |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `{"minecraft:food":{...}}` |
 </details>
 
 <details>
