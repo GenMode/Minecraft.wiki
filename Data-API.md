@@ -297,7 +297,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16+` | `v0.2+` | {data:{`delete:1b`}} | [Item](https://minecraft.fandom.com/wiki/Item) gets deleted when in it's dropped or spawned |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | [Item](https://minecraft.fandom.com/wiki/Item) gets deleted when in it's dropped or spawned in |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`delete:true`}} | [Item](https://minecraft.fandom.com/wiki/Item) gets deleted when in it's dropped or spawned in |
 </details>
 
 
