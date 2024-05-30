@@ -238,6 +238,14 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
+<summary> Food Presets </summary>
+
+| MC Version | DP Update | Modifier | Description |
+| :-: | :-: | :- | :- |
+| `1.20.5+` | `v1.5.0+` | minecraft:food_preset/... | Copies the `nutrition`/`saturation`/`effects` of a [food](https://minecraft.fandom.com/wiki/Food) from vanilla minecraft |
+</details>
+
+<details>
 <summary> Set Color </summary>
 
 | MC Version | DP Update | Modifier | Description |
