@@ -394,6 +394,17 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
+<summary> Right-Click </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.fandom.com/wiki/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`used`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
+
+*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) that ran a "use" can be checked with the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
+</details>
+
+<details>
 <summary> Run Command </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
@@ -408,17 +419,6 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
 | `1.20.2` | `v1.3.0+` | {data:{`summon`:`{...}`}} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
-</details>
-
-<details>
-<summary> Use Item </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.fandom.com/wiki/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`used`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
-
-*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) that ran a "use" can be checked with the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
 </details>
 
 
