@@ -430,7 +430,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed, `minecraft:stick`</br>  |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:`{...}`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed, `minecraft:stick`</br>  |
 </details>
 
 <details>
