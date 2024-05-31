@@ -294,6 +294,16 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
+<summary> Consumed Item </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consumed`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
+
+*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) that ran a "use" can be checked with the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
+</details>
+
+<details>
 <summary> Copy Data </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
