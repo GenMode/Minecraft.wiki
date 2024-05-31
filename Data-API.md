@@ -293,6 +293,17 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.20.2+` | `v1.3.0+` | {data:{`book:1b`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) on right-click |
 </details>
 
+
+<details>
+<summary> Attack Entity </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attacked`:`{...}`}} | Sets an use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`charges:...`, `convert_item:{...}`, `delete:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
+
+*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
+</details>
+
 <details>
 <summary> Consumed Item </summary>
 
@@ -320,7 +331,6 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | Deletes [item](https://minecraft.fandom.com/wiki/Item) when dropped or spawned in |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`delete:true`}} | Deletes [item](https://minecraft.fandom.com/wiki/Item) when dropped or spawned in |
 </details>
-
 
 <details>
 <summary> Drop From Inventory </summary>
