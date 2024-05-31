@@ -348,17 +348,18 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
 | `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.fandom.com/wiki/Saturation) when consumed |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `{"minecraft:food":{...}}` |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{...}` |
 </details>
 
 <details>
-<summary> Fireproofing </summary>
+<summary> † Fireproofing </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.fandom.com/wiki/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.fandom.com/wiki/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
-| `1.20.2+` | `v1.3.0+` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.fandom.com/wiki/Item) `invulnerable` when set on fire |
+| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.fandom.com/wiki/Item) `invulnerable` when set on fire |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:fire_resistant":{}` |
 </details>
 
 <details>
