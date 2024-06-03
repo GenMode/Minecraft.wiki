@@ -299,7 +299,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:`{...}`}} | Sets an use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`charges:...`, `convert_item:{...}`, `delete:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:`{...}`}} | Sets an use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`charges:...`, `convert_item:{...}`, `delete:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `run_command:"..."` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
 </details>
@@ -309,7 +309,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consumed`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consumed`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `run_command:"..."` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "consumed" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
 </details>
@@ -367,7 +367,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `function:"..."`, `loot:"..."`, `playsound:"..."`, `run_command:"..."`, `slot:...b` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `function:"..."`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `run_command:"..."`, `slot:...b` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "used" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
 </details>
@@ -440,7 +440,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.fandom.com/wiki/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`used`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`charges:...`, `convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `playsound:"..."`, `run_command:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`used`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`charges:...`, `convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `run_command:"..."` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "used" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
 </details>
