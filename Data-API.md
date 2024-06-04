@@ -315,24 +315,6 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Copy Data </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.fandom.com/wiki/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |,
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.fandom.com/wiki/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-</details>
-
-<details>
-<summary> Delete </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | Deletes [item](https://minecraft.fandom.com/wiki/Item) when dropped or spawned in |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`delete:true`}} | Deletes [item](https://minecraft.fandom.com/wiki/Item) when dropped or spawned in |
-</details>
-
-<details>
 <summary> Drop From Inventory </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
@@ -368,6 +350,17 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `slot:...` |
+</details>
+
+<details>
+<summary> Item Entity </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | Deletes [item](https://minecraft.fandom.com/wiki/Item) when dropped or spawned in |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.fandom.com/wiki/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.fandom.com/wiki/Commands) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."` |
 </details>
 
 <details>
@@ -441,14 +434,6 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "used" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
-</details>
-
-<details>
-<summary> Run Command </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.fandom.com/wiki/Commands) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
 </details>
 
 <details>
