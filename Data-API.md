@@ -410,11 +410,12 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Prevent Stacking </summary>
+<summary> † Prevent Stacking </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.fandom.com/wiki/Item) from stacking with other items of the same kind |
+| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.fandom.com/wiki/Item) from stacking with other items of the same kind |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
 </details>
 
 <details>
