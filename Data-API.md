@@ -299,7 +299,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:`{...}`}} | Sets an use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:`{...}`}} | Sets an use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
 </details>
@@ -349,7 +349,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `slot:...` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `slot:...` |
 </details>
 
 <details>
