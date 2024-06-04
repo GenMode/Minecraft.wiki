@@ -319,7 +319,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.2+` | {data:{`inv_drop:1b`}} | The [item](https://minecraft.fandom.com/wiki/Item) falls out of the player's inventory |
+| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`inv_drop:1b`}} | The [item](https://minecraft.fandom.com/wiki/Item) falls out of the player's inventory |
+| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`drops_from_inventory:true`}} | The [item](https://minecraft.fandom.com/wiki/Item) falls out of the player's inventory |
 </details>
 
 <details>
