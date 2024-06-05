@@ -88,7 +88,8 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `1.17+` | `v0.2+` | {data:{CustomHatData:{`hat_<on\|off>`:`{...}`}}} | Sets the data for an [item](https://minecraft.fandom.com/wiki/Item) when `on/off` the player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:#}` |
+| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{CustomHatData:{`hat_<on\|off>`:`{...}`}}} | Sets the data when [item](https://minecraft.fandom.com/wiki/Item) `on/off` the player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
+| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{custom_hat_data:{`hat_<on\|off>`:`{...}`}}} | Sets the data when [item](https://minecraft.fandom.com/wiki/Item) `on/off` the player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
 </details>
 
 <details>
@@ -291,9 +292,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`book:1b`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) on right-click |
+| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`book:1b`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
 </details>
-
 
 <details>
 <summary> Attack Entity </summary>
