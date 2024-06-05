@@ -23,7 +23,8 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`CustomArmorColor`:`...`}} | Copies data back to the color [nbt tag](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) when item enters player inventory |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) when item enters player's inventory |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to color [nbt tag](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) when item enters player's inventory |
 </details>
 
 <details>
