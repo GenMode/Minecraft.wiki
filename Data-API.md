@@ -122,7 +122,8 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | {data:{`CustomRecordData`:`{...}`}} | Sets data for custom [music discs](https://minecraft.fandom.com/wiki/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomRecordData`:`{...}`}} | Sets data for custom [music discs](https://minecraft.fandom.com/wiki/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_record_data`:`{...}`}} | Sets data for custom [music discs](https://minecraft.fandom.com/wiki/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
 </details>
 
 <details>
