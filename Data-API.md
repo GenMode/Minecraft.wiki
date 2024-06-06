@@ -402,6 +402,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being worn by [entities](https://minecraft.fandom.com/wiki/Entity) |
 | `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being worn by [entities](https://minecraft.fandom.com/wiki/Entity) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being worn by [entities](https://minecraft.fandom.com/wiki/Entity) |
 </details>
 
 <details>
