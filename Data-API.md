@@ -134,7 +134,7 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `N/A` | `Demo Vid` | {data:{smelt_data:{`item`:`{...}`}}} | Merges [item](https://minecraft.fandom.com/wiki/Item) to output when [smelted](https://minecraft.fandom.com/wiki/Smelting)   |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_smelt_data`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
 
@@ -291,7 +291,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`book:1b`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:1b`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
 </details>
 
@@ -342,7 +342,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.fandom.com/wiki/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.fandom.com/wiki/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.fandom.com/wiki/Item) `invulnerable` when set on fire |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.fandom.com/wiki/Item) `invulnerable` when set on fire |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:fire_resistant":{}` |
 </details>
 
@@ -363,7 +363,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.fandom.com/wiki/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.fandom.com/wiki/Commands) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
 | `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`summon`:`{...}`}} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:`{...}`}} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
 </details>
 
@@ -408,7 +408,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
-| `1.20.2+` | `v1.3.0+` | {data:{`prevent_fuel:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
 </details>
 
 <details>
@@ -416,7 +417,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.fandom.com/wiki/Item) from stacking with other items of the same kind |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.fandom.com/wiki/Item) from stacking with other items of the same kind |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
 </details>
 
@@ -435,7 +436,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.fandom.com/wiki/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.fandom.com/wiki/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
 
 *The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "used" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
