@@ -134,10 +134,8 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `N/A` | `Demo Vid` | {data:{smelt_data:{`item`:`{...}`}}} | Merges [item](https://minecraft.fandom.com/wiki/Item) to output when [smelted](https://minecraft.fandom.com/wiki/Smelting)   |
-| `1.20.2+` | `v1.3.0+` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br>
-
-
-
+| `1.20.2 to 1.20.4` | `v1.3.0 to 1.4.1` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_smelt_data`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
 
 
