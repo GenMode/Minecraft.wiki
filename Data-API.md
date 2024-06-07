@@ -256,7 +256,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-| `1.20.2+` | `v1.3.0+` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| `1.20.5+` | `v1.5.0+` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) or [potion](https://minecraft.fandom.com/wiki/Effect_colors/Potions_table) colors |
 </details>
 
 <details>
