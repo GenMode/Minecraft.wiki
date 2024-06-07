@@ -269,20 +269,12 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 </details>
 
 <details>
-<summary> Set Damage </summary>
-
-| MC Version | DP Update | Modifier | Description |
-| :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_damage/`<add\|remove\|set>`/`...` | Adds, removes, or sets an item's [damage](https://minecraft.fandom.com/wiki/Damage) nbt |
-| `1.20.2+` | `v1.3.0+` | data_api:set_damage/`<add\|remove\|set>`_`...` | Adds, removes, or sets an item's [damage](https://minecraft.fandom.com/wiki/Damage) nbt |
-</details>
-
-<details>
 <summary> Set Potion Color </summary>
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:function/set_potion_color/... | Set an item's CustomPotionColor based on [effect](https://minecraft.fandom.com/wiki/Effect_colors/Potions_table) colors |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/... | Set an item's CustomPotionColor based on [effect](https://minecraft.fandom.com/wiki/Effect_colors/Potions_table) colors |
+| `1.20.5+` | `v1.5.0+` | REMOVED | [item modifiers](https://minecraft.fandom.com/wiki/Item_modifier) now set data instead of merge data(?) |
 </details>
 
 
