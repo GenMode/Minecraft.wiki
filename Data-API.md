@@ -64,8 +64,8 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks the item as a `"gui"` item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks the item as a `"gui"` item; cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the item as a `"gui"` item; cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks the item as a `"gui"` item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the item as a `"gui"` item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
