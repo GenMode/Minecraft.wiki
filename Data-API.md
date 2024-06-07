@@ -63,10 +63,9 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 **NBT Tags: (Item)**
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI:1b`}} | Marks the item as a `"gui"` item; cannot be taken by the player |
-| `1.20.2+` | `v1.3.0+` | {data:{`gui:1b`}} | Marks the item as a `"gui"` item; cannot be taken by the player |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`"button"`}} | Marks the item as a `"button"` gui item; activates the dev.GUIbutton scoreboard objective |
-| `1.20.2+` | `v1.3.0+` | {data:{`gui`:`"button"`}} | Marks the item as a `"button"` gui item; cannot be taken by the player; activates the gui.Button scoreboard objective |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks the item as a `"gui"` item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks the item as a `"gui"` item; cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the item as a `"gui"` item; cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
@@ -79,9 +78,9 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/drop_items | Clears all `GUIs` and drops all stored items  | |
 | `1.20.2+` | `v1.3.0+` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all `GUIs` and drops all stored items | |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/remove/page_# | Remove specified `GUI` page | |
-| `1.20.2+` | `v1.3.0+` | data_api:run/blocks/containers/gui/commands/remove_page | Remove specified `GUI` page | {page:`#`} |
+| `1.20.2+` | `v1.3.0+` | data_api:run/blocks/containers/gui/commands/remove_page | Remove specified `GUI` page | {page:`1..`} |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/set_`...` | Sets a specific `page` to run a selected task <br></br><br>Can use the following parameters:</br> <br>`to_convert_nbt/page_#`, `as_home/page_#`, `to_keep_items/page_#`, `to_return_items/page_#`, `as_storage/page_#`  | |
-| `1.20.2+` | `v1.3.0+` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Sets a specific `page` to run a selected task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`#`} |
+| `1.20.2+` | `v1.3.0+` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Sets a specific `page` to run a selected task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`1..`} |
 </details>
 
 <details>
