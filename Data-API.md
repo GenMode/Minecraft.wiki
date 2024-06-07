@@ -543,7 +543,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.fandom.com/wiki/Item_(entity)) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`loadup` |
 | `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets a list of functions for an [item frame](https://minecraft.fandom.com/wiki/Item_Frame) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
 | `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.fandom.com/wiki/Player) to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.fandom.com/wiki/Villager) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
+| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.fandom.com/wiki/Villager) to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
 </details>
 
 
