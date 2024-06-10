@@ -2,9 +2,9 @@
 *Welcome to the Better Babies wiki*
 | Better Babies |
 | :-: |
-| [![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jul 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.7.2](https://modrinth.com/datapack/better-babies/version/0.7.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/better-babies)</br><br>• [Modrinth](https://modrinth.com/datapack/better-babies)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br> |
+| [![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jul 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.7.2](https://modrinth.com/datapack/better-babies/version/0.7.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/better-babies)</br><br>• [Modrinth](https://modrinth.com/datapack/better-babies)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br> |
 
-I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter because [Mojang](https://minecraft.fandom.com/wiki/Mojang_Studios) hasn't done it yet and needs to.
+I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Mojang](https://minecraft.wiki/w/Mojang_Studios) hasn't done it yet and needs to.
 
 
 
@@ -17,8 +17,8 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 *List of modified babies*
 | Temperment | Mob |
 |:-|:-:|
-| `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.fandom.com/wiki/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.fandom.com/wiki/Cow) [![](https://i.imgur.com/RvTf0k0.png "Fox")](https://minecraft.fandom.com/wiki/Fox) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.fandom.com/wiki/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.fandom.com/wiki/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.fandom.com/wiki/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.fandom.com/wiki/Turtle) |
-| `Neutral` | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.fandom.com/wiki/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.fandom.com/wiki/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.fandom.com/wiki/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.fandom.com/wiki/Wolf) |
+| `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.wiki/w/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.wiki/w/Cow) [![](https://i.imgur.com/RvTf0k0.png "Fox")](https://minecraft.wiki/w/Fox) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.wiki/w/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.wiki/w/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.wiki/w/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.wiki/w/Turtle) |
+| `Neutral` | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.wiki/w/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.wiki/w/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.wiki/w/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.wiki/w/Wolf) |
 
 
 
@@ -59,15 +59,15 @@ I made [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) babies cuter bec
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.16v0.0` | `Jul-6th-2020` | Added baby [bees](https://minecraft.fandom.com/wiki/Bee), [chickens](https://minecraft.fandom.com/wiki/Chicken), [cows](https://minecraft.fandom.com/wiki/Cow), [pigs](https://minecraft.fandom.com/wiki/Pig), [sheeps](https://minecraft.fandom.com/wiki/Sheep) |
+| `1.16v0.0` | `Jul-6th-2020` | Added baby [bees](https://minecraft.wiki/w/Bee), [chickens](https://minecraft.wiki/w/Chicken), [cows](https://minecraft.wiki/w/Cow), [pigs](https://minecraft.wiki/w/Pig), [sheeps](https://minecraft.wiki/w/Sheep) |
 | `1.16v0.1` | `Feb-20th-2021` | Added moving and hurt animations to models |
-| `1.16v0.2` | `Jul-17th-2021` | Added baby [llamas](https://minecraft.fandom.com/wiki/Llama) and trader llamas |
-| `1.17v0.3` | `Jun-11th-2022` | Added baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
-| `1.18v0.4` | `Jan-30th-2023` | Added baby [Goat](https://minecraft.fandom.com/wiki/Goat) and updated baby [Mooshroom](https://minecraft.fandom.com/wiki/Mooshroom) |
-| `1.19v0.5` | `Apr-10th-2023` | Added death animations, added baby [Sheep](https://minecraft.fandom.com/wiki/Sheep), fixed MANY bugs |
-| `1.20v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.fandom.com/wiki/Wolf), added petting |
+| `1.16v0.2` | `Jul-17th-2021` | Added baby [llamas](https://minecraft.wiki/w/Llama) and trader llamas |
+| `1.17v0.3` | `Jun-11th-2022` | Added baby [Mooshroom](https://minecraft.wiki/w/Mooshroom) |
+| `1.18v0.4` | `Jan-30th-2023` | Added baby [Goat](https://minecraft.wiki/w/Goat) and updated baby [Mooshroom](https://minecraft.wiki/w/Mooshroom) |
+| `1.19v0.5` | `Apr-10th-2023` | Added death animations, added baby [Sheep](https://minecraft.wiki/w/Sheep), fixed MANY bugs |
+| `1.20v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.wiki/w/Wolf), added petting |
 | `1.20v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
-| `1.20v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.fandom.com/wiki/Bee) sometimes won't fly |
+| `1.20v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.wiki/w/Bee) sometimes won't fly |
 | `1.20v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • Minor compatibility `bug` fixes • Transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [`cat`, `parrot`] |
 | `1.20v0.7.1` | `May-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` |
 | `1.20v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
