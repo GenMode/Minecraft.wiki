@@ -57,8 +57,8 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev.GUI | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..9` swaps to designated page</br> |
 | `1.20.2+` | `v1.3.0+` | gui.Page | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..` swaps to designated page</br> |
-| `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when player interacts with a `GUI:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
-| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when player interacts with a `gui:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
+| `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
+| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
 
 **NBT Tags: (Item)**
 | MC Version | DP Update | Item NBT Tag | Description |
