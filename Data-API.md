@@ -216,10 +216,11 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.wiki/w/Loot_table) or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.wiki/w/Loot_table) or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/item | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `Count` |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/remove_item | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `Count` |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/item | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_item | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/entity | Kills an entity without drops or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_entity | Kills an entity without drops or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
+| `1.20.5+` | `v1.5.0+` | data_api:run/commands/remove | Kills an entity without drops or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
 </details>
 
 <details>
