@@ -207,8 +207,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | | Set an [item](https://minecraft.wiki/w/Item) to drop from a specified slot in a player (or entity)'s inventory <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/drop_item | {slot:"`...`"} | Set an [item](https://minecraft.wiki/w/Item) to drop from a specified slot in a player (or entity)'s inventory <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 </details>
 
 <details> 
