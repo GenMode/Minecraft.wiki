@@ -42,7 +42,7 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:`[{...}]`}} | Fixes invalid [enchantment](https://minecraft.wiki/w/Enchanting) clearing by copying them back to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}` |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:[`{...}`]}} | Fixes invalid [enchantment](https://minecraft.wiki/w/Enchanting) clearing by copying them back to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}` |
 | `1.20.5+` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer stores invalid data |
 </details>
 
@@ -69,7 +69,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`[{...}]`}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[`{...}`]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
 | `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{`Pages:[{...}]`}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true`, `keep_items:true`, `return_items:true`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
@@ -110,8 +110,8 @@ Uses an invisible [entity](https://minecraft.wiki/w/Entity) as a `base mob` and 
 | MC Version | DP Update | NBT Tag | Description | Display Entity |
 | :-: | :-: | :-: | :- | :-: |
 | `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData`:`{...}`}}}]} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item:{tag:{data:{`CustomEntityData`:{animations:`[{...}]`}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
-| `1.20.5+` | `v1.5.0+` | {item:{components:{"minecraft:custom_data":{`custom_entity_data`:{animations:`[{...}]`}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item:{tag:{data:{`CustomEntityData`:{animations:[`{...}`]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
+| `1.20.5+` | `v1.5.0+` | {item:{components:{"minecraft:custom_data":{`custom_entity_data`:{animations:[`{...}`]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
 
 **Other:**
 
