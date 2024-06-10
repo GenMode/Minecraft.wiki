@@ -2,9 +2,9 @@
 *Welcome to the Data API wiki*
 | Data API |
 | :-: |
-| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v1.4.1](https://modrinth.com/datapack/developer-resources/version/1.4.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.fandom.com/wiki/Java_Edition_1.16) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br> |
+| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.wiki/w/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v1.4.1](https://modrinth.com/datapack/developer-resources/version/1.4.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br> <br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br> |
 
-This datapack was made when I realized a lot of my API's features should be more accessible to the public. [Minecraft](https://minecraft.fandom.com/wiki/Minecraft) severely lacks tools for developers and with this I hope that issue will be at the very least lessened.
+[Minecraft](https://minecraft.wiki/w/Minecraft) severely lacks tools for developers and with this datapack I hope that issue can lessened.
 
 
 
@@ -23,8 +23,8 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) when item enters player's inventory |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to color [nbt tag](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) when item enters player's inventory |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
 </details>
 
 <details>
@@ -32,8 +32,8 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:`{...}`} | Sets custom tool [durability](https://minecraft.fandom.com/wiki/Durability) <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:# (optional)`, `Dbt:#`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomDurabilityData`:`{...}`}} | Sets custom tool [durability](https://minecraft.fandom.com/wiki/Durability) <br></br><br>Can use the following parameters:</br> <br>`base_durability:# (optional)`, `durability:#`</br> |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:`{...}`} | Sets custom tool [durability](https://minecraft.wiki/w/Durability) <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:# (optional)`, `Dbt:#`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomDurabilityData`:`{...}`}} | Sets custom tool [durability](https://minecraft.wiki/w/Durability) <br></br><br>Can use the following parameters:</br> <br>`base_durability:# (optional)`, `durability:#`</br> |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_damage":...` |
 </details>
 
@@ -42,14 +42,14 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:`[{...}]`}} | Fixes invalid [enchantment](https://minecraft.fandom.com/wiki/Enchanting) clearing by recopying them to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}` |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:`[{...}]`}} | Fixes invalid [enchantment](https://minecraft.wiki/w/Enchanting) clearing by recopying them to the `Enchantments:[..]` tag. Also adds an enchantment's name to the item's lore <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}` |
 | `1.20.5+` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer allows for false data |
 </details>
 
 <details>
 <summary> GUIs </summary>
 
-Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](https://minecraft.fandom.com/wiki/Marker) in the same location
+Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://minecraft.wiki/w/Marker) in the same location
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 
 **Scores: (run as Marker)**
@@ -91,33 +91,33 @@ Requires a [Barrel](https://minecraft.fandom.com/wiki/Barrel) and a [Marker](htt
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{CustomHatData:{`hat_<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.fandom.com/wiki/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
-| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{custom_hat_data:{`hat_<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.fandom.com/wiki/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
+| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{CustomHatData:{`hat_<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
+| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{custom_hat_data:{`hat_<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
 </details>
 
 <details>
 <summary> Mobs </summary>
 
-To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisible entity as the `base mob` and another to `display` the model with custom model data
+To make a custom [mob](https://minecraft.wiki/w/Mob) you need an invisible entity as the `base mob` and another to `display` the model with custom model data
 - In `v0.1 to 0.2` the `base mob` and the `display mob` (armor_stand) need to have equal scores on the scoreboard objectives `dev.MobUUID` & `dev.MobUUID2`
-- If you name a mob with a [Name Tag](https://minecraft.fandom.com/wiki/Name_Tag) the name will be displayed on the model as well
+- If you name a mob with a [Name Tag](https://minecraft.wiki/w/Name_Tag) the name will be displayed on the model as well
 - In `v1.3.0+` the `display mob` (item_display) is no longer teleported to the `base mob`, it now needs to be riding it instead
 
 **Animations:**
 
 | MC Version | DP Update | NBT Tag | Description | Display Entity |
 | :-: | :-: | :-: | :- | :-: |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData`:`{...}`}}}]} | Designates item data for [model](https://minecraft.fandom.com/wiki/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item:{tag:{data:{CustomEntityData:{`animations`:`[{...}]`}}}}} | Designates item data for [model](https://minecraft.fandom.com/wiki/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
-| `1.20.5+` | `v1.5.0+` | {item:{components:{"minecraft:custom_data":{custom_entity_data:{`animations`:`[{...}]`}}}}} | Designates item data for [model](https://minecraft.fandom.com/wiki/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
+| `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData`:`{...}`}}}]} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item:{tag:{data:{CustomEntityData:{`animations`:`[{...}]`}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
+| `1.20.5+` | `v1.5.0+` | {item:{components:{"minecraft:custom_data":{custom_entity_data:{`animations`:`[{...}]`}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
 
 **Other:**
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.fandom.com/wiki/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}` |
-| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.fandom.com/wiki/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}`, `track_color:1b` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_entity_data`:`{...}`}} | Other [tags](https://minecraft.fandom.com/wiki/Tutorials/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.fandom.com/wiki/Mob) <br></br><br>Can use the following parameters:</br><br>`custom_bucket_data:{...}`, `track_color:true` |
+| `1.20.2+` | `v1.3.0` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}` |
+| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}`, `track_color:1b` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_entity_data`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`custom_bucket_data:{...}`, `track_color:true` |
 </details>
 
 <details>
@@ -125,8 +125,8 @@ To make a custom [mob](https://minecraft.fandom.com/wiki/Mob) you need an invisi
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomRecordData`:`{...}`}} | Sets data for custom [music discs](https://minecraft.fandom.com/wiki/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_record_data`:`{...}`}} | Sets data for custom [music discs](https://minecraft.fandom.com/wiki/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomRecordData`:`{...}`}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_record_data`:`{...}`}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
 </details>
 
 <details>
@@ -137,9 +137,9 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `N/A` | `Demo Vid` | {data:{smelt_data:{`item`:`{...}`}}} | Merges [item](https://minecraft.fandom.com/wiki/Item) to output when [smelted](https://minecraft.fandom.com/wiki/Smelting)   |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_smelt_data`:`{...}`}} | Merges data to output when [smelted](https://minecraft.fandom.com/wiki/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `N/A` | `Demo Vid` | {data:{smelt_data:{`item`:`{...}`}}} | Merges [item](https://minecraft.wiki/w/Item) to output when [smelted](https://minecraft.wiki/w/Smelting)   |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:`{...}`}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_smelt_data`:`{...}`}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
 
 
@@ -150,23 +150,23 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 <details>
 <summary> Block Entities </summary>
 
-The following [blocks](https://minecraft.fandom.com/wiki/Block) can now be targeted with markers that have nbt data associated with them. 
+The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with markers that have nbt data associated with them. 
 
 Minecraft  can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data
 
 | MC Version | DP Update | Block | Important NBT Data <br>`v1.3.0+` |
 | :-: | :-: | :-: | :-: |
-| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.fandom.com/wiki/Anvil) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.fandom.com/wiki/Campfire) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.fandom.com/wiki/Cauldron)  | |
-| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) | |
-| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.fandom.com/wiki/Composter) | `{data:{output:{...}}}` |
-| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.fandom.com/wiki/Crafting_Table) | |
-| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.fandom.com/wiki/Enchanting_Table) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.fandom.com/wiki/Fletching_Table) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.fandom.com/wiki/Furnace) | `{data:{RecipeUsed:{}}}` |
-| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.fandom.com/wiki/Jukebox) | |
-| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.fandom.com/wiki/Smithing_Table) | `{data:{Items:[{...}]}}` |
+| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.wiki/w/Anvil) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.wiki/w/Campfire) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.wiki/w/Cauldron)  | |
+| `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) | |
+| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.wiki/w/Composter) | `{data:{output:{...}}}` |
+| `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.wiki/w/Crafting_Table) | |
+| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.wiki/w/Enchanting_Table) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.wiki/w/Fletching_Table) | `{data:{Items:[{...}]}}` |
+| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.wiki/w/Furnace) | `{data:{RecipeUsed:{}}}` |
+| `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.wiki/w/Jukebox) | |
+| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.wiki/w/Smithing_Table) | `{data:{Items:[{...}]}}` |
 </details>
 
 
@@ -179,7 +179,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.fandom.com/wiki/Attribute) that persists even after death | {`name`:`"..."`, `set`:`...`} |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists even after death | {`name`:`"..."`, `set`:`...`} |
 </details>
 
 <details>
@@ -195,8 +195,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.fandom.com/wiki/Function) (must be included in the code) |
-| `1.20.2` | `v1.3.0 to v1.3.1` | data_api:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.fandom.com/wiki/Function) (must be included in the code) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.wiki/w/Function) (must be included in the code) |
+| `1.20.2` | `v1.3.0 to v1.3.1` | data_api:run/commands/feedback_null | Disable the feedback text from a [function](https://minecraft.wiki/w/Function) (must be included in the code) |
 | `1.20.3+` | `BROKEN` | REMOVED | New feedback text now runs before `function` instead of after |
 </details>
 
@@ -205,8 +205,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an [item](https://minecraft.fandom.com/wiki/Item) to drop from a specified slot in a player (or entity)'s inventory |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/drop_item | {slot:"`<armor\|container\|weapon>`.`...`"} | Set an [item](https://minecraft.fandom.com/wiki/Item) to drop from a specified slot in a player (or entity)'s inventory |
+| `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`armor`\|`container`\|`weapon`.`...` | | Set an [item](https://minecraft.wiki/w/Item) to drop from a specified slot in a player (or entity)'s inventory |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/drop_item | {slot:"`<armor\|container\|weapon>`.`...`"} | Set an [item](https://minecraft.wiki/w/Item) to drop from a specified slot in a player (or entity)'s inventory |
 </details>
 
 <details> 
@@ -214,10 +214,10 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.fandom.com/wiki/Loot_table) or [particle effects](https://minecraft.fandom.com/wiki/Particles) (run as entity) |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/item | Removes 1 from an [item](https://minecraft.fandom.com/wiki/Item) entity's `Count` |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/remove_item | Removes 1 from an [item](https://minecraft.fandom.com/wiki/Item) entity's `Count` |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/entity | Kills an entity without [loot](https://minecraft.wiki/w/Loot_table) or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/remove_entity | Kills an entity without [loot](https://minecraft.wiki/w/Loot_table) or [particle effects](https://minecraft.wiki/w/Particles) (run as entity) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/item | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `Count` |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/remove_item | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `Count` |
 </details>
 
 <details>
@@ -225,7 +225,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/tag_thrower | Tags an [item](https://minecraft.fandom.com/wiki/Item)'s thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/tag_thrower | Tags an [item](https://minecraft.wiki/w/Item)'s thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
 | `1.20.2+` | `VANILLA` | REMOVED | Made obsolete by `macros` |
 </details>
 
@@ -239,7 +239,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.fandom.com/wiki/Dye) colors |
+| `1.20.2+` | `v1.3.0+` | data_api:function/dye_randomly | Randomly dye an item one of the [dye](https://minecraft.wiki/w/Dye) colors |
 </details>
 
 <details>
@@ -247,7 +247,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | minecraft:food_preset/... | Sets the `"minecraft:food"` data of a [consumable](https://minecraft.fandom.com/wiki/Food) item from vanilla minecraft |
+| `1.20.5+` | `v1.5.0+` | minecraft:food_preset/... | Sets the `"minecraft:food"` data of a [consumable](https://minecraft.wiki/w/Food) item from vanilla minecraft |
 </details>
 
 <details>
@@ -255,9 +255,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) colors |
-| `1.20.5+` | `v1.5.0+` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.fandom.com/wiki/Dye) or [potion](https://minecraft.fandom.com/wiki/Effect_colors/Potions_table) colors |
+| `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
+| `1.20.5+` | `v1.5.0+` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.wiki/w/Dye) or [potion](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
 </details>
 
 <details>
@@ -265,8 +265,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.fandom.com/wiki/Item)'s `count` nbt |
-| `1.20.2+` | `v1.3.0+` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.fandom.com/wiki/Item)'s `count` nbt |
+| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
+| `1.20.2+` | `v1.3.0+` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
 </details>
 
 <details>
@@ -274,8 +274,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/... | Set an item's CustomPotionColor based on [effect](https://minecraft.fandom.com/wiki/Effect_colors/Potions_table) colors |
-| `1.20.5+` | `v1.5.0+` | REMOVED | [item modifiers](https://minecraft.fandom.com/wiki/Item_modifier) now set data instead of merge(?) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/... | Set an item's CustomPotionColor based on [effect](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
+| `1.20.5+` | `v1.5.0+` | REMOVED | [item modifiers](https://minecraft.wiki/w/Item_modifier) now set data instead of merge(?) |
 </details>
 
 
@@ -288,8 +288,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:1b`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to be placed in a [chiseled bookshelf](https://minecraft.fandom.com/wiki/Chiseled_Bookshelf) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:1b`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](hhttps://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
 </details>
 
 <details>
@@ -297,9 +297,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:`{...}`}} | Sets an use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:`{...}`}} | Sets an use function for any [item](https://minecraft.wiki/w/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
 
-*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
+*The hand of the last [item](https://minecraft.wiki/w/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
 
 <details>
@@ -307,9 +307,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consume`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consume`:`{...}`}} | Sets a use function for any [item](https://minecraft.wiki/w/Item) type <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
 
-*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "consumed" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
+*The hand of the last [item](https://minecraft.wiki/w/Item) "consumed" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
 
 <details>
@@ -317,8 +317,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`inv_drop:1b`}} | The [item](https://minecraft.fandom.com/wiki/Item) falls out of the player's inventory |
-| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`drops_from_inventory:true`}} | The [item](https://minecraft.fandom.com/wiki/Item) falls out of the player's inventory |
+| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`inv_drop:1b`}} | The [item](https://minecraft.wiki/w/Item) falls out of the player's inventory |
+| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`drops_from_inventory:true`}} | The [item](https://minecraft.wiki/w/Item) falls out of the player's inventory |
 </details>
 
 <details>
@@ -326,9 +326,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.fandom.com/wiki/Effect) of vanilla foods when consumed |
-| `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.fandom.com/wiki/Saturation) when consumed |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{Effects:[{`id:"dev:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
+| `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.wiki/w/Saturation) when consumed |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{...}` |
 </details>
 
@@ -337,9 +337,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.fandom.com/wiki/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.fandom.com/wiki/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.fandom.com/wiki/Item) `invulnerable` when set on fire |
+| `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.wiki/w/Item) `invulnerable` when set on fire |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:fire_resistant":{}` |
 </details>
 
@@ -348,7 +348,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `slot:...`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a use function for any [item](https://minecraft.wiki/w/Item) type <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `slot:...`, `summon:"..."` |
 </details>
 
 <details>
@@ -356,12 +356,12 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | Deletes [item](https://minecraft.fandom.com/wiki/Item) when dropped or spawned in |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.fandom.com/wiki/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.fandom.com/wiki/Commands) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
-| `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:`{...}`}} | Summons an [entity](https://minecraft.fandom.com/wiki/Entity) when the [item](https://minecraft.fandom.com/wiki/Item) is dropped or spawned <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | Deletes [item](https://minecraft.wiki/w/Item) when dropped or spawned in |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.wiki/w/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned |
+| `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:`{...}`}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:`{...}`}} | Sets a use function for any [item](https://minecraft.wiki/w/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
 </details>
 
 <details>
@@ -369,8 +369,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`compost`:`...`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to interact with the [composter](https://minecraft.fandom.com/wiki/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
-| `1.20.5+` | `v1.5.0+` | {data:{`compost`:`...`}} | Allows [item](https://minecraft.fandom.com/wiki/Item) to interact with the [composter](https://minecraft.fandom.com/wiki/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`compost`:`...`}} | Allows [item](https://minecraft.wiki/w/Item) to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
+| `1.20.5+` | `v1.5.0+` | {data:{`compost`:`...`}} | Allows [item](https://minecraft.wiki/w/Item) to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
 </details>
 
 <details>
@@ -378,7 +378,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If [item](https://minecraft.fandom.com/wiki/Item)'s `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.fandom.com/wiki/Item_Frame) |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If [item](https://minecraft.wiki/w/Item)'s `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.wiki/w/Item_Frame) |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_name":"..."` |
 </details>
 
@@ -396,9 +396,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being worn by [entities](https://minecraft.fandom.com/wiki/Entity) |
-| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being worn by [entities](https://minecraft.fandom.com/wiki/Entity) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being worn by [entities](https://minecraft.fandom.com/wiki/Entity) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:1b`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
+| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:1b`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
 </details>
 
 <details>
@@ -406,9 +406,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:1b`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents [item](https://minecraft.fandom.com/wiki/Item_Frame) from being used as [fuel](https://minecraft.fandom.com/wiki/Smelting#Fuel) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:1b`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:1b`}} | Prevents [item](https://minecraft.wiki/w/Item) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
 </details>
 
 <details>
@@ -416,7 +416,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.fandom.com/wiki/Item) from stacking with other items of the same kind |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items of the same kind |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
 </details>
 
@@ -425,9 +425,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:`{...}`}} | Returns a specified [item](https://minecraft.fandom.com/wiki/Item) when consumed, `minecraft:stick`</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:`{...}`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed, `minecraft:stick`</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
 </details>
 
 <details>
@@ -435,10 +435,10 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.fandom.com/wiki/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:`{...}`}} | Sets a use function for any [item](https://minecraft.fandom.com/wiki/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:`{...}`}} | Sets a use function for any [item](https://minecraft.wiki/w/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
 
-*The hand of the last [item](https://minecraft.fandom.com/wiki/Item) "used" will be stored on the [scoreboard](https://minecraft.fandom.com/wiki/Scoreboard) objective: `item.HandUsed`*
+*The hand of the last [item](https://minecraft.wiki/w/Item) "used" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
 
 
@@ -451,8 +451,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.1 to v0.2` | dev.MaxHealth | Modify the max_health [attribute](https://minecraft.fandom.com/wiki/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
-| `1.20.2+` | `v1.3.0+` | CHANGED | Has been turned into a [function](https://minecraft.fandom.com/wiki/Function) instead |
+| `1.17 to 1.20.2` | `v0.1 to v0.2` | dev.MaxHealth | Modify the max_health [attribute](https://minecraft.wiki/w/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
+| `1.20.2+` | `v1.3.0+` | CHANGED | Has been turned into a [function](https://minecraft.wiki/w/Function) instead |
 </details>
 
 <details>
@@ -460,8 +460,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.20 to 1.20.2` | `v0.2` | dev.DsplLight | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
-| `1.20.2+` | `v1.3.0` | match.Brightness | Set [display](https://minecraft.fandom.com/wiki/Display) entity's [light level](https://minecraft.fandom.com/wiki/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.20 to 1.20.2` | `v0.2` | dev.DsplLight | Set [display](https://minecraft.wiki/w/Display) entity's [light level](https://minecraft.wiki/w/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.20.2+` | `v1.3.0` | match.Brightness | Set [display](https://minecraft.wiki/w/Display) entity's [light level](https://minecraft.wiki/w/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
 </details>
 
 <details>
@@ -469,8 +469,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
-| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.fandom.com/wiki/Light_Block) where the entity is standing; level depends on the score |
+| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing; level depends on the score |
+| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing; level depends on the score |
 </details>
 
 
@@ -483,8 +483,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/attributes/`...` | Checks if [entity](https://minecraft.fandom.com/wiki/Entity) has a specified [attribute](https://minecraft.fandom.com/wiki/Attribute) |
-| `1.20.2+` | `v1.3.0+` | data_api:attributes/`...` | Checks if [entity](https://minecraft.fandom.com/wiki/Entity) has a specified [attribute](https://minecraft.fandom.com/wiki/Attribute) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/attributes/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has a specified [attribute](https://minecraft.wiki/w/Attribute) |
+| `1.20.2+` | `v1.3.0+` | data_api:attributes/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has a specified [attribute](https://minecraft.wiki/w/Attribute) |
 </details>
 
 <details>
@@ -492,8 +492,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if [entity](https://minecraft.fandom.com/wiki/Entity) has specified potion [effect](https://minecraft.fandom.com/wiki/Effect) |
-| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if [entity](https://minecraft.fandom.com/wiki/Entity) has specified potion [effect](https://minecraft.fandom.com/wiki/Effect) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has specified potion [effect](https://minecraft.wiki/w/Effect) |
 </details>
 
 <details>
@@ -501,10 +501,10 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.1` | dev:entity_properties/flags/`...` | Checks the specified state of an [entity](https://minecraft.fandom.com/wiki/Entity) <br></br><br>Can use the following parameters:</br> <br>`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
-| `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/`...` | Checks the specified state of an [entity](https://minecraft.fandom.com/wiki/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`,`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:flags/`...` | Checks the specified state of an [entity](https://minecraft.fandom.com/wiki/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming` |,
-| `1.20.5+` | `v1.5.0+` | data_api:flags/`...` | Checks the specified state of an [entity](https://minecraft.fandom.com/wiki/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_scared`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming`, `on_fire` |
+| `1.16 to 1.20.2` | `v0.1` | dev:entity_properties/flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
+| `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`,`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming` |,
+| `1.20.5+` | `v1.5.0+` | data_api:flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_scared`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming`, `on_fire` |
 </details>
 
 <details>
@@ -512,8 +512,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's [light](https://minecraft.fandom.com/wiki/Light) level is either a specific value, above a specific value, or below a specific value |
-| `1.20.2+` | `v1.3.0+` | data_api:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's [light](https://minecraft.fandom.com/wiki/Light) level is either a specific value, above a specific value, or below a specific value |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's [light](https://minecraft.wiki/w/Light) level is either a specific value, above a specific value, or below a specific value |
+| `1.20.2+` | `v1.3.0+` | data_api:location_check/light/`<is\|max\|min>`_`...` | Checks if the current location's [light](https://minecraft.wiki/w/Light) level is either a specific value, above a specific value, or below a specific value |
 </details>
 
 <details>
@@ -535,10 +535,10 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.fandom.com/wiki/Item_(entity)) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`loadup` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets a list of functions for an [item frame](https://minecraft.fandom.com/wiki/Item_Frame) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.fandom.com/wiki/Player) to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.fandom.com/wiki/Villager) to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
+| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`loadup` |
+| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets a list of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
+| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
+| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run under certain conditions <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
 </details>
 
 
