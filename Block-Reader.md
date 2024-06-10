@@ -2,7 +2,7 @@
 *Welcome to the Block Reader wiki*
 | Block Reader |
 |:-:|
-| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.fandom.com/wiki/Data_pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.2.1](https://modrinth.com/datapack/block-reader/version/1.2.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.fandom.com/wiki/Java_Edition_1.17) - [1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/block-reader)</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
+| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.2.1](https://modrinth.com/datapack/block-reader/version/1.2.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [1.20](hhttps://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/block-reader)</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
@@ -32,8 +32,8 @@ This should be compatible with all projects, but it's not perfect. All incompati
 
 | MC Version | DP Update | Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
-| `1.20.2+` | `v1.2.0+` | data.BLOCK | Allows an [entity](https://minecraft.fandom.com/wiki/Entity) to have its name displayed when looked at |
+| `1.17 to 1.20.2` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
+| `1.20.2+` | `v1.2.0+` | data.BLOCK | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
 </details>
 
 <br></br>
@@ -42,7 +42,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 <details>
 <summary> Block Reading </summary>
 
-If you hover over a [block](https://minecraft.fandom.com/wiki/Block) it will display the name of it on your screen
+If you hover over a [block](https://minecraft.wiki/w/Block) it will display the name of it on your screen
 </details>
 
 
