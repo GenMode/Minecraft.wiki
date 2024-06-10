@@ -275,7 +275,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/... | Set an item's CustomPotionColor based on [effect](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/... | Set an item's `CustomPotionColor` based on [effect](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
 | `1.20.5+` | `v1.5.0+` | REMOVED | [item modifiers](https://minecraft.wiki/w/Item_modifier) now set data instead of merge(?) |
 </details>
 
