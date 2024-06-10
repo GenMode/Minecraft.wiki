@@ -181,7 +181,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists even after death | {`name`:`"..."`, `set`:`...`} |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
 </details>
 
 <details>
