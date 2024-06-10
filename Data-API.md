@@ -98,7 +98,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 <details>
 <summary> Mobs </summary>
 
-To make a custom [mob](https://minecraft.wiki/w/Mob) you need an invisible entity as the `base mob` and another to `display` the model with custom model data
+To make a custom [mob](https://minecraft.wiki/w/Mob) you need an invisible entity as the `base mob` and another to `display` the model with `custom_model_data`
 - In `v0.1 to 0.2` the `base mob` and the `display mob` (armor_stand) need to have equal scores on the scoreboard objectives `dev.MobUUID` & `dev.MobUUID2`
 - If you name a mob with a [Name Tag](https://minecraft.wiki/w/Name_Tag) the name will be displayed on the model as well
 - In `v1.3.0+` the `display mob` (item_display) is no longer teleported to the `base mob`, it now needs to be riding it instead
