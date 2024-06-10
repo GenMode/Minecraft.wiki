@@ -70,7 +70,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[`{...}`]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
-| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{`Pages:[{...}]`}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true`, `keep_items:true`, `return_items:true`, `store_items:true` |
+| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{Pages:[`{...}`]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true`, `keep_items:true`, `return_items:true`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
