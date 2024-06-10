@@ -63,14 +63,14 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 **NBT Tags: (Item)**
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`1b`, `"button"` |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`true`, `"button"` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`true`, `"button"` |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`[{...}]`}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:1b`, `DefaultHome:1b`, `KeepItems:1b`, `ReturnItems:1b`, `StoreItems:1b` |
-| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{`Pages:[{...}]`}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:1b`, `default_home:1b`, `keep_items:1b`, `return_items:1b`, `store_items:1b` |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`[{...}]`}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
+| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{`Pages:[{...}]`}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true`, `keep_items:true`, `return_items:true`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
@@ -116,7 +116,7 @@ To make a custom [mob](https://minecraft.wiki/w/Mob) you need an invisible entit
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.2+` | `v1.3.0` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}` |
-| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}`, `track_color:1b` |
+| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data:{`CustomEntityData`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`CustomBucketData:{...}`, `track_color:true` |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_entity_data`:`{...}`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`custom_bucket_data:{...}`, `track_color:true` |
 </details>
 
@@ -288,7 +288,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:1b`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:true`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](hhttps://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
 </details>
 
@@ -317,7 +317,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`inv_drop:1b`}} | The [item](https://minecraft.wiki/w/Item) falls out of the player's inventory |
+| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`inv_drop:true`}} | The [item](https://minecraft.wiki/w/Item) falls out of the player's inventory |
 | `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`drops_from_inventory:true`}} | The [item](https://minecraft.wiki/w/Item) falls out of the player's inventory |
 </details>
 
@@ -337,9 +337,9 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:1b`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`fireproof:1b`}} | Makes [item](https://minecraft.wiki/w/Item) `invulnerable` when set on fire |
+| `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:true`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:true`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`fireproof:true`}} | Makes [item](https://minecraft.wiki/w/Item) `invulnerable` when set on fire |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:fire_resistant":{}` |
 </details>
 
@@ -356,7 +356,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:1b`}} | Deletes [item](https://minecraft.wiki/w/Item) when dropped or spawned in |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:true`}} | Deletes [item](https://minecraft.wiki/w/Item) when dropped or spawned in |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:`{...}`}} | When dropped or spawned the [item](https://minecraft.wiki/w/Item) will copy from the data provided <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned |
 | `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned |
@@ -396,8 +396,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:1b`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
-| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:1b`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
+| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being worn by [entities](https://minecraft.wiki/w/Entity) |
 </details>
 
@@ -406,8 +406,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:1b`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:1b`}} | Prevents [item](https://minecraft.wiki/w/Item) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:true`}} | Prevents [item](https://minecraft.wiki/w/Item) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
 </details>
 
@@ -416,7 +416,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:1b`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items of the same kind |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items of the same kind |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
 </details>
 
@@ -435,7 +435,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:1b`, `disable_riding:1b`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:`{...}`}} | Sets a use function for an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:`{...}`}} | Sets a use function for any [item](https://minecraft.wiki/w/Item) type <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
 
 *The hand of the last [item](https://minecraft.wiki/w/Item) "used" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
