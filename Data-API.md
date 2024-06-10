@@ -91,8 +91,8 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{CustomHatData:{`hat_<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
-| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{custom_hat_data:{`hat_<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
+| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{`CustomHatData`:{hat_`<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
+| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`custom_hat_data`:{hat_`<on\|off>`:`{...}`}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
 </details>
 
 <details>
