@@ -224,7 +224,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/tag_thrower | Tags an [item](https://minecraft.wiki/w/Item)'s thrower with `dev.TempThrower` to be targeted. Must be removed when done (run as item entity)  |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/tag_thrower | Tags an [item](https://minecraft.wiki/w/Item)'s thrower with `dev.TempThrower` to be targeted. Must be removed when finished (run as item entity)  |
 | `1.20.2+` | `VANILLA` | REMOVED | Made obsolete by `macros` |
 </details>
 
