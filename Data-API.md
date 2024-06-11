@@ -240,7 +240,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:function/dye_randomly | Seta a random [dye](https://minecraft.wiki/w/Dye) color to an item |
+| `1.20.2+` | `v1.3.0+` | data_api:function/dye_randomly | Seta a random [dye](https://minecraft.wiki/w/Dye) color |
 </details>
 
 <details>
