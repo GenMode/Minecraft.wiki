@@ -154,8 +154,6 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 
 The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with markers that have nbt data associated with them. 
 
-Minecraft  can't be targeted in a range or have their location selected. Now when placing down some blocks a Marker will also be placed on its location as well. The Marker can be selected by its nbt data
-
 | MC Version | DP Update | Block | Important NBT Data <br>`v1.3.0+` |
 | :-: | :-: | :-: | :-: |
 | `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.wiki/w/Anvil) | `{data:{Items:[{...}]}}` |
