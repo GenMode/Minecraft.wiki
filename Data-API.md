@@ -417,7 +417,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items of the same kind |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
 </details>
 
