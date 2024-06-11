@@ -98,7 +98,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 <details>
 <summary> Mobs </summary>
 
-Uses an invisible [entity](https://minecraft.wiki/w/Entity) as a `base mob` and another entity to `display` a [model](https://minecraft.fandom.com/wiki/Model) with `custom_model_data`
+Uses an invisible [entity](https://minecraft.wiki/w/Entity) as a `base mob` and another entity to `display` a [model](https://minecraft.wiki/w/Model) with `custom_model_data`
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob `(armor_stand)` need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.3.0+` the display mob `(item_display)` is no longer teleported to the base mob, it's now riding it instead
@@ -514,8 +514,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:random_chance/`...`\_of\_20 | Is true between at [random](https://minecraft.wiki/w/Predicate) two values |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:random_chance/`...`\_of\_20 | Is true between at [random](https://minecraft.fandom.com/wiki/Predicate) two values |
-| `1.20.5+` | `v1.5.0+` | data_api:random_chance/`...`\_of\_100 | Is true between at [random](https://minecraft.fandom.com/wiki/Predicate) two values |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:random_chance/`...`\_of\_20 | Is true between at [random](https://minecraft.wiki/w/Predicate) two values |
+| `1.20.5+` | `v1.5.0+` | data_api:random_chance/`...`\_of\_100 | Is true between at [random](https://minecraft.wiki/w/Predicate) two values |
 </details>
 
 
