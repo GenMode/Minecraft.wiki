@@ -349,7 +349,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `slot:...`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:`{...}`}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `summon:"..."` |
 </details>
 
 <details>
