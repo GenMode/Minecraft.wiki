@@ -289,8 +289,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:true`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](hhttps://minecraft.wiki/w/Item) to be placed in a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:true`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](hhttps://minecraft.wiki/w/Item) to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
 </details>
 
 <details>
