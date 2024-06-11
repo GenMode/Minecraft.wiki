@@ -42,7 +42,7 @@ Stops [shader based](https://jeqo.net/guide/armor/) custom armor textures from b
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:[`{...}`]}} | Fixes invalid [enchantment](https://minecraft.wiki/w/Enchanting) clearing by copying them back to the `Enchantments:[...]` tag <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}` |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:[`{...}`]}} | Copies data to [enchantments](https://minecraft.wiki/w/Enchanting) tag to fix clearing of invalid enchantments <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:#}`, `{Name:'{"...":"..."}'}` |
 | `1.20.5+` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer stores invalid data |
 </details>
 
