@@ -513,7 +513,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:random_chance/`...`\_of\_20 | Is true between at [[random](https://minecraft.wiki/w/Predicate)](https://minecraft.fandom.com/wiki/Predicate) two values |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:random_chance/`...`\_of\_20 | Is true between at [random](https://minecraft.wiki/w/Predicate) two values |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:random_chance/`...`\_of\_20 | Is true between at [random](https://minecraft.fandom.com/wiki/Predicate) two values |
 | `1.20.5+` | `v1.5.0+` | data_api:random_chance/`...`\_of\_100 | Is true between at [random](https://minecraft.fandom.com/wiki/Predicate) two values |
 </details>
