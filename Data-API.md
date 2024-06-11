@@ -189,7 +189,7 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `"0"` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br>, |
+| `1.20.2+` | `v1.3.0+` | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br>, |
 </details>
 
 <details>
