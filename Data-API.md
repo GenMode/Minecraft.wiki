@@ -504,8 +504,8 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:location_check/light/`<is\|max\|min>`_`...` | Checks if location's [light](https://minecraft.wiki/w/Light) level is `above\|below\|is` a specific value |
-| `1.20.2+` | `v1.3.0+` | data_api:location_check/light/`<is\|max\|min>`_`...` | Checks if location's [light](https://minecraft.wiki/w/Light) level is `above\|below\|is` a specific value |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:location_check/light/`<is\|max\|min>`_`...` | Checks if location's [light](https://minecraft.wiki/w/Light) level is above, below, or matches a specific value |
+| `1.20.2+` | `v1.3.0+` | data_api:location_check/light/`<is\|max\|min>`_`...` | Checks if location's [light](https://minecraft.wiki/w/Light) level is above, below, or matches a specific value |
 </details>
 
 <details>
