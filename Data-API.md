@@ -448,15 +448,6 @@ Minecraft  can't be targeted in a range or have their location selected. Now whe
 ### Objectives
 
 <details>
-<summary> Attribute </summary>
-
-| MC Version | DP Update | Objective | Description |
-| :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.1 to v0.2` | dev.MaxHealth | Modify the max_health [attribute](https://minecraft.wiki/w/Attribute) of player. Use `/function dev:run/entities/player/attributes/max_health/recalculate` to update |
-| `1.20.2+` | `v1.3.0+` | CHANGED | Has been turned into a [function](https://minecraft.wiki/w/Function) instead |
-</details>
-
-<details>
 <summary> Match Brightness </summary>
 
 | MC Version | DP Update | Objective | Description |
