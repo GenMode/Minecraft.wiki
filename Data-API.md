@@ -306,7 +306,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consume`:{`...`}}} | Sets a consume function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`consume`:{`...`}}} | Sets a consume function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
 
 *The hand of the last [item](https://minecraft.wiki/w/Item) "consumed" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
@@ -435,7 +435,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, ``run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
 
 *The hand of the last [item](https://minecraft.wiki/w/Item) "used" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
