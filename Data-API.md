@@ -395,9 +395,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:true`}} | Prevents `item` from being worn by [entities](https://minecraft.wiki/w/Entity) |
-| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:true`}} | Prevents `item` from being worn by [entities](https://minecraft.wiki/w/Entity) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents `item` from being worn by [entities](https://minecraft.wiki/w/Entity) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item  |
+| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
 </details>
 
 <details>
