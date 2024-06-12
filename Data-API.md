@@ -19,7 +19,7 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 <details>
 <summary> Armor Color </summary>
 
-Stops the breaking of [shader based](https://jeqo.net/guide/armor/) custom armor textures
+Stops dye-crafting from breaking [shader based](https://jeqo.net/guide/armor/) custom armor textures
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
