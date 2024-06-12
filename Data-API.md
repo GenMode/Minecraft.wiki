@@ -153,7 +153,7 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 <details>
 <summary> Block Entities </summary>
 
-The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with markers that have `nbt data` associated with them 
+The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using markers with associated nbt data
 
 | MC Version | DP Update | Block | Important NBT Data <br>`v1.3.0+` |
 | :-: | :-: | :-: | :-: |
