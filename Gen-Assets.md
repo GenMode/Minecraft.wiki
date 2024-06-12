@@ -26,8 +26,8 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | Version ID | Release Data | Changelog |
 | :-: | :-: | :- |
 | `1.15v0.0` | `Jun-30th-2020` | Added support for [Personal Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
-| `1.16v0.1` | `Jun-30th-2020` | Renamed to "GenData Resources" • Added support for [REDACTED]() |
-| `1.16v0.2` | `Jul-6th-2020` | Renamed to "GenData Textures" • Added support for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.16v0.1` | `Jun-30th-2020` | Renamed to "GenData Resources" • added support for [REDACTED]() |
+| `1.16v0.2` | `Jul-6th-2020` | Renamed to "GenData Textures" • added support for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.16v0.3` | `Aug-7th-2020` | Added support for [Player Commands](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
 | `1.16v0.4` | `Aug-29th-2020` | Updated textures for [Handheld Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
 | `1.16v0.5` | `Sep-5th-2020` | Added support for [Armored Elytras](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) |
@@ -42,7 +42,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.17v1.4` | `Oct-24th-2021` | Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
 | `1.17v1.5` | `Mar-6th-2022` | Updated textures for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
 | `1.17v1.6` | `Apr-23rd-2022` | Added support for [Dog Traits](https://www.planetminecraft.com/data-pack/dog-stats-april-fools/) |
-| `1.17v1.7` | `Apr-23rd-2022` | Renamed to "Datapack Resources" • Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
+| `1.17v1.7` | `Apr-23rd-2022` | Renamed to "Datapack Resources" • updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
 | `1.17v1.8` | `May-5th-2022` | Updated textures for [Server Utilities](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
 | `1.18v1.9` | `May-14th-2022` | Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
 | `1.18v2.0` | `May-23rd-2022` | Updated textures for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
