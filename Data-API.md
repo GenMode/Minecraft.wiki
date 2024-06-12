@@ -98,7 +98,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 <details>
 <summary> Mobs </summary>
 
-Uses an invisible [entity](https://minecraft.wiki/w/Entity) as a `base mob` and another entity to `display` a [model](https://minecraft.wiki/w/Model) with `custom_model_data`
+Uses an invisible entity as a `base mob` and another entity to `display` a [model](https://minecraft.wiki/w/Model) with `custom_model_data`
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob `(armor_stand)` need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.3.0+` the display mob `(item_display)` is no longer teleported to the base mob, it's now riding it instead
@@ -473,8 +473,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/attributes/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has a specified [attribute](https://minecraft.wiki/w/Attribute) |
-| `1.20.2+` | `v1.3.0+` | data_api:attributes/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has a specified [attribute](https://minecraft.wiki/w/Attribute) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.wiki/w/Attribute) |
+| `1.20.2+` | `v1.3.0+` | data_api:attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.wiki/w/Attribute) |
 </details>
 
 <details>
@@ -482,8 +482,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has specified potion [effect](https://minecraft.wiki/w/Effect) |
-| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if [entity](https://minecraft.wiki/w/Entity) has specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if entity has specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if entity has specified potion [effect](https://minecraft.wiki/w/Effect) |
 </details>
 
 <details>
