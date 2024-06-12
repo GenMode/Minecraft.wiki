@@ -426,7 +426,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:`{...}`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed, `minecraft:stick`</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:`{...}`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
 </details>
 
 <details>
