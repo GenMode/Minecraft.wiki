@@ -543,8 +543,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | Pack Version | Command | Description | Macro Arguments |
 | :-: | :- | :- | :-: | 
-| `v0.0 to v0.1` | /function dev:settings | Summons `settings book` | |
-| `v0.2` | /function settings:data_api | Summons `settings book` | |
+| `v0.0 to v0.1` | /function dev:settings | Summons a `settings book` | |
+| `v0.2` | /function settings:data_api | Summons a `settings book` | |
 | `v1.3.0+` | /function gamerule:data_api/developer_mode | Toggles `"developer mode"` | {`set`:`"<true\|false>"`} |
 </details>
 
