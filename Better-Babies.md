@@ -68,7 +68,7 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | `1.20v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.wiki/w/Wolf), added petting |
 | `1.20v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
 | `1.20v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.wiki/w/Bee) sometimes won't fly |
-| `1.20v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • Minor compatibility `bug` fixes • Transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [`cat`, `parrot`] |
+| `1.20v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • minor compatibility `bug` fixes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [`cat`, `parrot`] |
 | `1.20v0.7.1` | `May-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` |
 | `1.20v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
 </details>
