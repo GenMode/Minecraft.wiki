@@ -357,7 +357,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:{`...`}}} | Copies from the data provided to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:{`...`}}} | Copies from provided data to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
 | `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
