@@ -460,8 +460,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>[Light level](https://minecraft.wiki/w/Light) depends on the score</br> |
-| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>[Light level](https://minecraft.wiki/w/Light) depends on the score</br> |
+| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
+| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
 </details>
 
 
