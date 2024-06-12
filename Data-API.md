@@ -246,7 +246,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | minecraft:food_preset/... | Sets the `"minecraft:food"` data of an [item](https://minecraft.wiki/w/Food) from vanilla minecraft |
+| `1.20.5+` | `v1.5.0+` | minecraft:food_preset/`...` | Sets the `"minecraft:food"` data of an [item](https://minecraft.wiki/w/Food) from vanilla minecraft |
 </details>
 
 <details>
@@ -254,9 +254,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/... | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
-| `1.20.5+` | `v1.5.0+` | data_api:function/set_color/... | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
+| `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
+| `1.20.5+` | `v1.5.0+` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
 </details>
 
 <details>
@@ -273,7 +273,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/... | Set an item's `CustomPotionColor` based on [effect](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/`...` | Set an item's `CustomPotionColor` based on [effect](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
 | `1.20.5+` | `v1.5.0+` | REMOVED | item [modifiers](https://minecraft.wiki/w/Item_modifier) now set data instead of merge(?) |
 </details>
 
