@@ -491,10 +491,10 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.1` | dev:entity_properties/flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
-| `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`,`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming` |,
-| `1.20.5+` | `v1.5.0+` | data_api:flags/`...` | Checks the specified state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_scared`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming`, `on_fire` |
+| `1.16 to 1.20.2` | `v0.1` | dev:entity_properties/flags/`...` | Checks the state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
+| `1.16 to 1.20.2` | `v0.2` | dev:entity_properties/flags/`...` | Checks the state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`,`is_baby`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_sitting`, `is_sneaking` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:flags/`...` | Checks the state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_been_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_on_fire`, `is_riding`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming` |,
+| `1.20.5+` | `v1.5.0+` | data_api:flags/`...` | Checks the state of an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br> <br>`has_bred`, `is_baby`, `is_crouching`, `is_dead`, `is_hurt`, `is_moving`, `is_riding`, `is_scared`, `is_sitting`, `is_sleeping`, `is_sneaking`, `is_sprinting`, `is_swimming`, `on_fire` |
 </details>
 
 <details>
