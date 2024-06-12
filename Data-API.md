@@ -101,8 +101,8 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 
 Uses an invisible entity as a `base mob` and another entity to `display` a [model](https://minecraft.wiki/w/Model) with `custom_model_data`
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
-- In `v0.1 to 0.2` the base mob and the display mob `(armor_stand)` need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
-- In `v1.3.0+` the display mob `(item_display)` is no longer teleported to the base mob, it's now riding it instead
+- In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
+- In `v1.3.0+` the display mob ([item_display](https://minecraft.wiki/w/Item_Display)) is no longer teleported to the base mob, it's now riding it instead
 
 
 
