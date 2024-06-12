@@ -405,9 +405,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:true`}} | Prevents [item](https://minecraft.wiki/w/Item) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents [item](https://minecraft.wiki/w/Item_Frame) from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
 </details>
 
 <details>
