@@ -482,8 +482,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if entity has specified potion [effect](https://minecraft.wiki/w/Effect) |
-| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if entity has specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if entity has a specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if entity has a specified potion [effect](https://minecraft.wiki/w/Effect) |
 </details>
 
 <details>
