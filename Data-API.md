@@ -450,8 +450,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.20 to 1.20.2` | `v0.2` | dev.DsplLight | Set [display entity](https://minecraft.wiki/w/Display)'s [light level](https://minecraft.wiki/w/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
-| `1.20.2+` | `v1.3.0` | match.Brightness | Set [display entity](https://minecraft.wiki/w/Display)'s [light level](https://minecraft.wiki/w/Light) based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.20 to 1.20.2` | `v0.2` | dev.DsplLight | Set [display entity](https://minecraft.wiki/w/Display)'s brightness level based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.20.2+` | `v1.3.0` | match.Brightness | Set [display entity](https://minecraft.wiki/w/Display)'s brightness level based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
 </details>
 
 <details>
