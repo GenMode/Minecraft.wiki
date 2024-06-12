@@ -57,8 +57,9 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev.GUI | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..9` swaps to designated page</br> |
 | `1.20.2+` | `v1.3.0+` | gui.Page | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..` swaps to designated page</br> |
-| `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
-| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was i n |
+| `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"`
+<br>The score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in</br> |
+| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"` <br>The score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in</br> |
 
 **NBT Tags: (Item)**
 | MC Version | DP Update | Item NBT Tag | Description |
@@ -459,8 +460,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing; level depends on the score |
-| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing; level depends on the score |
+| `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>[Light level](https://minecraft.wiki/w/Light) depends on the score</br> |
+| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>[Light level](https://minecraft.wiki/w/Light) depends on the score</br> |
 </details>
 
 
