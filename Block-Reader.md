@@ -79,18 +79,18 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | :-: | :-: | :- |
 | `1.16v0.0` | `Dec-6th-2020` | Added `1.15` Building Blocks  |
 | `1.16v0.1` | `Mar-6th-2021` | Misc updates in an attempt to make it run faster  |
-| `1.17v0.2` | `May-15h-2023` | Updated to `1.17` • Optimized Code • Renamed to `"Block Viewer"` • Added `mode` settings • Added `color` settings • Made `translation` compatible |
-| `1.18v0.3` | `May-22nd-2023` | Updated to `1.18` • Optimized Code |
-| `1.19v0.4` | `May-31st-2023` | Updated to `1.19` • Optimized Code |
+| `1.17v0.2` | `May-15h-2023` | Updated to `1.17` • optimized Code • renamed to `"Block Viewer"` • added `mode` settings • added `color` settings • made `translation` compatible |
+| `1.18v0.3` | `May-22nd-2023` | Updated to `1.18` • optimized Code |
+| `1.19v0.4` | `May-31st-2023` | Updated to `1.19` • optimized Code |
 | `1.20v1.0.0` | `Mar-4th-2024` | Made compatible with `1.20` |
-| `1.20v1.1.0` | `Mar-10th-2024` | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • Added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
+| `1.20v1.1.0` | `Mar-10th-2024` | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Cobblemon` • added compatability with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
 | `1.20v1.1.1` | `Mar-16th-2024` | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
-| `1.20v1.1.2` | `Mar-24th-2024` | **MISC:**<br>Fixed `beds` not displaying correctly • Fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
-| `1.20v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility for `Loot Balls` • Fixed `mints` from `Cobblemon` not displaying coreectly</br> |
+| `1.20v1.1.2` | `Mar-24th-2024` | **MISC:**<br>Fixed `beds` not displaying correctly • fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility with `More Geodes`</br> |
+| `1.20v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatibility for `Loot Balls` • fixed `mints` from `Cobblemon` not displaying coreectly</br> |
 | `1.20v1.1.4` | `Apr-6th-2024` | **MISC:**<br>Fixed bug where `Sweet Berry Bushes` displaying incorrectly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Gravestones`</br> |
-| `1.20v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • Fixed `Cave Vines Plant` not displaying correctly • Fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Waystones`</br> |
+| `1.20v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • fixed `Cave Vines Plant` not displaying correctly • fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATABILITY:**</br><br>Added compatability with `Waystones`</br> |
 | `1.20v1.1.6` | `Apr-20th-2024` | Fixed `reload` text |
-| `1.20v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • Setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
+| `1.20v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
 | `1.20v1.2.1` | `Jun-1st-2024` | Misc `compatability` fixes |
 </details>
 
