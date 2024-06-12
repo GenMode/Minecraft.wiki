@@ -58,7 +58,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.17 to 1.20.2` | `v0.2` | dev.GUI | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..9` swaps to designated page</br> |
 | `1.20.2+` | `v1.3.0+` | gui.Page | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..` swaps to designated page</br> |
 | `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
-| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was in |
+| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"`; the score corresponds to the slot the `button` [item](https://minecraft.wiki/w/Item) was i n |
 
 **NBT Tags: (Item)**
 | MC Version | DP Update | Item NBT Tag | Description |
@@ -139,7 +139,7 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `N/A` | `Demo Vid` | {data:{`smelt_data`:{item:{`...`}}}} | Merges [item](https://minecraft.wiki/w/Item) to output when [smelted](https://minecraft.wiki/w/Smelting)   |
+| `N/A` | `Demo Vid` | {data:{`smelt_data`:{item:{`...`}}}} | Merges item to output when [smelted](https://minecraft.wiki/w/Smelting)   |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`custom_smelt_data`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
@@ -214,9 +214,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without drops/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without drops/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
-| `1.20.5+` | `v1.5.0+` | data_api:run/commands/remove | Kills an entity without drops/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
+| `1.20.5+` | `v1.5.0+` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
 <details>
@@ -287,8 +287,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:true`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows [item](https://minecraft.wiki/w/Item) to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:true`}} | Allows item to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows item to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
 </details>
 
 <details>
@@ -355,12 +355,12 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:true`}} | Deletes [item](https://minecraft.wiki/w/Item) when dropped or spawned in |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:{`...`}}} | Copies from the data provided to [item](https://minecraft.wiki/w/Item) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:{`...`}}} | Copies from the data provided to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
-| `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
+| `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item_(entity)) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
 </details>
 
 <details>
@@ -368,8 +368,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`compost`:`...`}} | Allows [item](https://minecraft.wiki/w/Item) to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`compost`:`...`}} | Allows [item](https://minecraft.wiki/w/Item) to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`compost`:`...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`compost`:`...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
 </details>
 
 <details>
@@ -377,7 +377,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted with 
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If [item](https://minecraft.wiki/w/Item)'s `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.wiki/w/Item_Frame) |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If item's `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.wiki/w/Item_Frame) |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_name":"..."` |
 </details>
 
