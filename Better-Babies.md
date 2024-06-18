@@ -71,6 +71,7 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | `1.20v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • minor compatibility `bug` fixes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [cat, parrot] |
 | `1.20v0.7.1` | `May-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` |
 | `1.20v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
+| `1.20v0.7.3` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` • fixed bug where `wolves` stop moving when begging</br> <br></br><br>**ENTITIES:**</br><br>updated [Wolf](https://minecraft.wiki/w/Wolf) variants</br> |
 </details>
 
 
