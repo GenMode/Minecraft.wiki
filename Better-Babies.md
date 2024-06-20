@@ -73,6 +73,7 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | `1.20v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
 | `1.20v0.7.3` | `Jun-19th-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` • fixed bug where `wolves` stop moving when begging</br> <br></br><br>**ENTITIES:**</br><br>Updated [Wolf](https://minecraft.wiki/w/Wolf) variants</br> |
 | `1.20v0.7.4` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.1` |
+| `1.20v0.7.5` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.2` |
 </details>
 
 
