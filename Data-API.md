@@ -352,6 +352,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:{`...`}}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `summon:"..."` |
+
+*The slot of the last [item](https://minecraft.wiki/w/Item) "ticked" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed`*
 </details>
 
 <details>
