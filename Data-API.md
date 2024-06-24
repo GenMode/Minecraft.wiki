@@ -71,7 +71,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[{`...`}]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
-| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName (barrel & minecart exclusive)`, `convert_data:true (barrel & minecart exclusive)`, `default_home:true (barrel exclusive)`, `keep_items:true (barrel & minecart exclusive)`, `return_items:true (barrel exclusive)`, `store_items:true` |
+| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName (barrel & minecart exclusive)`, `convert_data:true (barrel & minecart exclusive)`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
@@ -87,7 +87,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/set_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`to_convert_nbt/page_#`, `as_home/page_#`, `to_keep_items/page_#`, `to_return_items/page_#`, `as_storage/page_#`  | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items` | {page:`1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`1..`} |
-| `1.20.5+` | `v1.5.2+` | data_api:run/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items (barrel & minecart exclusive)`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
+| `1.20.5+` | `v1.5.2+` | data_api:run/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
 </details>
 
 <details>
