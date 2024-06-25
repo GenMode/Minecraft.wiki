@@ -61,7 +61,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
 | `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
 
-**NBT Tags: (Item)**
+**NBT Tags:**
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
@@ -71,7 +71,11 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[{`...`}]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
-| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName (barrel & minecart exclusive)`, `convert_data:true (barrel & minecart exclusive)`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
+| `1.20.2+` | `v1.3.0+` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
+
+| MC Version | DP Update | Name | Path | Description |
+| :-: | :-: | :-: | :-: | :- |
+| `1.20.2+` | `v1.5.2+` | data:store | PlayerGUI[{UUID:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
