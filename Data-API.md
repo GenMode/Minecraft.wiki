@@ -80,7 +80,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
 | `1.20.5+` | `v1.5.2+` | data_api:run/containers/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
-| `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/custom_gui/pages/remove/page_# | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | |
+| `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/remove/page_# | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
 | `1.20.5+` | `v1.5.2+` | data_api:run/containers/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
