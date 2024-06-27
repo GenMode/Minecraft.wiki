@@ -591,6 +591,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20v1.5.1` | `Jun-16th-2024` | Misc changes |
 | `1.20v1.5.2` | `Jun-25th-2024` | **MISC:**<br>Updated `Custom GUIs` (added player & minecart guis)</br> <br></br><br>**NBT TAGS:**</br><br>Updated `custom_hat_data` • updated `tick`</br> |
 | `1.20v1.5.3` | `TBA` | **BUGS:**<br>Fixed bug where `convert_item` continuously drops item • fixed bug where `composters` couldn't use custom outputs • fixed bug where the `item_tags`/`tags` custom_data tag wouldn't clear • fixed bug where the `pack`/`pack_id` custom_data tag wouldn't clear</br> |
+| `1.20v1.5.4` | `TBA` | Updated to Minecraft `1.20.6`|
 </details>
 <br></br>
 <br></br>
