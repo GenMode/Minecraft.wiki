@@ -14,7 +14,7 @@
 | Name | Role | Group Status|
 | :- | :- | :- |
 | ![](https://i.imgur.com/nod6f4H.png) [ManasMods](https://legacy.curseforge.com/members/manasmods/projects) | Artist | Active |
-| ![](https://i.imgur.com/Fijxexk.png) MC Calamity Team | Developer | Active |
+| ![](https://i.imgur.com/Fijxexk.png) [MC Calamity Team](https://github.com/Scourge-Nerds/mc_calamity/wiki) | Developer | Active |
 | ![](https://i.imgur.com/mDnsWYf.png) [Universal Modding Team](https://twitter.com/NewWorldMod) | Item Designer | Active |
 | ![](https://i.imgur.com/tpRJ1V9.png) [Ordinaryish Studios](https://twitter.com/OrdinaryishS) | Item Designer | Active |
 | ![](https://i.imgur.com/SOYQuAH.png) [ShatterFalls](https://modrinth.com/user/ShatterFalls) | Consultant, ~Developer~ | Active |
@@ -35,7 +35,7 @@
 
 | Name | Type | Role | Project Status| 
 | :- | :- | :- | :- |
-| Calamity MC | Datapack | Developer | Unreleased |
+| [Calamity MC](https://modrinth.com/datapack/calamity-mc) | Datapack | Developer | Unreleased |
 | [Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610) | Mod | Item Designer, Translator | Beta |
 | [Eldaria](https://twitter.com/TheMagicTower01) | Server | Developer | Cancelled |
 | [Genshin Instruments](https://modrinth.com/mod/genshin-instruments) | Mod | Item Designer | Active |
