@@ -35,7 +35,7 @@
 
 | Name | Type | Role | Project Status| 
 | :- | :- | :- | :- |
-| [Calamity MC](https://modrinth.com/datapack/calamity-mc) | Datapack | Developer | Unreleased |
+| [Calamity MC](https://modrinth.com/datapack/calamity-mc) | Datapack | Developer | Beta |
 | [Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610) | Mod | Item Designer, Translator | Beta |
 | [Eldaria](https://twitter.com/TheMagicTower01) | Server | Developer | Cancelled |
 | [Genshin Instruments](https://modrinth.com/mod/genshin-instruments) | Mod | Item Designer | Active |
