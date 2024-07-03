@@ -43,7 +43,7 @@ Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:[{`...`}]}} | Copies data to [enchantments](https://minecraft.wiki/w/Enchanting) tag to fix clearing of invalid enchantments <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:...}`, `{Name:'{...}'}` |
-| `1.20.5+` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer stores invalid data |
+| `1.20.5 to 1.20.6` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer stores invalid data |
 | `1.21+` | `VANILLA` | | Made obsolete by `custom enchantments` |
 </details>
 
