@@ -331,7 +331,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
-<summary> † Effects </summary>
+<summary> † Food </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
@@ -339,6 +339,10 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
 | `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.wiki/w/Saturation) when consumed |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{...}` |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | {"minecraft:custom_data":{`return_item`:{`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{using_converts_to:{...}}` |
 </details>
 
 <details>
@@ -429,16 +433,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
-</details>
-
-<details>
-<summary> Return Item </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`return_item`:{`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
 </details>
 
 <details>
