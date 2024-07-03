@@ -137,7 +137,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomRecordData`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
-| `1.20.5 to 1.20.6` | `v1.5.0+` | {"minecraft:custom_data":{`custom_record_data`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | {"minecraft:custom_data":{`custom_record_data`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
 | `1.21+` | `VANILLA` | | Made obsolete by `minecraft:jukebox_playable:{...}` |
 </details>
 
