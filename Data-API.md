@@ -249,7 +249,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0+` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye) color |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.5` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye) color |
+| `1.21+` | `v1.6.0+` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) color |
 </details>
 
 <details>
