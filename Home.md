@@ -27,7 +27,7 @@
 
 | Minecraft Users |
 | :-: |
-| [![](https://i.imgur.com/UvodPTP.png "M1n1M0th [Modrinth]")](https://modrinth.com/user/m1n1m0th) [![](https://i.imgur.com/qTkeefj.png "MinhEragon [CF]")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/VlfEucH.png "Nieadni [Modrinth]")](https://modrinth.com/user/Nieadni) [![](https://i.imgur.com/AXiZ1om.png "Raptor002 [Twitter]")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/QjFKsxe.png "StavWasPlayZ [Modrinth]")](https://modrinth.com/user/StavWasPlayZ) [![](https://i.imgur.com/XGCdgbU.png "Troobles [PMC]")](https://www.planetminecraft.com/member/troobles) |
+| [![](https://i.imgur.com/zTekR9X.png "Gleaming_Iron [Planet Minecraft]")](https://www.planetminecraft.com/member/gleaming_iron/) [![](https://i.imgur.com/wvnwPQ0.png "M1n1M0th [Modrinth]")](https://modrinth.com/user/m1n1m0th) [![](https://i.imgur.com/2rJ6wzY.png "MinhEragon [Curseforge]")](https://legacy.curseforge.com/members/minheragon/projects) [![](https://i.imgur.com/03G4bCG.png "Nieadni [Modrinth]")](https://modrinth.com/user/Nieadni) [![](https://i.imgur.com/mSW0lXg.png "Raptor002 [Twitter]")](https://twitter.com/TheMagicTower01) [![](https://i.imgur.com/DJo7jd8.png "RogerSwift [Planet Minecraft]")](https://www.planetminecraft.com/member/roger_swifer_cleaner/) [![](https://i.imgur.com/6cpTVuW.png "StavWasPlayZ [Modrinth]")](https://modrinth.com/user/StavWasPlayZ) [![](https://i.imgur.com/oSrKrqM.png "Skart2007 [Twitter]")](https://x.com/Skart2000) [![](https://i.imgur.com/2IPLMih.png "Troobles [Planet Minecraft]")](https://www.planetminecraft.com/member/troobles) |
 </details>
 
 <details open>
