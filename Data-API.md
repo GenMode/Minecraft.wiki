@@ -80,7 +80,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :-: | :- |
 | `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.5` | data:store | PlayerGUI[{UUID:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
-| `1.21+` | `v1.6.0+` | data_api:store | player_gui[{uuid:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
+| `1.21+` | `v1.6.0+` | data_api:store | player_gui[{uuid:`$(UUID)`}].pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
