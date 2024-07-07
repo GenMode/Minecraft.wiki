@@ -543,10 +543,14 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets an array of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
-| `1.20.3+` | `v1.4.0+` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.5` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup` |
+| `1.21+` | `v1.6.0+` | data_api:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.5` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets an array of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
+| `1.21+` | `v1.6.0+` | data_api:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets an array of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.5` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
+| `1.21` | `v1.6.0+` | data_api:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to 1.5.5` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
+| `1.21+` | `v1.6.0+` | data_api:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
 </details>
 
 
