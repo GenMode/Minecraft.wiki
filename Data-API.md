@@ -605,6 +605,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20v1.5.3` | `Jun-28th-2024` | **BUGS:**<br>Fixed bug where `convert_item` continuously drops item • fixed bug where `composters` couldn't use custom outputs • fixed bug where the `item_tags`/`tags` custom_data tag wouldn't clear • fixed bug where the `pack`/`pack_id` custom_data tag wouldn't clear</br> |
 | `1.20v1.5.4` | `Jul-1st-2024` | Fixed bug where `Campfires` disable `Hoppers` when not smelting |
 | `1.20v1.5.5` | `Jul-4th-2024` | Updated to Minecraft `1.20.6`|
+| `1.20v1.5.6` | `Jul-8th-2024` | Miscellanious `bug` fixes |
 </details>
 <br></br>
 <br></br>
