@@ -77,6 +77,7 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | `1.20v0.7.6` | `Jun-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.3` |
 | `1.20v0.7.7` | `Jul-2nd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.4` |
 | `1.20v0.7.8` | `Jul-5th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.5` |
+| `1.20v0.7.9` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.6` |
 </details>
 
 
