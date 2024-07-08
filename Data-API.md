@@ -2,7 +2,7 @@
 *Welcome to the Data API wiki*
 | Data API |
 | :-: |
-| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.5.5](https://modrinth.com/datapack/developer-resources/version/1.5.5)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br> |
+| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.5.6](https://modrinth.com/datapack/developer-resources/version/1.5.6)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br> |
 
 With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecraft)'s severe lack of tools for developer use
 
@@ -24,7 +24,7 @@ Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
 | `1.21+` | `v1.6.0+` | {"minecraft:custom_data":{custom_armor_data:{`color`:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
 </details>
 
@@ -68,18 +68,18 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
 | `1.21+` | `v1.6.0+` | {"minecraft:custom_data":{`gui`:{`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button:true` |
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[{`...`}]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.5` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
 | `1.21+` | `v1.6.0+` | {data:{`gui`:{pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :-: | :- |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.5` | data:store | PlayerGUI[{UUID:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data:store | PlayerGUI[{UUID:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
 | `1.21+` | `v1.6.0+` | data_api:store | player_gui[{uuid:`$(UUID)`}].pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
 
 **Functions: (run as/at Marker)**
@@ -88,17 +88,17 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items  | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.5` | data_api:run/containers/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
 | `1.21+` | `v1.6.0` | data_api:container/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/remove/page_# | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.5` | data_api:run/containers/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
 | `1.21+` | `v1.6.0+` | data_api:container/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/set_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`to_convert_nbt/page_#`, `as_home/page_#`, `to_keep_items/page_#`, `to_return_items/page_#`, `as_storage/page_#`  | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items` | {page:`1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`1..`} |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.5` | data_api:run/containers/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
 | `1.21+` | `v1.6.0+` | data_api:container/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
 </details>
 
@@ -144,7 +144,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomRecordData`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | {"minecraft:custom_data":{`custom_record_data`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_record_data`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
 | `1.21+` | `VANILLA` | | Made obsolete by `minecraft:jukebox_playable:{...}` |
 </details>
 
@@ -196,7 +196,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.5` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
 | `1.21+` | `v1.6.0+` | data_api:command/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
 </details>
 
@@ -205,7 +205,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.5+` | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
 | `1.21+` | `v1.6.0+` | data_api:command/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
 </details>
 
@@ -225,7 +225,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.5` | data_api:run/commands/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 | `1.21+` | `v1.6.0+` | data_api:command/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 </details>
 
@@ -236,7 +236,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 | `1.21+` | `v1.6.0+` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
@@ -259,7 +259,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.5` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye) color |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye) color |
 | `1.21+` | `v1.6.0+` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) color |
 </details>
 
@@ -353,7 +353,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{...}` |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.5` | {"minecraft:custom_data":{`return_item`:{`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`return_item`:{`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{using_converts_to:{...}}` |
 </details>
 
@@ -543,13 +543,13 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.5` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.6` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup` |
 | `1.21+` | `v1.6.0+` | data_api:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for an [item](https://minecraft.wiki/w/Item_(entity)) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup` |
-| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.5` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets an array of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.6` | data:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets an array of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
 | `1.21+` | `v1.6.0+` | data_api:store | ENTITY.`"#minecraft:item_frames"`.`...` | Sets an array of functions for an [item frame](https://minecraft.wiki/w/Item_Frame) entity to run <br></br><br>Can use the following parameters:</br><br>`loadup`, `glow_item_frame`, `item_frame` |
-| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.5` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to v1.5.6` | data:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
 | `1.21` | `v1.6.0+` | data_api:store | ENTITY.`"minecraft:item"`.`...` | Sets an array of functions for a [player](https://minecraft.wiki/w/Player) to run <br></br><br>Can use the following parameters:</br><br>`dead`, `loadup`, `revived` |
-| `1.20.3 to 1.20.6` | `v1.4.0 to 1.5.5` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
+| `1.20.3 to 1.20.6` | `v1.4.0 to 1.5.6` | data:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
 | `1.21+` | `v1.6.0+` | data_api:store | ENTITY.`"#minecraft:villagers"`.`...` | Sets an array of functions for a [villager](https://minecraft.wiki/w/Villager) to run <br></br><br>Can use the following parameters:</br><br>`level_up`, `loadup`, `villager`, `wandering_trader` |
 </details>
 
