@@ -74,7 +74,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 <summary> [Expand] </summary>
 
 | Version ID | Release Date | Changelog |
-| :- | :- | :- |
+| :-: | :-: | :- |
 | `1.20v0.0.0` | `Jan-27th-2024`  | **MISC:**<br>Launched `"Gen's Villager Hats"`</br><br></br> <br>**ITEMS:**</br> <br>Added `Desert Hat` • added `Savanna Hat` • added `Snow Hat` • added `Swamp Hat` • added `Armorer's Hat` • added `Butcher's Hat` • added `Cartographer's Hat` • added `Farmer's Hat` • added `Fisherman's Hat` • added `Fletcher's Hat` • added `Librarian's Hat` • added `Shepherd's Hat` • added `Weaponsmith's Hat`</br> |
 | `1.20v0.0.1` | `Feb-26th-2024` | Misc `bug` fixes |
 | `1.20v0.1.0` | `May-15th-2024` | **MISC:**<br>Made `hat models` less "squished" lol • transferred assets</br> <br></br><br>**ITEMS:**</br><br>Added `Wandering Trader's Hat`</br><br>Updated `Cartographer's Hat` texture • updated `Librarian's Hat` texture • updated `Weaponsmith's Hat` texture</br> |
