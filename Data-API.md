@@ -192,12 +192,12 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 ### Functions
 
 <details>
-<summary> Attribute </summary>
+<summary> † Attribute </summary>
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
-| `1.21+` | `v1.6.0+` | data_api:command/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
+| `1.21+` | `VANILLA` | REMOVED | Made obsolete by `base` attributes persisting after death |
 </details>
 
 <details>
