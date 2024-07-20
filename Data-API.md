@@ -319,7 +319,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:{`...`}}} | Sets an attack function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`attack`:{`...`}}} | Sets an attack function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:"[...]"` |
 
 *The hand of the last [item](https://minecraft.wiki/w/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
@@ -374,7 +374,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:{`...`}}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`tick`:{`...`}}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `summon:"..."`, `swap:"[...]"` |
 
 *The slot of the last [item](https://minecraft.wiki/w/Item) "ticked" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed`*
 </details>
@@ -389,7 +389,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
 | `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item_(entity)) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item_(entity)) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:"[...]"` |
 </details>
 
 <details>
@@ -454,7 +454,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:"[...]"` |
 
 *The hand of the last [item](https://minecraft.wiki/w/Item) "used" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
