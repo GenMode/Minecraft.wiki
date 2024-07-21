@@ -184,6 +184,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.wiki/w/Fletching_Table) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.wiki/w/Furnace) | `{data:{RecipeUsed:{}}}` |
 | `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.wiki/w/Jukebox) | |
+| `1.21+` | `v1.6.0+` | [Loom](https://minecraft.wiki/w/Loom) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.wiki/w/Smithing_Table) | `{data:{Items:[{...}]}}` |
 </details>
 
