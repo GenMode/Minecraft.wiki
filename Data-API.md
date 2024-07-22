@@ -573,7 +573,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | :-: | :- | :- | :-: | 
 | `v0.0 to v0.1` | /function dev:settings | Summons a `settings book` | |
 | `v0.2` | /function settings:data_api | Summons a `settings book` | |
-| `v1.3.0+` | /function gamerule:data_api/developer_mode | Toggles `"developer mode"` | {`set`:`"<true\|false>"`} |
+| `v1.3.0 to v1.5.6` | /function gamerule:data_api/developer_mode | Toggles `"developer mode"` | {`set`:`"<true\|false>"`} |
+| `v1.6.0+` | /function gamerule:data_api/`...` | Toggles general function <br></br><br>Can use the following parameters:</br><br>`block_entities`, `developer_mode`</br> | {`set`:`"<true\|false>"`} |
 </details>
 
 <details>
