@@ -25,7 +25,7 @@ Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
-| `1.21+` | `v1.6.0+` | {"minecraft:custom_data":{custom_armor_data:{`color`:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.21+` | `v1.6.0+` | {"minecraft:custom_data":{`custom_armor_data`:{color:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
 </details>
 
 <details>
