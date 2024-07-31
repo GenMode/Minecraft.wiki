@@ -62,7 +62,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.20v0.2.14` | `Jun-19th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20v0.2.15` | `Jun-25th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20v0.2.16` | `Jul-27th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v0.2.17` | `TBA` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) • updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20v0.2.17` | `TBA` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) and [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 </display>
 
 <br></br>
