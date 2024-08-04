@@ -33,7 +33,8 @@ This should be compatible with all projects, but it's not perfect. All incompati
 | MC Version | DP Update | Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
-| `1.20.2+` | `v1.2.0+` | data.BLOCK | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
+| `1.20.2` | `v1.2.0 to v1.2.1` | data.BLOCK | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
+| `1.20.2+` | `v1.3.0+` | data.block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
 </details>
 
 <br></br>
@@ -92,6 +93,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.20v1.1.6` | `Apr-20th-2024` | Fixed `reload` text |
 | `1.20v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
 | `1.20v1.2.1` | `Jun-1st-2024` | Misc `compatability` fixes |
+| `1.20v1.3.0` | `TBA` | **MISC:**<br>Changed namespace to `block_reader` • transfered `assets`</br> <br></br><br>**COMPATABILITY:**</br><br>Renamed `data.BLOCK` to `data.block`</br> |
 </details>
 
 
