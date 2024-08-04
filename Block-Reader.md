@@ -9,7 +9,7 @@ This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc
 <details>
 <summary> Compatability </summary>
 
-This should be compatible with all projects, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
+This is probably compatible with most projects, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
 
 <br>
 
@@ -17,7 +17,7 @@ This should be compatible with all projects, but it's not perfect. All incompati
 | :-: | :-: |
 | TBA | [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/Vd9hdIO.png "Cobblemon - Loot Balls")](https://github.com/ResistorCat/cobblemon-loot-balls) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/peZwkWW.png "Gravestones [Modrinth]")](https://modrinth.com/mod/pneumono_gravestones) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft [Modrinth]")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
-*Projects with special compatibility*
+*Projects with special compatibility added*
 
 </details>
 
