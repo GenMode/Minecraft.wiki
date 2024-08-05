@@ -94,6 +94,8 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.20v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
 | `1.20v1.2.1` | `Jun-1st-2024` | Misc `compatability` fixes |
 | `1.20v1.3.0` | `TBA` | **MISC:**<br>Changed namespace to `block_reader` • transfered `assets`</br> <br></br><br>**COMPATABILITY:**</br><br>Renamed `data.BLOCK` to `data.block`</br> |
+| `1.20v1.3.1` | `TBA` | Added compatability to `Handcrafted` • added compatability to `Immersive Portals` • added compatability to `Item Placer` |
+| `1.20v1.3.2` | `TBA` | updated to Minecraft `1.20.3` |
 </details>
 
 
