@@ -54,6 +54,7 @@ Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/
 Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://minecraft.wiki/w/Marker) in the same location
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
 - As of Data API update `1.5.2` the same tools can also be used on [players](https://minecraft.wiki/w/Player) or `minecraft:markers` riding [Chest Minecarts](https://minecraft.wiki/w/Minecart_with_Chest) too
+- As of Data API update `1.6.3` [Chest Boats](https://minecraft.wiki/w/Boat_with_Chest) are now supported as well
 
 **Scores: (run as Marker)**
 | MC Version | DP Update | Objective | Description |
