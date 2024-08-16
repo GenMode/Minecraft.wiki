@@ -81,6 +81,7 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | `1.21v0.7.10` | `Jul-27-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0`</br> <br></br><br>**COMPATABILITY:**</br><br>Added compatability with `Jade`</br> <br></br><br>**ENTITY:**</br><br>Updated `baby_chicken`</br> |
 | `1.21v0.7.11` | `Aug-2nd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1`</br> <br></br><br>**ENTITIES:**</br><br>Updated `baby_wolf` model</br> |
 | `1.20v0.7.12` | `Aug-10th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
+| `1.20v0.7.13` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
 </details>
 
 
