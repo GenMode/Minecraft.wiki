@@ -95,12 +95,13 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.20v1.2.1` | `Jun-1st-2024` | Misc `compatability` fixes |
 | `1.20v1.3.0` | `TBA` | **MISC:**<br>Changed namespace to `block_reader` • transfered `assets`</br> <br></br><br>**COMPATABILITY:**</br><br>Renamed `data.BLOCK` to `data.block`</br> |
 | `1.20v1.3.1` | `TBA` | Added compatability to `Handcrafted` • added compatability to `Immersive Portals` • added compatability to `Item Placer` |
-| `1.20v1.3.2` | `TBA` | updated to Minecraft `1.20.3` |
-| `1.20v1.3.3` | `TBA` | updated to Minecraft `1.20.4` |
+| `1.20v1.3.2` | `TBA` | Updated to Minecraft `1.20.3` |
+| `1.20v1.3.3` | `TBA` | Updated to Minecraft `1.20.4` |
 | `1.20v1.3.4` | `TBA` | Added compatability to `Chipped` |
-| `1.20v1.3.5` | `TBA` | updated to Minecraft `1.20.5` |
-| `1.20v1.3.6` | `TBA` | updated to Minecraft `1.20.6` |
-| `1.21v1.3.7` | `TBA` | updated to Minecraft `1.21` |
+| `1.20v1.3.5` | `TBA` | Updated to Minecraft `1.20.5` |
+| `1.20v1.3.6` | `TBA` | Updated to Minecraft `1.20.6` |
+| `1.21v1.3.7` | `TBA` | Updated to Minecraft `1.21` |
+| `1.20v1.3.8` | `TBA` | Added compatability to `New World` |
 </details>
 
 
