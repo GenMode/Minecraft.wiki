@@ -100,6 +100,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.20v1.3.4` | `TBA` | Added compatability to `Chipped` |
 | `1.20v1.3.5` | `TBA` | updated to Minecraft `1.20.5` |
 | `1.20v1.3.6` | `TBA` | updated to Minecraft `1.20.6` |
+| `1.21v1.3.7` | `TBA` | updated to Minecraft `1.21` |
 </details>
 
 
