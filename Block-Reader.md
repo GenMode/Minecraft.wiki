@@ -102,6 +102,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.20v1.3.6` | `TBA` | Updated to Minecraft `1.20.6` |
 | `1.21v1.3.7` | `TBA` | Updated to Minecraft `1.21` |
 | `1.20v1.3.8` | `TBA` | Added compatability to `New World` |
+| `1.21v1.3.9` | `TBA` | Updated to Minecraft `1.21.1` |
 </details>
 
 
