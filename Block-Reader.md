@@ -2,7 +2,7 @@
 *Welcome to the Block Reader wiki*
 | Block Reader |
 |:-:|
-| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.3.1](https://modrinth.com/datapack/block-reader/version/1.3.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/block-reader)</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
+| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.3.2](https://modrinth.com/datapack/block-reader/version/1.3.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/block-reader)</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br> |
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
@@ -95,7 +95,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.20v1.2.1` | `Jun-1st-2024` | Misc `compatability` fixes |
 | `1.20v1.3.0` | `Aug-21st-2024` | **MISC:**<br>Changed namespace to `block_reader` • transfered `assets`</br> <br></br><br>**COMPATABILITY:**</br><br>Renamed `data.BLOCK` to `data.block`</br> |
 | `1.20v1.3.1` | `Aug-22nd-2024` | Added compatability to `Handcrafted` • added compatability to `Immersive Portals` • added compatability to `Item Placer` |
-| `1.20v1.3.2` | `TBA` | Updated to Minecraft `1.20.3` |
+| `1.20v1.3.2` | `Aug-23rd-2024` | Updated to Minecraft `1.20.3` |
 | `1.20v1.3.3` | `TBA` | Updated to Minecraft `1.20.4` |
 | `1.20v1.3.4` | `TBA` | Added compatability to `Chipped` |
 | `1.20v1.3.5` | `TBA` | Updated to Minecraft `1.20.5` |
