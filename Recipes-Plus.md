@@ -17,7 +17,7 @@ If you would like a compatability added please request it on my [issue tracker](
 | :-: |
 | [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) |
 
-*Compatible projects*
+*Projects that are compatible with Recipes Plus*
 
 </details>
 
