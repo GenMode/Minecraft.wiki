@@ -9,7 +9,7 @@ This datapack intends to add common sense additions like dye mixing or slabs to 
 <details>
 <summary> Compatability </summary>
 
-This is probably compatible with most projects, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
+If you would like a compatability added please request it on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
 
 <br>
 
@@ -17,7 +17,7 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 | :-: |
 | [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) |
 
-*Projects with special compatibility added*
+*Compatible projects*
 
 </details>
 
