@@ -15,7 +15,7 @@ If you would like a compatability added please request it on my [issue tracker](
 
 | Mods |
 | :-: |
-| [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) |
+| [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/9A6RuC3.png "Cobblemon Unimplemented Items [Modrinth]")](https://modrinth.com/mod/cobblemon-unimplemented-items) [![](https://i.imgur.com/2DIZIYV.png "Explorer's Compass [Modrinth]")](https://modrinth.com/mod/explorers-compass) [![](https://i.imgur.com/Wjpq8af.png "Fishing Paradise [Modrinth]")](https://modrinth.com/mod/fishingparadise) [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) |
 
 *Projects with compatibility added*
 
