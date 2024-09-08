@@ -17,7 +17,7 @@ If you would like a compatability added please request it on my [issue tracker](
 | :-: |
 | [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/9A6RuC3.png "Cobblemon Unimplemented Items [Modrinth]")](https://modrinth.com/mod/cobblemon-unimplemented-items) [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) [![](https://i.imgur.com/2DIZIYV.png "Explorer's Compass [Modrinth]")](https://modrinth.com/mod/explorers-compass) [![](https://i.imgur.com/Wjpq8af.png "Fishing Paradise [Modrinth]")](https://modrinth.com/mod/fishingparadise) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) [![](https://i.imgur.com/vDStyeW.png "Music Maker Mod [Modrinth]")](https://modrinth.com/mod/music-maker-mod) [![](https://i.imgur.com/yOcCV7g.png "Nature's Compass [Modrinth]")](https://modrinth.com/mod/natures-compass) [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
-*Projects with compatibility added*
+*Projects with added compatability*
 
 </details>
 
