@@ -7,9 +7,9 @@
 This datapack intends to add common sense additions like dye mixing or slabs to blocks. Minecraft recipes could use a reboot and this is perfect for that.
 
 <details>
-<summary> Compatability </summary>
+<summary> Compatibility </summary>
 
-If you would like a compatability added please request it on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
+If you would like a compatibility added please request it on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
 
 <br>
 
@@ -17,7 +17,7 @@ If you would like a compatability added please request it on my [issue tracker](
 | :-: |
 | [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/9A6RuC3.png "Cobblemon Unimplemented Items [Modrinth]")](https://modrinth.com/mod/cobblemon-unimplemented-items) [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) [![](https://i.imgur.com/2DIZIYV.png "Explorer's Compass [Modrinth]")](https://modrinth.com/mod/explorers-compass) [![](https://i.imgur.com/Wjpq8af.png "Fishing Paradise [Modrinth]")](https://modrinth.com/mod/fishingparadise) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) [![](https://i.imgur.com/vDStyeW.png "Music Maker Mod [Modrinth]")](https://modrinth.com/mod/music-maker-mod) [![](https://i.imgur.com/yOcCV7g.png "Nature's Compass [Modrinth]")](https://modrinth.com/mod/natures-compass) [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
-*Projects with added compatability*
+*Projects with added compatibility*
 
 </details>
 
@@ -148,7 +148,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.19v0.4.1` | `Jun-3rd-2024` | Made compatible with `1.19` |
 | `1.20v1.0.0` | `Jun-6-2024` | **MISC:**<br>Made compatible with `1.20` • renamed to `"Recipes Plus"` • added `universal dyeing` • added `20+ dye` related recipes • added `slabs` to `blocks` • added `stairs` to `slabs` • added `Pottery Sherd` duplication • added `100+ stonecutting` recipes</br><br></br> <br>**LOOT TALBES:**</br><br>Made `Stone Slabs & Stairs` drop their `Cobblestone` variants when mined without `Silk Touch`</br><br></br> <br>**RECIPES**</br><br>Added all `Cracked Blocks`, `Stone Buttons`, `Stone Pressure Plates`, and `Nether Brick Fence` to stonecutting • added `Arrow` & `Map` clearing • added `Bowl` & `Glass Bottle` emptying • added `Cut Sandstone Slabs` from `Sandstone Slabs` • added `Dirt` from `Dirt Blocks` • added `Fermented Spider Eye` from `Red Mushroom` • added `Leather` from `Book` • added `Paper` from `Banner Patterns` • added `Raw Ore Block` smelting • added `Stick` from `Saplings` • added recipes for the following; `Bundle`, `Cobweb`, `Coral Block`, `Flint`, `Horse Armors`, `Mushroom Blocks`, & `Saddle` • `Moss` can now be added/removed to/from any `Cobblestone`/`Stone Brick` block • the following can be created in the crafting table using the ingredients to make them in-game; `Basalt`, `Cobblestone`, `Concrete`, `Mud`, `Obsidian`, `Stone`, `Wet Sponge` • the following can now be retrieved from their block variants; `Amethyst Shard`, `Brick`, `Clay Ball`, `Glowstone Dust`, `Honeycomb`, `Ice`, `Melon Slice`, `Nether Brick`, `Nether Quartz`, `Packed Ice`, `Prismarine Shard`, `Snow Ball` • `Deepslate` brick variants (`stairs/slabs/walls`) can now be tiled • the following have variants (`stairs/slabs/walls`) that can now be polished; `Andesite`, `Blackstone`, `Deepslate`, `Diorite`, `Granite` • the following have variants (`stairs/slabs/walls`) that can now be smelted; `Cobblestone`, `Quartz`, `Red Sandstone`, `Sandstone`, `Stone` • the following materials have variants (`stairs/slabs/walls`) that can now be turned into bricks; `Polished Blackstone`, `Polished Deepslate`, `Stone` </br>Removed `Dye` smelting from `Crimson & Warped Fungus` • removed extra `Minecart` recipes • removed `Guilded Blackstone` smelting • removed interchangability between `Chiseled Polished Blackstone`/`Chiseled Stone`, `Polished Blackstone`, & `Stone`, and `Soulsand` & `Sand`<br></br> <br>**TAGS:**</br><br>Added the following to the `stone_tool_materials` tag; `Stone`, `Mossy Cobblestone`, `Granite`, `Diorite`, `Andesite`, `Flint`</br> |
 | `1.20v1.1.0` | `TBA` | **MISC:**<br>Transfered assets</br> <br></br><br>**RECIPES:**</br><br>Modified `Chain` recipe to have higher yield</br><br>Updated `Bundle` recipe to the Minecraft `1.21.2` recipe instead</br> |
-| `1.20v1.1.1` | `TBA` | Added compatability to `Cobblemon` • added compatability to `Cobblemon Unimplemented Items` • added compatability to `Explorer's Compass` • added compatability to `Fishing Paradise` • added compatability to `Unordinary Basics` |
+| `1.20v1.1.1` | `TBA` | Added compatibility to `Cobblemon` • added compatibility to `Cobblemon Unimplemented Items` • added compatibility to `Explorer's Compass` • added compatibility to `Fishing Paradise` • added compatibility to `Unordinary Basics` |
 | `1.20v1.2.0` | `TBA` | Added `Cobblestone` to material_consistency • added `Glass` to material_consistency • added `Trapped Chest` to material_consistency• added `Book` from matrial_reverting  • added `Chest` from matrial_reverting • added `Compass` from material_reverting • added `Netherrack` from material_reverting • added `Netherrack` from more_stonecutting <br>Updated `Gravel` from more_stonecutting</br> |
 </details>
 
