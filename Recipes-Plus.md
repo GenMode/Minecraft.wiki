@@ -152,6 +152,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.20v1.2.0` | `TBA` | Added `Cobblestone` to material_consistency • added `Glass` to material_consistency • added `Trapped Chest` to material_consistency• added `Book` from matrial_reverting  • added `Chest` from matrial_reverting • added `Compass` from material_reverting • added `Netherrack` from material_reverting • added `Netherrack` from more_stonecutting <br>Updated `Gravel` from more_stonecutting</br> |
 | `1.20v1.2.1` | `TBA` | Added compatibility to `Create` • added compatibility to `More Geodes` • added compatibility to `Music Maker Mod` • added compatibility to `Nature's Compass` • added compatibility to `Waystones` |
 | `1.20v1.2.2` | `TBA` | Added compatability to Enchanted `Vertical Slabs` • added compatibility to `Handcrafted` |
+| `1.20v1.2.3` | `TBA` | Updated to Minecraft 1.20.3 |
 </details>
 
 <br></br>
