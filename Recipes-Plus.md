@@ -153,6 +153,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.20v1.2.1` | `TBA` | Added compatibility to `Create` • added compatibility to `More Geodes` • added compatibility to `Music Maker Mod` • added compatibility to `Nature's Compass` • added compatibility to `Waystones` |
 | `1.20v1.2.2` | `TBA` | Added compatability to Enchanted `Vertical Slabs` • added compatibility to `Handcrafted` |
 | `1.20v1.2.3` | `TBA` | Updated to Minecraft 1.20.3 |
+| `1.20v1.2.4` | `TBA` | Updated to Minecraft 1.20.4 |
 </details>
 
 <br></br>
