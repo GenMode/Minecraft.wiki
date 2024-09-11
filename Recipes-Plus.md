@@ -52,6 +52,16 @@ Many recipes have now been added to dyes so that you can mix more together as we
 </details>
 
 <details>
+<summary> Elytra Fortifying </summary>
+
+An [Elytra](https://minecraft.wiki/w/Elytra) can now be given armor values by combining them with a [Chestplate](https://minecraft.wiki/w/Chestplate) and a [Slimeball](https://minecraft.wiki/w/Slimeball) in a [Smithing Table](https://minecraft.wiki/w/Smithing_Table)
+
+| Sample |
+| :-: |
+| [![](https://i.imgur.com/GYrmZfJ.png "Elytra being combined with a Golden Chestplate")](https://i.imgur.com/MHEABxO.png) |
+</details>
+
+<details>
 <summary> Environmental Crafting </summary>
 
 Things like [Cobblestone from Lava and Water](https://minecraft.wiki/w/Tutorials/Cobblestone_Farming) or [Basalt farming](https://minecraft.wiki/w/Tutorials/Basalt_Farming) can now be done inside the crafting table as well as outside.
@@ -86,7 +96,7 @@ Some items can now be cleared or salvaged into other materials.
 </details>
 
 <details>
-<summary> Material Variations </summary>
+<summary> Material Variation </summary>
 
 Some tools will now match the materials they're made from
 
@@ -98,7 +108,6 @@ Notes:
 | Items |
 | :-: |
 | [![](https://i.imgur.com/bTkNA3m.png "minecraft:elytra")](https://minecraft.wiki/w/Elytra) |
-
 </details>
 
 
