@@ -54,7 +54,7 @@ Many recipes have now been added to dyes so that you can mix more together as we
 <details>
 <summary> Elytra Fortifying </summary>
 
-An [Elytra](https://minecraft.wiki/w/Elytra) can now be given armor by combining it inside a [Smithing Table](https://minecraft.wiki/w/Smithing_Table)
+An [Elytra](https://minecraft.wiki/w/Elytra) can now be given armor values by combining it inside a [Smithing Table](https://minecraft.wiki/w/Smithing_Table)
 
 Notes:
 - Requires a [Slimeball](https://minecraft.wiki/w/Slimeball) and a [Chestplate](https://minecraft.wiki/w/Chestplate)
