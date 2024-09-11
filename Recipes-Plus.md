@@ -86,6 +86,23 @@ Some items can now be cleared or salvaged into other materials.
 </details>
 
 <details>
+<summary> Material Variations </summary>
+
+Some tools will now match the materials they're made from
+
+Notes:
+- This feature doesn't change anything besides the item model
+- Variations are only accessible if you either have the [Gen Assets](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) resourcepack applied or if you are using the mod version of **Recipes Plus**
+
+*List of items with material variations*
+| Items |
+| :-: |
+| [![](https://i.imgur.com/bTkNA3m.png "minecraft:elytra")](https://minecraft.wiki/w/Elytra) |
+
+</details>
+
+
+<details>
 <summary> More Stonecutting </summary>
 
 There are now 100+ stonecutting recipes aimed at filling out gaps left by vanilla recipes
