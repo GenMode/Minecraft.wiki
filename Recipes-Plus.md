@@ -185,6 +185,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.20v1.2.2` | `TBA` | Added compatability to Enchanted `Vertical Slabs` • added compatibility to `Handcrafted` |
 | `1.20v1.2.3` | `TBA` | Updated to Minecraft 1.20.3 |
 | `1.20v1.2.4` | `TBA` | Updated to Minecraft 1.20.4 |
+| `1.20v1.3.0` | `TBA` | **MISC:**<br>Updated to Minecraft 1.20.5</br> <br></br><br>**RECIPES:**</br><br>Added `Elytra` fortifying • added `Elytra` to material variating • added `Fishing Rod` to material variating • added `Stone Tools` to material variating • added `Wooden Tools` to material variating</br> <br></br>**TAGS:**</br><br>Added `Deepslate` to #stone_crafting_materials • added `Deepslate` to #stone_tool_materials</br> |
 </details>
 
 <br></br>
