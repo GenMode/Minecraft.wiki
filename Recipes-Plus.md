@@ -57,6 +57,7 @@ Many recipes have now been added to dyes so that you can mix more together as we
 An [Elytra](https://minecraft.wiki/w/Elytra) can now be given armor values by combining it inside a [Smithing Table](https://minecraft.wiki/w/Smithing_Table)
 
 Notes:
+- Available in [Minecraft](https://minecraft.wiki/w/Minecraft) version `1.20.5` and above
 - Requires a [Slimeball](https://minecraft.wiki/w/Slimeball) and a [Chestplate](https://minecraft.wiki/w/Chestplate)
 
 | Sample |
@@ -104,6 +105,7 @@ Some items can now be cleared or salvaged into other materials.
 Some tools will now match the materials they're made from
 
 Notes:
+- Available in [Minecraft](https://minecraft.wiki/w/Minecraft) version `1.20.5` and above
 - This feature doesn't change anything besides the item model
 - Variations are only accessible if you either have the [Gen Assets](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) resourcepack applied or if you are using the mod version of **Recipes Plus**
 
