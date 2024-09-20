@@ -1,8 +1,8 @@
 # About
 *Welcome to the Recipes Plus wiki*
 | Recipes Plus |
-|:-:|
-|[![](https://i.imgur.com/eYlsOmh.png "Title card for Recipes Plus")](https://i.imgur.com/FpjfTrk.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `Jun 12 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v1.2.1](https://modrinth.com/datapack/recipes-plus/version/1.2.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/recipes-plus/versions)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/)</br> |
+| :-: |
+| [![](https://i.imgur.com/eYlsOmh.png "Title card for Recipes Plus")](https://i.imgur.com/FpjfTrk.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `Jun 12 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v1.2.1](https://modrinth.com/datapack/recipes-plus/version/1.2.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/recipes-plus/versions)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/)</br> |
 
 This datapack intends to add common sense additions like dye mixing or slabs to blocks. Minecraft recipes could use a reboot and this is perfect for that.
 
@@ -112,7 +112,7 @@ Notes:
 *List of items with material variations*
 | Items |
 | :-: |
-| [![](https://i.imgur.com/bTkNA3m.png "minecraft:elytra")](https://minecraft.wiki/w/Elytra) |
+| [![](https://i.imgur.com/bTkNA3m.png "minecraft:elytra")](https://minecraft.wiki/w/Elytra) [![](https://i.imgur.com/CPYuiUp.png "Stone Axe")](https://minecraft.wiki/w/Stone_Axe) [![](https://i.imgur.com/GjWzroS.png "Stone Hoe")](https://minecraft.wiki/w/Stone_Hoe) [![](https://i.imgur.com/DnX3Bkk.png "Stone Pickaxe")](https://minecraft.wiki/w/Stone_Pickaxe) [![](https://i.imgur.com/krDkJFA.png "Stone Shovel")](https://minecraft.wiki/w/Stone_Shovel) [![](https://i.imgur.com/Dh7ksCX.png "Stone Sword")](https://minecraft.wiki/w/Stone_Sword) [![](https://i.imgur.com/9JEoMlD.png "Wooden Axe")](https://minecraft.wiki/w/Wooden_Axe) [![](https://i.imgur.com/sQrJcTR.png "Wooden Hoe")](https://minecraft.wiki/w/Wooden_Hoe) [![](https://i.imgur.com/CjF0aNV.png "Wooden Pickaxe")](https://minecraft.wiki/w/Wooden_Pickaxe) [![](https://i.imgur.com/Zazw4I7.png "Wooden Shovel")](https://minecraft.wiki/w/Wooden_Shovel) [![](https://i.imgur.com/qKuYijR.png "Wooden Sword")](https://minecraft.wiki/w/Wooden_Sword) |
 </details>
 
 
