@@ -188,6 +188,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.20v1.3.0` | `TBA` | **MISC:**<br>Updated to Minecraft 1.20.5</br> <br></br><br>**RECIPES:**</br><br>Added `Elytra` fortifying • added `Elytra` to material variating • added `Fishing Rod` to material variating • added `Stone Tools` to material variating • added `Wooden Tools` to material variating</br> <br></br><br>**TAGS:**</br><br>Added `Deepslate` to #stone_crafting_materials • added `Deepslate` to #stone_tool_materials</br> |
 | `1.20v1.3.1` | `TBA` | Updated to Minecraft 1.20.6 |
 | `1.21v1.3.2` | `TBA` | **MISC:**<br>Updated to Minecraft 1.21</br> <br></br><br>**RECIPES:**</br><br>Added new `Copper Blocks` to environment_crafting • added `Tuff Blocks` to material_consistency • added new `Banner Patterns` to material_reverting • added `Ominous Bottle` to material_reverting • added `Tuff Blocks` to more_stonecutting • added new `Sherds` to pottery_sherd_duplicating • added `Tuff Blocks` to slabs_to_blocks • added `Tuff Blocks` to stairs_to_slabs</br> |
+| `1.20v1.3.3` | `TBA` | Added compatability to `New World`<br>Updated compatability for `Enchanted Vertical Slabs`</br> |
 </details>
 
 <br></br>
