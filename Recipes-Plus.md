@@ -190,6 +190,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21v1.3.2` | `TBA` | **MISC:**<br>Updated to Minecraft 1.21</br> <br></br><br>**RECIPES:**</br><br>Added new `Copper Blocks` to environment_crafting • added `Tuff Blocks` to material_consistency • added new `Banner Patterns` to material_reverting • added `Ominous Bottle` to material_reverting • added `Tuff Blocks` to more_stonecutting • added new `Sherds` to pottery_sherd_duplicating • added `Tuff Blocks` to slabs_to_blocks • added `Tuff Blocks` to stairs_to_slabs</br> |
 | `1.21v1.3.3` | `TBA` | Added compatability to `New World`<br>Updated compatability for `Enchanted Vertical Slabs`</br> |
 | `1.21v1.3.4` | `TBA` | Misc `bug` fixes |
+| `1.21v1.3.5` | `TBA` | Updated to Minecraft 1.21.1 |
 </details>
 
 <br></br>
