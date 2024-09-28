@@ -66,6 +66,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21v0.2.18` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
 | `1.21v0.2.19` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
 | `1.21v0.2.20` | `Sep-10th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
+| `1.21v0.2.21` | `Sep-28th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 </display>
 
 <br></br>
