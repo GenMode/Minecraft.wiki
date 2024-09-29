@@ -7,6 +7,22 @@
 If blocks aren't used anymore they can become clutter. With this datapack you can use the [Stonecutter](https://minecraft.wiki/w/Stonecutter) to regain its ingredients so you can recycle them for other uses. This comes at a cost though, either at reduced yield or you'll need to choose between which resource you want to salvage.
 
 
+<details>
+<summary> Compatibility </summary>
+
+If you would like a compatibility added please request it on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
+
+<br>
+
+| Mods |
+| :-: |
+| [![](https://i.imgur.com/2DIZIYV.png "Explorer's Compass [Modrinth]")](https://modrinth.com/mod/explorers-compass) [![](https://i.imgur.com/RdU8Hx8.png "Genshin Instruments [Modrinth]")](https://modrinth.com/mod/genshin-instruments) [![](https://i.imgur.com/vDStyeW.png "Music Maker Mod [Modrinth]")](https://modrinth.com/mod/music-maker-mod) [![](https://i.imgur.com/yOcCV7g.png "Nature's Compass [Modrinth]")](https://modrinth.com/mod/natures-compass) [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) |
+
+*Projects with added compatibility*
+
+</details>
+
+
 
 <br></br>
 <br></br>
