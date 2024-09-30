@@ -1,7 +1,7 @@
 # GEN'S WIKI
 | **GenMode** |
 | :-: |
-| ![](https://i.imgur.com/MZwQsv3.png) <br></br> <br>**Name:** Gen</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Age:** 24yo</br> <br>**Nationality:** United States</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Languages:**</br> <br>• English</br> <br>• Spanish</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Professions:**</br> <br>• Datapack Developer</br> <br>• Pixel Artist</br> |
+| ![](https://i.imgur.com/MZwQsv3.png) <br></br> <br>**Name:** Gen</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Age:** 25yo</br> <br>**Nationality:** United States</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Languages:**</br> <br>• English</br> <br>• Spanish</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Professions:**</br> <br>• Datapack Developer</br> <br>• Pixel Artist</br> |
 
 *"With my additions to minecraft I aim to bring consistency to Minecraft as well as improve what features are already there. I hope you enjoy them!" - Gen*
 
