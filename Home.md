@@ -37,7 +37,7 @@
 | :- | :- | :- | :- |
 | [Calamity MC](https://modrinth.com/datapack/calamity-mc) | Datapack | Developer | Beta |
 | [Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610) | Mod | Item Designer, Translator | Beta |
-| [Eldaria](https://twitter.com/TheMagicTower01) | Server | Developer | Cancelled |
+| ~~[Eldaria](https://twitter.com/TheMagicTower01)~~ | ~~Server~~ | ~~Developer~~ | ~~Cancelled~~ |
 | [Genshin Instruments](https://modrinth.com/mod/genshin-instruments) | Mod | Item Designer | Active |
 | [HyliaCraft](https://modrinth.com/mod/hylia_craft) | Mod | Translator | Active |
 | [New World](https://twitter.com/NewWorldMod) | Mod | Item Designer | Unreleased |
