@@ -38,12 +38,12 @@
 | [Calamity MC](https://modrinth.com/datapack/calamity-mc) | Datapack | Developer | Beta |
 | [Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610) | Mod | Item Designer, Translator | Beta |
 | ~~[Eldaria](https://twitter.com/TheMagicTower01)~~ | ~~Server~~ | ~~Developer~~ | ~~Cancelled~~ |
-| [Genshin Instruments](https://modrinth.com/mod/genshin-instruments) | Mod | Item Designer | Active |
-| [HyliaCraft](https://modrinth.com/mod/hylia_craft) | Mod | Translator | Active |
-| [New World](https://twitter.com/NewWorldMod) | Mod | Item Designer | Unreleased |
+| [Genshin Instruments](https://www.curseforge.com/minecraft/mc-mods/genshin-instruments) | Mod | Item Designer | Active |
+| [HyliaCraft](https://www.curseforge.com/minecraft/mc-mods/hyliacraft) | Mod | Translator | Active |
+| [New World](https://www.curseforge.com/minecraft/mc-mods/new-world-mod) | Mod | Item Designer | Active |
 | [Shatterfalls](https://modrinth.com/user/ShatterFalls) | Server | Consultant, ~Developer~ | Active |
 | [Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime) | Mod | Artist, Translator | Active |
-| [Unordinary Basics](https://modrinth.com/mod/unordinary-basics) | Mod | Artist, Translator | Active |
+| [Unordinary Basics](https://www.curseforge.com/minecraft/mc-mods/unordinary-basics) | Mod | Artist, Translator | Active |
 </details>
 
 <br></br>
