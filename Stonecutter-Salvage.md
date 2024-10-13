@@ -58,8 +58,14 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.20v1.2.0` | `Oct-12th-2024` | **COMPATABILITY:**<br>Added comatability to `Explorer's Compass` • added compatability to `Genshin Instruments` • added compatability to `Music Maker Mod` • added compatability to `Nature's Compass` • added compatability to `Unordinary Basics`</br> <br></br><br>**RECIPES:**</br><br>Added `Book` to salvaging • added `Redstone Torch` to salvaging</br> |
 | `1.20v1.3.0` | `TBA` | **COMPATABILITY:**<br>Added `Cobbledex: Recrafted` • added `Cobblemon` • added `Immersive Melodies` • added `Iron Chests: Restocked` • added `Open Blocks Elevator`</br> <br></br><br>**RECIPES:**</br><br>Added `Boats` • added `End Crystal` • added `Ender Eye` • added `Glowstone` • added `Golden Apple` • added `Magma Block` • added `Minecarts` • added `Netherite Ingot` • added `Purpur Blocks` • added `Respawn Anchor`</br> |
 | `1.20v1.4.0` | `TBA` | **COMPATABILITY:**<br>Added `Create` • added `Farmer's Delight` • added `Gravestones` • added `Imnis`</br> <br></br><br>**RECIPES:**</br><br>Added `Bricks` • added `Buckets` • added `Campfires` • added `Carpets` • added `Iron Bars` • added `Item Frame` • added `Maps` • added `Rails`</br> |
-| `1.20v1.4.1` | `TBA` | Updated to `Minecraft` 1.20.3 |
-| `1.20v1.4.2` | `TBA` | Updated to `Minecraft` 1.20.4 |
+| `1.20v1.4.1` | `TBA` | Updated to Minecraft 1.20.3 |
+| `1.20v1.4.2` | `TBA` | Updated to Minecraft 1.20.4 |
+| `1.20v1.5.0` | `TBA` | **COMPATABILITY:**<br>Added `Handcrafted` • added `URL Music Discs` • added `Waystones`</br> <br></br><br>**RECIPES:**</br><br>Added `Dripstone Block` • added `Horse Armor` • added `Quartz Blocks`</br> |
+| `1.20v1.5.1` | `TBA` | **MISC:**<br>Updated to Minecraft 1.20.5</br> <br></br><br>**RECIPES:**</br><br>Added `Doors` & `Trapdoors`</br> |
+| `1.20v1.5.2` | `TBA` | Updated to Minecraft 1.20.6 |
+| `1.21v1.6.0` | `TBA` | **MISC:**<br>Updated to Minecraft 1.21</br> <br></br><br>Added `Chiseled Copper Blocks` • added `Copper Blocks` • added `Copper Bulbs` • added `Copper Doors` • added `Copper Grates` • added `Copper Trapdoors` • added `Crafter` |
+| `1.21v1.6.1` | `TBA` | **COMPATABILITY:**<br>Added compatability to `New World`</br> <br></br><br>**RECIPES:**</br><br>Added `Hanging Signs` & `Signs` |
+| `1.21v1.6.2` | `TBA` | Updated to Minecraft 1.21.1 |
 </details>
 
 <br></br>
