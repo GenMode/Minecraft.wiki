@@ -43,14 +43,12 @@ To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on
 
 <br></br>
 ### Items
-
-<details>
-<summary> List </summary>
+*List of hats added to the game*
 
 | List |
 | :-: |
 | [![](https://i.imgur.com/5EPssJ4.png "Brendan's Hat")](https://i.imgur.com/udxicaI.png) [![](https://i.imgur.com/kl41DaZ.png "Dawn's Hat")](https://i.imgur.com/vSC1zW3.png) [![](https://i.imgur.com/IGY0ax7.png "Ethan's Hat")](https://i.imgur.com/YLE9AF8.png) [![](https://i.imgur.com/1no9EmM.png "Leaf's Hat")](https://i.imgur.com/WqlXPCv.png) [![](https://i.imgur.com/0YHI6Na.png "Lucas' Hat")](https://i.imgur.com/pmfPGhV.png) [![](https://i.imgur.com/LF3wYtG.png "Lyra's Hat")](https://i.imgur.com/o1HjBPO.png) [![](https://i.imgur.com/l01sAgT.png "May's Hat")](https://i.imgur.com/yxvwFjG.png) [![](https://i.imgur.com/283NQpY.png "Red's Hat")](https://i.imgur.com/JntrbAu.png) |
-</details>
+
 
 
 
