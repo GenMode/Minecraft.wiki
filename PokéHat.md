@@ -15,43 +15,41 @@ This datapack uses dropcrafting to add wearable hats into your [cobblemon](https
 To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on top of a [loom](https://minecraft.wiki/w/Loom) with another item (specified below)
 
 <details>
-<summary> List </summary>
+<summary> Protagonist Hats </summary>
 
-| MC Version | DP Update | Result | Item |
+| MC Version | DP Update | Result | Item (Cobblemon) |
 | :-: | :-: | :- | :- |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
-| `1.20.1` | `v1.0.0` | | |
+| `1.20.1` | `v1.0.0` | Brendan's Hat | Green Apricorn |
+| `1.20.1` | `v1.0.0` | Calem's Hat | Pink Apricorn |
+| `1.20.1` | `v1.0.0` | Dawn's Hat | Blue Apricorn Seed |
+| `1.20.1` | `v1.0.0` | Elio's Hat | Green Mint Leaf |
+| `1.20.1` | `v1.0.0` | Ethan's Hat | Yellow Apricorn |
+| `1.20.1` | `v1.0.0` | Florian's Hat | Red Mint Leaf |
+| `1.20.1` | `v1.0.0` | Gloria's Hat | White Mint Seeds |
+| `1.20.1` | `v1.0.0` | Hilbert's Hat | Black Apricorn |
+| `1.20.1` | `v1.0.0` | Hilda's Hat | Black Apricorn Seed |
+| `1.20.1` | `v1.0.0` | Juliana's Hat | Red Mint Seeds |
+| `1.20.1` | `v1.0.0` | Leaf's Hat | Red Apricorn Seed |
+| `1.20.1` | `v1.0.0` | Lucas' Hat | Blue Apricorn |
+| `1.20.1` | `v1.0.0` | Lyra's Hat | Yellow Apricorn Seed |
+| `1.20.1` | `v1.0.0` | May's Hat | Green Apricorn Seed |
+| `1.20.1` | `v1.0.0` | Nate's Hat | White Apricorn |
+| `1.20.1` | `v1.0.0` | Red's Hat | Red Apricorn  |
+| `1.20.1` | `v1.0.0` | Rosa's Hat | White Apricorn Seed |
+| `1.20.1` | `v1.0.0` | Selene's Hat | Green Mint Seeds |
+| `1.20.1` | `v1.0.0` | Serena's Hat | Pink Apricorn Seed |
+| `1.20.1` | `v1.0.0` | Victor's Hat | White Mint Leaf |
 </details>
 
+<br></br>
+### Items
 
+<details>
+<summary> List </summary>
 
-
-
-
-
-
-
-
-
+| List |
+| :-: |
+</details>
 
 
 
@@ -59,25 +57,12 @@ To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on
 <br></br>
 # Settings & Commands
 
-<details close>
-<summary> Options </summary>
-
-| Pack Update | Command | Description |
-| :-: | :- | :- |
-| `v1.0.0+` | /function gamerule:agriculture_expanded/use_templates {`set`:"<`true\|false`>"} | Toggles if the smithing table uses templates for trimming custom items |
-| `v1.0.0+` | /function gamerule:agriculture_expanded/change_breeding {`set`:"<`true\|false`>"} | Toggles all breeding changes made by the datapack |
-| `v1.0.0+` | /function gamerule:agriculture_expanded/april_fools_gene {`set`:"<`true\|false`>"} | An easter egg from an old datapack of mine. Gives wolves nonsense stats |
-| `v1.0.0+` | /function gamerule:agriculture_expanded/change_fishing {`set`:"<`true\|false`>"} | Toggles all fishing changes made by the datapack |
-| `v1.0.0+` | /function gamerule:agriculture_expanded/fishing_hazards {`set`:"<`true\|false`>"} | Toggles whether hazards can be fished up by players |
-| `v1.0.0+` | /function gamerule:agriculture_expanded/force_biome {`set`:"<`vanilla\|none\|caves\|deserts`>"} | Sets all fishing loot to one loot table `(mainly for development purposes)` |
-</details>
-
 <details>
 <summary> Uninstall </summary>
 
 | Pack Update | Command |
 | :-: | :- |
-| `v1.0.0+` | /function uninstall:agriculture_expanded |
+| `v1.0.0+` | /function uninstall:pokehat |
 </details>
 
 <br></br>
@@ -89,20 +74,16 @@ To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.20v1.0.0` | `TBA` | TBA |
+| `1.20v1.0.0` | `TBA` | Added `Brendan's Hat` • added `Calem's Hat` • added `Dawn's Hat` • added `Elio's Hat` • added `Ethan's Hat` • added `Florian's Hat` • added `Gloria's Hat` • added `Hilbert's Hat` • added `Hilda's Hat` • added `Juliana's Hat` • added `Leaf's Hat` • added `Lucas' Hat` • added `Lyra's Hat` • added `May's Hat` • added `Nate's Hat` • added `Red's Hat` • added `Rosa's Hat` • added `Selene's Hat` • added `Serena's Hat` • added `Victor's Hat` |
 </details>
 
 <br></br>
 <br></br>
 # Gallery
 
-| Promotional Images |
-| :-: |
-| [![](https://i.imgur.com/v0IZvcO.png "Drafts of Manual Textures")](https://i.imgur.com/Guoj1RJ.png) [![](https://i.imgur.com/l0DjvXI.png "Smelting Stone")](https://i.imgur.com/eOtqr32.png) |
-
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/Cy3Nq3H.png "Agrarian's Workbench")](https://i.imgur.com/iz2Smo8.png) [![](https://i.imgur.com/cCTB7P5.jpg "Rancher's Manual Feedback")](https://i.imgur.com/FCl0Hej.jpg) [![](https://i.imgur.com/WJzADhE.jpg "Diamond Fishing Rod on a Smithing Table")](https://i.imgur.com/qzJRUcG.jpg) [![](https://i.imgur.com/KnFo19N.png "Beehive info given when using a Rancher's Manual")](https://i.imgur.com/mOw6IBl.png) [![](https://i.imgur.com/LVNyU4m.png "Loot Chests")](https://i.imgur.com/HZHCpfi.png) |
+| TBA |
 
 <br></br>
 <br></br>
