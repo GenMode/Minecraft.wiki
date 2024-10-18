@@ -12,7 +12,7 @@ This datapack uses dropcrafting to add wearable hats into your [cobblemon](https
 <br></br>
 # Features
 ### Recipes
-To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on top of a [loom](https://minecraft.wiki/w/Loom) with another item (specified below)
+To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on top of a [loom](https://minecraft.wiki/w/Loom) along with an item next to it (specified below)
 
 <details>
 <summary> Protagonist Hats </summary>
