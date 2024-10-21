@@ -1,4 +1,5 @@
-# GEN'S WIKI
+# About
+*Welcome to the GenMode wiki*
 
 | **GenMode** |
 | :-: |
