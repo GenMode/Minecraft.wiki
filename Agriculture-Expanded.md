@@ -164,7 +164,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.20v1.0.0` | `TBA` | TBA |
+| `1.20_v1.0.0` | `TBA` | TBA |
 </details>
 
 <br></br>
