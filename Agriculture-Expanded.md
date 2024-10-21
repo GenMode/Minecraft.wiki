@@ -6,6 +6,8 @@
 
 A lot of [Minecraft](https://minecraft.wiki/w/Minecraft) features are underdeveloped especially its fishing, farming and breeding. This datapack is a combination of three different datapacks of mine bringing improvements that hopefully solve that issue. 
 
+
+
 <br></br>
 <br></br>
 # Features
@@ -32,6 +34,7 @@ Notes:
 - All breedable mobs have the potential for genes even modded ones
 - Giving a mob the tag `data.Entity` will prevent it from gaining these genes
 </details>
+
 
 <br></br>
 ### Blocks
@@ -77,10 +80,11 @@ A [mob's](https://minecraft.wiki/w/Mob) genetics can be accessed through the [Ra
 - [Horse](https://minecraft.wiki/w/Horse) stats and [Panda](https://minecraft.wiki/w/Panda) genes can be viewed with the Rancher's Manual as well
 - If you want a mob exempt from the genetics system you can give it the [tag](https://minecraft.wiki/w/Commands/tag) "`data.Entity`" which disables that
 
-|Gallery|
+| Gallery |
 | :-: |
 | [![](https://i.imgur.com/sNSnrc9.jpg "Posted to Twitter Jul-16-2023")](https://twitter.com/DatapackGen/status/1680815080597000193) |
 </details>
+
 
 <br></br>
 ### Items
@@ -155,6 +159,8 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 | `v1.0.0+` | /function uninstall:agriculture_expanded |
 </details>
 
+
+
 <br></br>
 <br></br>
 # History
@@ -166,6 +172,8 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 | :-: | :-: | :- |
 | `1.20_v1.0.0` | `TBA` | TBA |
 </details>
+
+
 
 <br></br>
 <br></br>
