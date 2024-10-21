@@ -1,10 +1,13 @@
 # About
 *Welcome to the Gen Assets wiki*
+
 | Gen Assets |
 | :-: |
 | [![](https://i.imgur.com/rUnplkt.png "Title card for Gen Assets")](https://i.imgur.com/hWpxU2i.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 18th, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.2.22](https://modrinth.com/resourcepack/gen-assets/version/0.2.22)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/resourcepack/gen-assets)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-datapack-resources/)</br> |
 
 This is just a resourcepack that contains needed assets for some [datapacks](https://minecraft.wiki/w/Data_Pack) to work. Nobody wants to download a resourcepack per datapack so having it all centralized makes it easier on the people using it.
+
+
 
 <br></br>
 <br></br>
@@ -14,6 +17,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | Datapacks |
 | :-: |
 | [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded [WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/UXD2smM.png "Inventory Blocks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) [![](https://i.imgur.com/bSQFOMe.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) [![](https://i.imgur.com/DopuhTw.png "Villager Hats")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
+
 
 
 <br></br>
@@ -69,6 +73,8 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.21` | `Sep-28th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.22` | `Oct-11th-2024` | Updated resources for [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
 </display>
+
+
 
 <br></br>
 <br></br>
