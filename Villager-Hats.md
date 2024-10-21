@@ -1,10 +1,13 @@
 # About
 *Welcome to the Villager Hats wiki*
+
 | Villager Hats |
 | :-: |
 | [![](https://i.imgur.com/Xvg9QFt.png "Title card for Villager Hats")](https://i.imgur.com/SJnAYy8.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jan 27, 2024`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.1.15](https://modrinth.com/datapack/trade-villager-hats/version/0.1.15)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [1.21.1](https://minecraft.wiki/w/Java_Edition_1.21.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/gens-villager-hats)</br><br>• [Modrinth](https://modrinth.com/datapack/trade-villager-hats)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-villager-hats/)</br> |
 
 It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE DON'T! Now they sell you them. When a villager reaches max profession level they gain a trade that sells you their available hats. Very cool.
+
+
 
 <br></br>
 <br></br>
@@ -41,7 +44,6 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 </details>
 
 
-
 <br></br>
 ### Items
 
@@ -52,6 +54,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | :-: |
 | [![](https://i.imgur.com/LIACu1K.png "Desert Hat")](https://i.imgur.com/2LPUXXE.png) [![](https://i.imgur.com/XPuAeKA.png "Savanna Hat")](https://i.imgur.com/85l0lQY.png) [![](https://i.imgur.com/w6qsqMw.png "Snow Hat")](https://i.imgur.com/0aAogbV.png) [![](https://i.imgur.com/qGlvlKl.png "Swamp Hat")](https://i.imgur.com/9tPwns0.png) [![](https://i.imgur.com/iPogCkC.png "Armorer's Hat")](https://i.imgur.com/qbeEere.png) [![](https://i.imgur.com/1cN2EM9.png "Butcher's Hat")](https://i.imgur.com/mNtZufN.png) [![](https://i.imgur.com/11bqaNd.png "Cartographer's Hat")](https://i.imgur.com/bddNqjE.png) [![](https://i.imgur.com/38XuPIM.png "Farmer's Hat")](https://i.imgur.com/wCsK5eg.png) [![](https://i.imgur.com/Wb4dNri.png "Fisherman's Hat")](https://i.imgur.com/4VPS7a5.png) [![](https://i.imgur.com/HbDBHnu.png "Fletcher's Hat")](https://i.imgur.com/sGnwbpL.png) [![](https://i.imgur.com/x3kS4dl.png "Librarian's Hat")](https://i.imgur.com/poJeher.png) [![](https://i.imgur.com/wMuuW21.png "Shepherd's Hat")](https://i.imgur.com/lNVEf4g.png) [![](https://i.imgur.com/DmLcKWp.png "Wandering Trader's Hat")](https://i.imgur.com/LXGg2GT.png) [![](https://i.imgur.com/ubpsahM.png "Weaponsmith's Hat")](https://i.imgur.com/NhpIUIX.png) |
 </details>
+
 
 
 <br></br>
@@ -65,6 +68,8 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | :-: | :- |
 | `v0.0.0+` | /function uninstall:villager_hats |
 </details>
+
+
 
 <br></br>
 <br></br>
@@ -96,6 +101,8 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | `1.21_v0.1.16` | `Aug-20th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
 </details>
 
+
+
 <br></br>
 <br></br>
 # Gallery
@@ -103,6 +110,8 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | Screenshots |
 | :-: |
 | [![](https://i.imgur.com/WtRWLFI.png "A chest filled with hats")](https://i.imgur.com/pJ8l8pv.png) [![](https://i.imgur.com/CKzx70U.png "Librarian hat in inventory")](https://i.imgur.com/uoB4jG2.png) [![](https://i.imgur.com/k2CIhgl.png "Villager trading a Fisherman's Hat")](https://i.imgur.com/EYgVyC1.png) [![](https://i.imgur.com/lCXy4XH.png "Wearing a Farmer's Hat")](https://i.imgur.com/Yar1nuW.png) [![](https://i.imgur.com/97q8yF8.png "A snow hat on an armor stand")](https://i.imgur.com/O9KEioF.png) |
+
+
 
 <br></br>
 <br></br>
