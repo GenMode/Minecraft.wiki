@@ -73,7 +73,7 @@ To craft a hat throw a [leather cap](https://minecraft.wiki/w/Leather_Helmet) on
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.20v1.0.0` | `TBA` | Added `Brendan's Hat` • added `Calem's Hat` • added `Dawn's Hat` • added `Elio's Hat` • added `Ethan's Hat` • added `Florian's Hat` • added `Gloria's Hat` • added `Hilbert's Hat` • added `Hilda's Hat` • added `Juliana's Hat` • added `Leaf's Hat` • added `Lucas' Hat` • added `Lyra's Hat` • added `May's Hat` • added `Nate's Hat` • added `Red's Hat` • added `Rosa's Hat` • added `Selene's Hat` • added `Serena's Hat` • added `Victor's Hat` |
+| `1.20_v1.0.0` | `TBA` | Added `Brendan's Hat` • added `Calem's Hat` • added `Dawn's Hat` • added `Elio's Hat` • added `Ethan's Hat` • added `Florian's Hat` • added `Gloria's Hat` • added `Hilbert's Hat` • added `Hilda's Hat` • added `Juliana's Hat` • added `Leaf's Hat` • added `Lucas' Hat` • added `Lyra's Hat` • added `May's Hat` • added `Nate's Hat` • added `Red's Hat` • added `Rosa's Hat` • added `Selene's Hat` • added `Serena's Hat` • added `Victor's Hat` |
 </details>
 
 <br></br>
