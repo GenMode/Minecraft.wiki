@@ -1,5 +1,5 @@
 # About
-*This article is currently a stub, more will be added over a period of time.*
+*Welcome to the Agriculture Expanded wiki*
 
 | Agriculture Expanded |
 | :-: |
