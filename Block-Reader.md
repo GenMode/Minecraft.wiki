@@ -78,31 +78,31 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.16v0.0` | `Dec-6th-2020` | Added `1.15` Building Blocks  |
-| `1.16v0.1` | `Mar-6th-2021` | Misc updates in an attempt to make it run faster  |
-| `1.17v0.2` | `May-15h-2023` | Updated to `1.17` • optimized Code • renamed to `"Block Viewer"` • added `mode` settings • added `color` settings • made `translation` compatible |
-| `1.18v0.3` | `May-22nd-2023` | Updated to `1.18` • optimized Code |
-| `1.19v0.4` | `May-31st-2023` | Updated to `1.19` • optimized Code |
-| `1.20v1.0.0` | `Mar-4th-2024` | Made compatible with `1.20` |
-| `1.20v1.1.0` | `Mar-10th-2024` | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Cobblemon` • added compatibility with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
-| `1.20v1.1.1` | `Mar-16th-2024` | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
-| `1.20v1.1.2` | `Mar-24th-2024` | **MISC:**<br>Fixed `beds` not displaying correctly • fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `More Geodes`</br> |
-| `1.20v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility for `Loot Balls` • fixed `mints` from `Cobblemon` not displaying coreectly</br> |
-| `1.20v1.1.4` | `Apr-6th-2024` | **MISC:**<br>Fixed bug where `Sweet Berry Bushes` displaying incorrectly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Gravestones`</br> |
-| `1.20v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • fixed `Cave Vines Plant` not displaying correctly • fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Waystones`</br> |
-| `1.20v1.1.6` | `Apr-20th-2024` | Fixed `reload` text |
-| `1.20v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
-| `1.20v1.2.1` | `Jun-1st-2024` | Misc `compatibility` fixes |
-| `1.20v1.3.0` | `Aug-21st-2024` | **MISC:**<br>Changed namespace to `block_reader` • transfered `assets`</br> <br></br><br>**COMPATIBILITY:**</br><br>Renamed `data.BLOCK` to `data.block`</br> |
-| `1.20v1.3.1` | `Aug-22nd-2024` | Added compatibility to `Handcrafted` • added compatibility to `Immersive Portals` • added compatibility to `Item Placer` |
-| `1.20v1.3.2` | `Aug-23rd-2024` | Updated to Minecraft `1.20.3` |
-| `1.20v1.3.3` | `Aug-24th-2024` | Updated to Minecraft `1.20.4` |
-| `1.20v1.3.4` | `Aug-25th-2024` | Added compatibility to `Chipped` |
-| `1.20v1.3.5` | `Aug-26th-2024` | Updated to Minecraft `1.20.5` |
-| `1.20v1.3.6` | `Aug-28th-2024` | Updated to Minecraft `1.20.6` |
-| `1.21v1.3.7` | `Aug-31st-2024` | Updated to Minecraft `1.21` |
-| `1.20v1.3.8` | `Sep-4th-2024` | Added compatibility to `New World` |
-| `1.21v1.3.9` | `Sep-9th-2024` | Updated to Minecraft `1.21.1` |
+| `1.16_v0.0` | `Dec-6th-2020` | Added `1.15` Building Blocks  |
+| `1.16_v0.1` | `Mar-6th-2021` | Misc updates in an attempt to make it run faster  |
+| `1.17_v0.2` | `May-15h-2023` | Updated to `1.17` • optimized Code • renamed to `"Block Viewer"` • added `mode` settings • added `color` settings • made `translation` compatible |
+| `1.18_v0.3` | `May-22nd-2023` | Updated to `1.18` • optimized Code |
+| `1.19_v0.4` | `May-31st-2023` | Updated to `1.19` • optimized Code |
+| `1.20_v1.0.0` | `Mar-4th-2024` | Made compatible with `1.20` |
+| `1.20_v1.1.0` | `Mar-10th-2024` | **MISC:**<br>Fixed bug where `vines` aren't displayed correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Cobblemon` • added compatibility with `HyliaCraft`</br><br></br> <br>**TAGS:**</br><br>Added `Water` to `dspl:seethrough`</br> |
+| `1.20_v1.1.1` | `Mar-16th-2024` | **MISC:**<br>Fixed bugs where some `block names` were incorrectly displayed</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Farmer's Delight`</br> |
+| `1.20_v1.1.2` | `Mar-24th-2024` | **MISC:**<br>Fixed `beds` not displaying correctly • fixed `tall flowers` not displaying correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `More Geodes`</br> |
+| `1.20_v1.1.3` | `Mar-31st-2024` | **MISC:**<br>Fixed `torchflower crops` not displaying correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility for `Loot Balls` • fixed `mints` from `Cobblemon` not displaying coreectly</br> |
+| `1.20_v1.1.4` | `Apr-6th-2024` | **MISC:**<br>Fixed bug where `Sweet Berry Bushes` displaying incorrectly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Gravestones`</br> |
+| `1.20_v1.1.5` | `Apr-14th-2024` | **MISC:**<br>Fixed `Cave Vines` not displaying correctly • fixed `Cave Vines Plant` not displaying correctly • fixed `Glow Lichen` not displaying correctly</br><br></br> <br>**COMPATIBILITY:**</br><br>Added compatibility with `Waystones`</br> |
+| `1.20_v1.1.6` | `Apr-20th-2024` | Fixed `reload` text |
+| `1.20_v1.2.0` | `Apr-27th-2024` | **MISC:**<br>Renamed to `"Block Reader"` • setting `display_color` now supports `hex`</br> <br></br><br>**TAGS:**</br><br>Added `Light` to `gen_read:seethrough`</br> |
+| `1.20_v1.2.1` | `Jun-1st-2024` | Misc `compatibility` fixes |
+| `1.20_v1.3.0` | `Aug-21st-2024` | **MISC:**<br>Changed namespace to `block_reader` • transfered `assets`</br> <br></br><br>**COMPATIBILITY:**</br><br>Renamed `data.BLOCK` to `data.block`</br> |
+| `1.20_v1.3.1` | `Aug-22nd-2024` | Added compatibility to `Handcrafted` • added compatibility to `Immersive Portals` • added compatibility to `Item Placer` |
+| `1.20_v1.3.2` | `Aug-23rd-2024` | Updated to Minecraft `1.20.3` |
+| `1.20_v1.3.3` | `Aug-24th-2024` | Updated to Minecraft `1.20.4` |
+| `1.20_v1.3.4` | `Aug-25th-2024` | Added compatibility to `Chipped` |
+| `1.20_v1.3.5` | `Aug-26th-2024` | Updated to Minecraft `1.20.5` |
+| `1.20_v1.3.6` | `Aug-28th-2024` | Updated to Minecraft `1.20.6` |
+| `1.21_v1.3.7` | `Aug-31st-2024` | Updated to Minecraft `1.21` |
+| `1.20_v1.3.8` | `Sep-4th-2024` | Added compatibility to `New World` |
+| `1.21_v1.3.9` | `Sep-9th-2024` | Updated to Minecraft `1.21.1` |
 </details>
 
 
