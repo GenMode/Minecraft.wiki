@@ -1,8 +1,9 @@
 # About
 *Welcome to the Gen's 32x32 wiki*
-|Gen's 32x32|
-|:-:|
-|[![](https://i.imgur.com/6Ry6B0S.png "Title card for Gen's 32x32")](https://i.imgur.com/897SGZ8.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Release Date:** `October 9h, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Latest Update:** [v0.0](https://modrinth.com/resourcepack/gens-32x32/version/0.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Versions:**</br> <br>[1.12](https://minecraft.wiki/w/Java_Edition_1.12) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br> <br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/resourcepack/gens-32x32)</br> <br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-32x32/)</br>|
+
+| Gen's 32x32 |
+| :-: |
+| [![](https://i.imgur.com/6Ry6B0S.png "Title card for Gen's 32x32")](https://i.imgur.com/897SGZ8.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `October 9h, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.0](https://modrinth.com/resourcepack/gens-32x32/version/0.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.12](https://minecraft.wiki/w/Java_Edition_1.12) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/resourcepack/gens-32x32)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-32x32/)</br> |
 
 Since I've made a lot of resourcepacks for personal use over the years and have done item textures for a number of mods I thought it was time to make one of these to release to the public.
 
@@ -17,6 +18,7 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 **Note:** This is very WIP but I'll be updating this periodically as I go
 
 
+
 <br></br>
 <br></br>
 # History
@@ -29,6 +31,8 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 | `1.20_v0.0` | `Oct-10th-2023` | **LANG:**<br>Added Roman Numerals from `11 - 255`</br><br></br> <br>**MODELS:**</br><br>Modified `Banner Patterns` to have one texture and one overlay</br><br></br> <br>**ITEMS:**</br><br>Added `Banner Patterns` • added `Blaze Rod` • added `Bone` • added `dusts/meals/powders` • added `Egg` • added `Feather` • added `Ghast Tear` • added `hides/leathers` • added `Ink Sacs` • added `Inventory GUI` • added `Maps` • added `Paper` • added `Rabbit Foot` • added `Rotten Flesh` • made `armor slots` invisible</br> |
 </details>
 
+
+
 <br></br>
 <br></br>
 # Gallery
@@ -40,6 +44,8 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 | Screenshots |
 | :-: |
 | [![](https://i.imgur.com/8bhqXdM.png "Showcase of higher resolution font")](https://i.imgur.com/We2mhcM.png) [![](https://i.imgur.com/5BWKxT4.png "Forcefield redesign")](https://i.imgur.com/IRwIS64.png) [![](https://i.imgur.com/rLtBgRs.png "An older draft of a fishing rod design next to a new one")](https://i.imgur.com/fIYao1J.png)|
+
+
 
 <br></br>
 <br></br>
