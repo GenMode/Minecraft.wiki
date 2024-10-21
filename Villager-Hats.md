@@ -75,25 +75,25 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.20v0.0.0` | `Jan-27th-2024`  | **MISC:**<br>Launched `"Gen's Villager Hats"`</br><br></br> <br>**ITEMS:**</br> <br>Added `Desert Hat` • added `Savanna Hat` • added `Snow Hat` • added `Swamp Hat` • added `Armorer's Hat` • added `Butcher's Hat` • added `Cartographer's Hat` • added `Farmer's Hat` • added `Fisherman's Hat` • added `Fletcher's Hat` • added `Librarian's Hat` • added `Shepherd's Hat` • added `Weaponsmith's Hat`</br> |
-| `1.20v0.0.1` | `Feb-26th-2024` | Misc `bug` fixes |
-| `1.20v0.1.0` | `May-15th-2024` | **MISC:**<br>Made `hat models` less "squished" lol • transferred assets</br> <br></br><br>**ITEMS:**</br><br>Added `Wandering Trader's Hat`</br><br>Updated `Cartographer's Hat` texture • updated `Librarian's Hat` texture • updated `Weaponsmith's Hat` texture</br> |
-| `1.20v0.1.1` | `May-18th-2024` | Made compatible with latest version of [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
-| `1.20v0.1.2` | `May-22nd-2024` | Fixed bug where `pack tooltip` displayed untranslated • fixed bug where only [villagers](https://minecraft.wiki/w/Villager) that spawn at `level 5` sell hats |
-| `1.20v0.1.3` | `May-23rd-2024` | Misc `fixes` |
-| `1.20v0.1.4` | `May-27-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` • fixed `bug` where `hats` stack under certain conditions |
-| `1.20v0.1.5` | `May-30th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
-| `1.20v0.1.6` | `Jun-20th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` |
-| `1.20v0.1.7` | `Jun-22nd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.1` |
-| `1.20v0.1.8` | `Jun-27th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.2` |
-| `1.20v0.1.9` | `Jun-30th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.3` |
-| `1.20v0.1.10` | `Jul-3rd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.4` |
-| `1.20v0.1.11` | `Jul-6th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.5` |
-| `1.20v0.1.12` | `Jul-10th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.6` |
-| `1.21v0.1.13` | `Jul-28th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0` |
-| `1.21v0.1.14` | `Aug-4th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1` |
-| `1.21v0.1.15` | `Aug-14th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
-| `1.21v0.1.16` | `Aug-20th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
+| `1.20_v0.0.0` | `Jan-27th-2024`  | **MISC:**<br>Launched `"Gen's Villager Hats"`</br><br></br> <br>**ITEMS:**</br> <br>Added `Desert Hat` • added `Savanna Hat` • added `Snow Hat` • added `Swamp Hat` • added `Armorer's Hat` • added `Butcher's Hat` • added `Cartographer's Hat` • added `Farmer's Hat` • added `Fisherman's Hat` • added `Fletcher's Hat` • added `Librarian's Hat` • added `Shepherd's Hat` • added `Weaponsmith's Hat`</br> |
+| `1.20_v0.0.1` | `Feb-26th-2024` | Misc `bug` fixes |
+| `1.20_v0.1.0` | `May-15th-2024` | **MISC:**<br>Made `hat models` less "squished" lol • transferred assets</br> <br></br><br>**ITEMS:**</br><br>Added `Wandering Trader's Hat`</br><br>Updated `Cartographer's Hat` texture • updated `Librarian's Hat` texture • updated `Weaponsmith's Hat` texture</br> |
+| `1.20_v0.1.1` | `May-18th-2024` | Made compatible with latest version of [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
+| `1.20_v0.1.2` | `May-22nd-2024` | Fixed bug where `pack tooltip` displayed untranslated • fixed bug where only [villagers](https://minecraft.wiki/w/Villager) that spawn at `level 5` sell hats |
+| `1.20_v0.1.3` | `May-23rd-2024` | Misc `fixes` |
+| `1.20_v0.1.4` | `May-27-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` • fixed `bug` where `hats` stack under certain conditions |
+| `1.20_v0.1.5` | `May-30th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
+| `1.20_v0.1.6` | `Jun-20th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` |
+| `1.20_v0.1.7` | `Jun-22nd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.1` |
+| `1.20_v0.1.8` | `Jun-27th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.2` |
+| `1.20_v0.1.9` | `Jun-30th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.3` |
+| `1.20_v0.1.10` | `Jul-3rd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.4` |
+| `1.20_v0.1.11` | `Jul-6th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.5` |
+| `1.20_v0.1.12` | `Jul-10th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.6` |
+| `1.21_v0.1.13` | `Jul-28th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0` |
+| `1.21_v0.1.14` | `Aug-4th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1` |
+| `1.21_v0.1.15` | `Aug-14th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
+| `1.21_v0.1.16` | `Aug-20th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
 </details>
 
 <br></br>
