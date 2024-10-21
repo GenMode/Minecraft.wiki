@@ -25,49 +25,49 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 
 | Version ID | Release Data | Changelog |
 | :-: | :-: | :- |
-| `1.15v0.0` | `Jun-30th-2020` | Added support for [Personal Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
-| `1.16v0.1` | `Jun-30th-2020` | Renamed to "GenData Resources" • added support for [REDACTED]() |
-| `1.16v0.2` | `Jul-6th-2020` | Renamed to "GenData Textures" • added support for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.16v0.3` | `Aug-7th-2020` | Added support for [Player Commands](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
-| `1.16v0.4` | `Aug-29th-2020` | Updated textures for [Handheld Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
-| `1.16v0.5` | `Sep-5th-2020` | Added support for [Armored Elytras](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) |
-| `1.16v0.6` | `Sep-20th-2020` | Added support for [Gen API](https://www.planetminecraft.com/data-pack/gen-api/) |
-| `1.16v0.7` | `Nov-21st-2020` | Added support for [Better Brewing](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) |
-| `1.16v0.8` | `Nov-21st-2020` | Fixed mismatched ID |
-| `1.16v0.9` | `Dec-13th-2020` | Updated textures for [Server Utilities](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
-| `1.16v1.0` | `Feb-20th-2021` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.17v1.1` | `Jul-6th-2021` | Added support for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
-| `1.17v1.2` | `Jul-17th-2021` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.17v1.3` | `Aug-30th-20201` | Added support for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
-| `1.17v1.4` | `Oct-24th-2021` | Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
-| `1.17v1.5` | `Mar-6th-2022` | Updated textures for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
-| `1.17v1.6` | `Apr-23rd-2022` | Added support for [Dog Traits](https://www.planetminecraft.com/data-pack/dog-stats-april-fools/) |
-| `1.17v1.7` | `Apr-23rd-2022` | Renamed to "Datapack Resources" • updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
-| `1.17v1.8` | `May-5th-2022` | Updated textures for [Server Utilities](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
-| `1.18v1.9` | `May-14th-2022` | Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
-| `1.18v2.0` | `May-23rd-2022` | Updated textures for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
-| `1.18v2.1` | `May-28th-2022` | Updated textures for [Armored Elytras](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) |
-| `1.18v2.2` | `Jan-30th-2022` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.18v2.3` | `Feb-27th-2023` | Updated textures for [Inventory Blocks](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
-| `1.18v2.4` | `Mar-7th-2023` | Updated textures for [Inventory Blocks](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
-| `1.18v2.5` | `Mar-13th-2023` | Updated textures for [Better Brewing](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) |
-| `1.19v2.6` | `Apr-4th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v2.7` | `Jun-19th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v0.2.8` | `Dec-6th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20.2.9` | `Jan-27th-2024` | Added textures for [Gen's Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
-| `1.20v0.2.10` | `May-11th-2024` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v0.2.11` | `May-15th-2024` | Updated textures for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
-| `1.20v0.2.12` | `May-26th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v0.2.13` | `May-27th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
-| `1.20v0.2.14` | `Jun-19th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v0.2.15` | `Jun-25th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
-| `1.20v0.2.16` | `Jul-27th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20v0.2.17` | `Jul-31st-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) and [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.21v0.2.18` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
-| `1.21v0.2.19` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
-| `1.21v0.2.20` | `Sep-10th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
-| `1.21v0.2.21` | `Sep-28th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
-| `1.21v0.2.22` | `Oct-11th-2024` | Updated resources for [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
+| `1.15_v0.0` | `Jun-30th-2020` | Added support for [Personal Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
+| `1.16_v0.1` | `Jun-30th-2020` | Renamed to "GenData Resources" • added support for [REDACTED]() |
+| `1.16_v0.2` | `Jul-6th-2020` | Renamed to "GenData Textures" • added support for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.16_v0.3` | `Aug-7th-2020` | Added support for [Player Commands](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
+| `1.16_v0.4` | `Aug-29th-2020` | Updated textures for [Handheld Beacons](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
+| `1.16_v0.5` | `Sep-5th-2020` | Added support for [Armored Elytras](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) |
+| `1.16_v0.6` | `Sep-20th-2020` | Added support for [Gen API](https://www.planetminecraft.com/data-pack/gen-api/) |
+| `1.16_v0.7` | `Nov-21st-2020` | Added support for [Better Brewing](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) |
+| `1.16_v0.8` | `Nov-21st-2020` | Fixed mismatched ID |
+| `1.16_v0.9` | `Dec-13th-2020` | Updated textures for [Server Utilities](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
+| `1.16_v1.0` | `Feb-20th-2021` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.17_v1.1` | `Jul-6th-2021` | Added support for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
+| `1.17_v1.2` | `Jul-17th-2021` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.17_v1.3` | `Aug-30th-20201` | Added support for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
+| `1.17_v1.4` | `Oct-24th-2021` | Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
+| `1.17_v1.5` | `Mar-6th-2022` | Updated textures for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
+| `1.17_v1.6` | `Apr-23rd-2022` | Added support for [Dog Traits](https://www.planetminecraft.com/data-pack/dog-stats-april-fools/) |
+| `1.17_v1.7` | `Apr-23rd-2022` | Renamed to "Datapack Resources" • updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
+| `1.17_v1.8` | `May-5th-2022` | Updated textures for [Server Utilities](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
+| `1.18_v1.9` | `May-14th-2022` | Updated textures for [Better Farming](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) |
+| `1.18_v2.0` | `May-23rd-2022` | Updated textures for [Better Fishing](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) |
+| `1.18_v2.1` | `May-28th-2022` | Updated textures for [Armored Elytras](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) |
+| `1.18_v2.2` | `Jan-30th-2022` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.18_v2.3` | `Feb-27th-2023` | Updated textures for [Inventory Blocks](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
+| `1.18_v2.4` | `Mar-7th-2023` | Updated textures for [Inventory Blocks](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) |
+| `1.18_v2.5` | `Mar-13th-2023` | Updated textures for [Better Brewing](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) |
+| `1.19_v2.6` | `Apr-4th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v2.7` | `Jun-19th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v0.2.8` | `Dec-6th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v0.2.9` | `Jan-27th-2024` | Added textures for [Gen's Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
+| `1.20_v0.2.10` | `May-11th-2024` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v0.2.11` | `May-15th-2024` | Updated textures for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
+| `1.20_v0.2.12` | `May-26th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v0.2.13` | `May-27th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
+| `1.20_v0.2.14` | `Jun-19th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v0.2.15` | `Jun-25th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
+| `1.20_v0.2.16` | `Jul-27th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.20_v0.2.17` | `Jul-31st-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) and [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
+| `1.21_v0.2.18` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
+| `1.21_v0.2.19` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
+| `1.21_v0.2.20` | `Sep-10th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
+| `1.21_v0.2.21` | `Sep-28th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
+| `1.21_v0.2.22` | `Oct-11th-2024` | Updated resources for [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
 </display>
 
 <br></br>
