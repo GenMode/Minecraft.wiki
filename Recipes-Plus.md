@@ -1,5 +1,6 @@
 # About
 *Welcome to the Recipes Plus wiki*
+
 | Recipes Plus |
 | :-: |
 | [![](https://i.imgur.com/eYlsOmh.png "Title card for Recipes Plus")](https://i.imgur.com/FpjfTrk.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jun 12 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.3.5](https://modrinth.com/datapack/recipes-plus/version/1.3.5)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Modrinth](https://modrinth.com/datapack/recipes-plus/versions)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/)</br> |
@@ -10,7 +11,6 @@ This datapack intends to add common sense additions like dye mixing or slabs to 
 <summary> Compatibility </summary>
 
 If you would like a compatibility added please request it on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
-
 <br>
 
 | Mods |
@@ -18,8 +18,8 @@ If you would like a compatibility added please request it on my [issue tracker](
 | [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/9A6RuC3.png "Cobblemon Unimplemented Items [Modrinth]")](https://modrinth.com/mod/cobblemon-unimplemented-items) [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) [![](https://i.imgur.com/SuMfxMC.png "Enchanted Vertical Slabs [Modrinth]")](https://modrinth.com/mod/enchanted-vertical-slabs) [![](https://i.imgur.com/2DIZIYV.png "Explorer's Compass [Modrinth]")](https://modrinth.com/mod/explorers-compass) [![](https://i.imgur.com/Wjpq8af.png "Fishing Paradise [Modrinth]")](https://modrinth.com/mod/fishingparadise) [![](https://i.imgur.com/8HLc9af.png "Handcrafted [Modrinth]")](https://modrinth.com/mod/handcrafted) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) [![](https://i.imgur.com/vDStyeW.png "Music Maker Mod [Modrinth]")](https://modrinth.com/mod/music-maker-mod) [![](https://i.imgur.com/yOcCV7g.png "Nature's Compass [Modrinth]")](https://modrinth.com/mod/natures-compass) [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
 *Projects with added compatibility*
-
 </details>
+
 
 
 <br></br>
@@ -159,9 +159,6 @@ The following is a list of previously uncraftable items that now have been given
 
 
 
-
-
-
 <br></br>
 <br></br>
 # History
@@ -193,6 +190,8 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.3.5` | `Oct-10th-2024` | Updated to Minecraft 1.21.1 |
 </details>
 
+
+
 <br></br>
 <br></br>
 # Gallery
@@ -200,6 +199,8 @@ The following is a list of previously uncraftable items that now have been given
 | Screenshots |
 | :-: |
 | [![](https://i.imgur.com/zyoKh3V.png "Glowstone")](https://i.imgur.com/NOViyyq.png) [![](https://i.imgur.com/JrAjcrd.png "Slab smelting")](https://i.imgur.com/codG4MZ.png) [![](https://i.imgur.com/qWNofRx.png "Smooth Stone stonecutting")](https://i.imgur.com/YfFhn60.png) [![](https://i.imgur.com/IuussUh.png "Bookshelf Crafting")](https://i.imgur.com/sEiIIqY.png) [![](https://i.imgur.com/2zUpxxm.png "Clay")](https://i.imgur.com/Z55BwKy.png) [![](https://i.imgur.com/9OuAsqX.png "Copper rusting")](https://i.imgur.com/4kNnyGB.png) [![](https://i.imgur.com/yV2SkGI.png "Mossy Wall")](https://i.imgur.com/n1EBmNN.png) [![](https://i.imgur.com/Jkrtnns.png "Slabs being turned into Bricks")](https://i.imgur.com/pBEMEJi.png) [![](https://i.imgur.com/VglpxJo.png "Bowl emptying")](https://i.imgur.com/oSPDEeC.png) [![](https://i.imgur.com/28mcwHx.png "Bottle emptying")](https://i.imgur.com/W0OLCxx.png) [![](https://i.imgur.com/HEfxE6i.png "Sticks from Saplings")](https://i.imgur.com/0jozJyC.png) [![](https://i.imgur.com/9Pf6Els.png "Moss removal")](https://i.imgur.com/xqsITSs.png) [![](https://i.imgur.com/bkrWoxb.png "Leather taken from a Book")](https://i.imgur.com/zY6MaZ1.png) [![](https://i.imgur.com/xEcQNUq.png "Map clearing")](https://i.imgur.com/wq7R4P3.png) [![](https://i.imgur.com/ixAAQZ9.png "Green Dye mixing")](https://i.imgur.com/TNjdaZf.png) [![](https://i.imgur.com/UrLb3Xq.png "Brown Dye mixing")](https://i.imgur.com/SBGS7yN.png) [![](https://i.imgur.com/sS1Sv4s.png "Light Gray Dye mixing")](https://i.imgur.com/HfJ23a8.png) [![](https://i.imgur.com/xMhOvki.png "Polished Granite Slab")](https://i.imgur.com/0QenJyc.png) [![](https://i.imgur.com/0Clb8T6.png "Birch Planks")](https://i.imgur.com/nmZVfKL.png) [![](https://i.imgur.com/9S3pfaS.png "Crimson Slabs")](https://i.imgur.com/Hv5UmsF.png) [![](https://i.imgur.com/JJa3BIM.png "Blackstone")](https://i.imgur.com/x4ozHHV.png) [![](https://i.imgur.com/95TyVq6.png "Red Nether Bricks Slab")](https://i.imgur.com/QMOsECE.png) [![](https://i.imgur.com/uLrYtmP.png "Pottery Sherd copying")](https://i.imgur.com/poMQE3z.png) [![](https://i.imgur.com/b95JlBy.png "Granite Stairs stonecutting")](https://i.imgur.com/SedXPLl.png) [![](https://i.imgur.com/8ztEVHO.png "Blackstone Wall stonecutting")](https://i.imgur.com/DvIPsEx.png) [![](https://i.imgur.com/uexCEbW.png "Deepslate Slab stonecutting")](https://i.imgur.com/9vjBwzK.png) [![](https://i.imgur.com/O2JU9go.png "Raw Ore Block smelting")](https://i.imgur.com/JrgJx2q.png) [![](https://i.imgur.com/xxtlb7R.png "Cobweb")](https://i.imgur.com/OZrZB46.png) [![](https://i.imgur.com/FU4M6dg.png "Brown Mushroom Block")](https://i.imgur.com/P6qevhX.png) [![](https://i.imgur.com/cNhbfy4.png "Flint")](https://i.imgur.com/4SEwyev.png) [![](https://i.imgur.com/87vJGb0.png "Saddle")](https://i.imgur.com/p5tCmFx.png) |
+
+
 
 <br></br>
 <br></br>
