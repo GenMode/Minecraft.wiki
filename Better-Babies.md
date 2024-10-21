@@ -8,8 +8,6 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 
 
 
-
-
 <br></br>
 <br></br>
 # Features
@@ -19,8 +17,6 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 |:-|:-:|
 | `Passive` | [![](https://i.imgur.com/TUVzIXb.png "Chicken")](https://minecraft.wiki/w/Chicken) [![](https://i.imgur.com/mdzM4fO.png "Cow")](https://minecraft.wiki/w/Cow) [![](https://i.imgur.com/RvTf0k0.png "Fox")](https://minecraft.wiki/w/Fox) [![](https://i.imgur.com/wgm1Tip.png "Mooshroom")](https://minecraft.wiki/w/Mooshroom) [![](https://i.imgur.com/heFWf3Y.png "Pig")](https://minecraft.wiki/w/Pig) [![](https://i.imgur.com/XEoJ8eZ.png "Sheep")](https://minecraft.wiki/w/Sheep) [![](https://i.imgur.com/Iv5IJtq.png "Turtle")](https://minecraft.wiki/w/Turtle) |
 | `Neutral` | [![](https://i.imgur.com/Xc8yLtJ.png "Bee")](https://minecraft.wiki/w/Bee) [![](https://i.imgur.com/dHwVXfN.png "Goat")](https://minecraft.wiki/w/Goat) [![](https://i.imgur.com/dTpVttN.png "Llama")](https://minecraft.wiki/w/Llama) [![](https://i.imgur.com/B5JZnv9.png "Wolf")](https://minecraft.wiki/w/Wolf) |
-
-
 
 
 
@@ -45,8 +41,6 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | :-: | :- |
 | `v0.6+` | /function uninstall:better_babies |
 </details>
-
-
 
 
 
@@ -86,8 +80,6 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 
 
 
-
-
 <br></br>
 <br></br>
 # Gallery
@@ -99,6 +91,8 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | Screenshots |
 | :-: |
 | [![](https://i.imgur.com/HWLTzBV.png "Baby pigs in a carrot farm")](https://i.imgur.com/VYIuSCi.png) [![](https://i.imgur.com/wJTEx2B.png "Chicks in a pen")](https://i.imgur.com/eNAUhKI.png) [![](https://i.imgur.com/ztlb6sX.png "A family of cows")](https://i.imgur.com/ks7lrtK.png) [![](https://i.imgur.com/GVMrhE4.png "A lamb and kid standing")](https://i.imgur.com/aKzXKbm.png) [![](https://i.imgur.com/BYAB6fK.png "Bee grubs approaching a cornflower")](https://i.imgur.com/XWrqAnx.png) [![](https://i.imgur.com/TkhNrOn.png "Turtle hatchlings in a pool")](https://i.imgur.com/vJwDH2V.png) [![](https://i.imgur.com/kbWTPuE.jpg "Sheep Invasion")](https://i.imgur.com/oDqiljm.jpg) [![](https://i.imgur.com/nL018Wp.jpg "Baby gathering")](https://i.imgur.com/C4nuUa6.jpg) [![](https://i.imgur.com/6u5jkKe.jpg "Named baby mobs")](https://i.imgur.com/d5qjHCT.jpg) |
+
+
 
 <br></br>
 <br></br>
