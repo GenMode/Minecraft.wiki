@@ -33,6 +33,8 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | `1.16_v0.5` | `Mar-28th-2021` | Added `Gen API` compatability • added `Server Utilities` compatability  |
 | `1.17_v0.6` | `Aug-15th-2021` | **MISC:**<br>Optimized `Code` • updated to 1.17 • fixed longstanding bug where the `1.15 version` of the `datapack` wouldn't run • set the default to the `experimental spawn mechanics` to disabled • fixed mistaken texts in the `settings` display • added compatability with "[Armored Elytras](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/)" • fixed `Water Potion` Effects</br> <br></br><br>**ENTITIES:**</br><br>`Glowsquids` actually glow (when not damaged) • `Goats` drop `light_gray wool` • `Goats` drop `mutton` • `Glow Berries` give the `Night Vision` effect when eaten now</br> |
 | `1.18_v0.7` | `Jan-3rd-2023` | Misc bug fixes • made compatible with 1.18  |
+| `1.19_v0.8` | `TBA` | Updated to Minecraft `1.19` |
+| `1.20_v0.9` | `TBA` | Updated to Minecraft `1.20` |
 </details>
 
 
