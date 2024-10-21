@@ -1,12 +1,11 @@
 # About
 *Welcome to the Data API wiki*
+
 | Data API |
 | :-: |
 | [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.6.3](https://modrinth.com/datapack/developer-resources/version/1.6.3)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/datapack/developer-resources)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br> |
 
 With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecraft)'s severe lack of tools for developer use
-
-
 
 
 
@@ -164,7 +163,6 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 </details>
 
 
-
 <br></br>
 ### Blocks
 
@@ -188,7 +186,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.21+` | `v1.6.0+` | [Loom](https://minecraft.wiki/w/Loom) | `{data:{Items:[{...}]}}` |
 | `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.wiki/w/Smithing_Table) | `{data:{Items:[{...}]}}` |
 </details>
-
 
 
 <br></br>
@@ -254,7 +251,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 
-
 <br></br>
 ### Item Modifiers
 
@@ -302,7 +298,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_potion_color/`...` | Set an item's `CustomPotionColor` based on [effect](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
 | `1.20.5+` | `v1.5.0+` | REMOVED | [item modifiers](https://minecraft.wiki/w/Item_modifier) now set data instead of merge(?) |
 </details>
-
 
 
 <br></br>
@@ -467,7 +462,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 
-
 <br></br>
 ### Objectives
 
@@ -488,7 +482,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
 | `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
 </details>
-
 
 
 <br></br>
@@ -543,7 +536,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 
-
 <br></br>
 ### Storages
 <details>
@@ -555,7 +547,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.21` | `v1.6.0` | data_api:store | ENTITY.`#TYPE`.`...` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following types:</br><br>`"minecraft:item"`, `"#minecraft:item_frames"`, `"minecraft:player"`, `"#minecraft:villagers"`</br> <br></br><br>Can use the following parameters:</br><br>`dead ("minecraft:player" only)`, `level_up ("#minecraft:villagers" only)`, `loadup`, `glow_item_frame ("#minecraft:item_frames" only)`, `item_frame ("#minecraft:item_frames" only)`, `revived ("minecraft:player" only)`, `villager ("#minecraft:villagers" only)`, `wandering_trader ("#minecraft:villagers" only)` |
 | `1.21+` | `v1.6.1+` | data_api:store | ENTITY.`#TYPE`.`...` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following types:</br><br>`"minecraft:item"`, `"minecraft:item_frame"`, `"minecraft:glow_item_frame"`, `"minecraft:player"`, `"minecraft:villager"`, `"minecraft:wandering_trader"`</br> <br></br><br>Can use the following parameters:</br><br>`dead (player only)`, `level_up (villager only)` `loadup`, `revived (player only)`</br> |
 </details>
-
 
 
 
@@ -583,8 +574,6 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `v0.0 to v0.1` | /function uninstall:developer_resources |
 | `v0.2+` | /function uninstall:data_api |
 </details>
-
-
 
 
 
@@ -616,5 +605,8 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.21_v1.6.2` | `Aug-6th-2024` | Fixed bug with detecting if this `datapack` is loaded |
 | `1.21_v1.6.3` | `Aug-16th-2024` | **MISC:**<br>Updated to Minecraft `1.21.1`</br> <br></br><br>**COMMANDS:**</br><br>Fixed bug where `calculate` would return a number other than `0` for a false nbt check</br><br>Updated `calculate` (added parameter "restricted_output") • updated calculate ("mode" operation can now output multiple values)</br> <br></br><br>**CONTAINERS:**</br><br>Updated `minecart_gui` to also work on `minecraft:chest_boat`</br> <br></br><br>**SETTINGS:**</br><br>Added `load_text` toggle option</br>
 </details>
+
+
+
 <br></br>
 <br></br>
