@@ -1,17 +1,16 @@
 # About
 *Welcome to the Stonecutter Salvage wiki*
+
 | Stonecutter Salvage |
 | :-: |
 | [![](https://i.imgur.com/yqpd55d.png "Title card for Stonecutter Salvage")](https://i.imgur.com/MNSrxrC.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jun 17 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.5.1](https://modrinth.com/datapack/stonecutter-salvage/version/1.5.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.20](https://minecraft.wiki/w/Java_Edition_1.20)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/datapack/stonecutter-salvage/versions)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/)</br> |
 
 If blocks aren't used anymore they can become clutter. With this datapack you can use the [Stonecutter](https://minecraft.wiki/w/Stonecutter) to regain its ingredients so you can recycle them for other uses. This comes at a cost though, either at reduced yield or you'll need to choose between which resource you want to salvage.
 
-
 <details>
 <summary> Compatibility </summary>
 
 If you would like a compatibility added please request it on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
-
 <br>
 
 | Mods |
@@ -19,7 +18,6 @@ If you would like a compatibility added please request it on my [issue tracker](
 | [![](https://i.imgur.com/1G2gW9H.png "Cobbledex: Recrafted [Modrinth]")](https://modrinth.com/mod/cobbledex) [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) [![](https://i.imgur.com/2DIZIYV.png "Explorer's Compass [Modrinth]")](https://modrinth.com/mod/explorers-compass) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/RdU8Hx8.png "Genshin Instruments [Modrinth]")](https://modrinth.com/mod/genshin-instruments) [![](https://i.imgur.com/peZwkWW.png "Gravestones [Modrinth]")](https://modrinth.com/mod/pneumono_gravestones) [![](https://i.imgur.com/8HLc9af.png "Handcrafted [Modrinth]")](https://modrinth.com/mod/handcrafted) [![](https://i.imgur.com/2vaKTQa.png "Immersive Melodies")](https://github.com/Luke100000/ImmersiveMelodies/wiki) [![](https://i.imgur.com/teqWZVW.png "Inmis [Modrinth]")](https://modrinth.com/mod/inmis) [![](https://i.imgur.com/wnbLUPO.png "Iron Chests: Restocked")](https://thatgravyboat.gitbook.io/iron-chests-restocked-wiki) [![](https://i.imgur.com/vDStyeW.png "Music Maker Mod [Modrinth]")](https://modrinth.com/mod/music-maker-mod) [![](https://i.imgur.com/yOcCV7g.png "Nature's Compass [Modrinth]")](https://modrinth.com/mod/natures-compass) [![](https://i.imgur.com/JQpObu6.png "New World [Modrinth]")](https://modrinth.com/mod/new-world-mod) [![](https://i.imgur.com/XUjCHcG.png "OpenBlocks Elevator (Fabric) [Modrinth]")](https://modrinth.com/mod/openblocks-elevator-fabric) [![](https://i.imgur.com/FyI2Qc6.png "Unordinary Basics [Modrinth]")](https://modrinth.com/mod/unordinary-basics) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
 *Projects with added compatibility*
-
 </details>
 
 
@@ -78,6 +76,8 @@ If you would like a compatibility added please request it on my [issue tracker](
 | Screenshots |
 | :-: |
 | [![](https://i.imgur.com/fA8BlsS.png "Bed being salvaged into Wool")](https://i.imgur.com/67XC7Kw.png) [![](https://imgur.com/q7TbMtG.png "Beacon being salvaged into Obsidian")](https://i.imgur.com/tJw2dI1.png) [![](https://i.imgur.com/WwXrLWP.png "Cartography Table being salvaged into Paper")](https://i.imgur.com/wxkoTLz.png) [![](https://i.imgur.com/nlRghg3.png "Enchanting Table being salvaged into Diamond")](https://i.imgur.com/36JsZ4g.png) [![](https://i.imgur.com/1ECDVtH.png "Piston being salvaged into Planks")](https://i.imgur.com/iJoJHin.png) [![](https://i.imgur.com/lSVKiJ6.png "Recovery Compass being salvaged into Echo Shards")](https://i.imgur.com/QBNfSvY.png) |
+
+
 
 <br></br>
 <br></br>
