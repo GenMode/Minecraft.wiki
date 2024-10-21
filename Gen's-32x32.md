@@ -26,7 +26,7 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 
 | Version ID | Release Data | Changelog |
 | :-: | :-: | :- |
-| `1.20v0.0` | `Oct-10th-2023` | **LANG:**<br>Added Roman Numerals from `11 - 255`</br><br></br> <br>**MODELS:**</br><br>Modified `Banner Patterns` to have one texture and one overlay</br><br></br> <br>**ITEMS:**</br><br>Added `Banner Patterns` • added `Blaze Rod` • added `Bone` • added `dusts/meals/powders` • added `Egg` • added `Feather` • added `Ghast Tear` • added `hides/leathers` • added `Ink Sacs` • added `Inventory GUI` • added `Maps` • added `Paper` • added `Rabbit Foot` • added `Rotten Flesh` • made `armor slots` invisible</br> |
+| `1.20_v0.0` | `Oct-10th-2023` | **LANG:**<br>Added Roman Numerals from `11 - 255`</br><br></br> <br>**MODELS:**</br><br>Modified `Banner Patterns` to have one texture and one overlay</br><br></br> <br>**ITEMS:**</br><br>Added `Banner Patterns` • added `Blaze Rod` • added `Bone` • added `dusts/meals/powders` • added `Egg` • added `Feather` • added `Ghast Tear` • added `hides/leathers` • added `Ink Sacs` • added `Inventory GUI` • added `Maps` • added `Paper` • added `Rabbit Foot` • added `Rotten Flesh` • made `armor slots` invisible</br> |
 </details>
 
 <br></br>
