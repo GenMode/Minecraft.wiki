@@ -12,15 +12,13 @@ This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc
 
 This is probably compatible with most projects, but it's not perfect. All incompatibilities can be resolved on my end so feel free to request fixes on my [issue tracker](https://github.com/GenMode/Minecraft/issues)
 
-<br>
-
 | Datapacks | Mods |
 | :-: | :-: |
 | [![](https://i.imgur.com/gNgzKf3.png "Calamity MC")](https://github.com/Scourge-Nerds/mc_calamity/wiki) | [![](https://i.imgur.com/6KGI9fa.png "Chipped [Modrinth]")](https://modrinth.com/mod/chipped) [![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en) [![](https://i.imgur.com/Vd9hdIO.png "Cobblemon - Loot Balls")](https://github.com/ResistorCat/cobblemon-loot-balls) [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) [![](https://i.imgur.com/peZwkWW.png "Gravestones [Modrinth]")](https://modrinth.com/mod/pneumono_gravestones) [![](https://i.imgur.com/8HLc9af.png "Handcrafted [Modrinth]")](https://modrinth.com/mod/handcrafted) [![](https://i.imgur.com/bgdzWiw.png "HyliaCraft [Modrinth]")](https://modrinth.com/mod/hylia_craft) [![](https://i.imgur.com/gRyykkk.png "Immersive Portals")](https://qouteall.fun/immptl/wiki/) [![](https://i.imgur.com/zneQWpA.png "Item Placer [Modrinth]")](https://modrinth.com/mod/item-placer) [![](https://i.imgur.com/G7TYK5C.png "More Geodes")](https://github.com/TheDeathlyCow/more-geodes/blob/main/README.md) [![](https://i.imgur.com/JQpObu6.png "New World [Modrinth]")](https://modrinth.com/mod/new-world-mod) [![](https://i.imgur.com/c32V7sg.png "Waystones")](https://mods.twelveiterations.com/mc/waystones/) |
 
 *Projects with special compatibility added*
-
 </details>
+
 
 
 <br></br>
@@ -38,6 +36,7 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 | `1.20.2+` | `v1.3.0+` | data.block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
 </details>
 
+
 <br></br>
 ### Gameplay
 
@@ -46,6 +45,7 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 
 If you hover over a [block](https://minecraft.wiki/w/Block) it will display the name of it on your screen
 </details>
+
 
 
 <br></br>
@@ -68,6 +68,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | :-: | :- |
 | `v1.2.0+` | /function uninstall:block_reader |
 </details>
+
 
 
 <br></br>
@@ -107,6 +108,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 </details>
 
 
+
 <br></br>
 <br></br>
 # Gallery
@@ -118,6 +120,8 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | Screenshots |
 | :-: |
 | [![](https://i.imgur.com/5N5yVhh.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/jhLjcVG.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/WSPVkSI.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yLRlBJ4.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) |
+
+
 
 <br></br>
 <br></br>
