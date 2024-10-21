@@ -59,29 +59,29 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 
 | Version ID | Release Date | Changelog |
 | :-: | :-: | :- |
-| `1.16v0.0` | `Jul-6th-2020` | Added baby [bees](https://minecraft.wiki/w/Bee), [chickens](https://minecraft.wiki/w/Chicken), [cows](https://minecraft.wiki/w/Cow), [pigs](https://minecraft.wiki/w/Pig), [sheeps](https://minecraft.wiki/w/Sheep) |
-| `1.16v0.1` | `Feb-20th-2021` | Added moving and hurt animations to models |
-| `1.16v0.2` | `Jul-17th-2021` | Added baby [llamas](https://minecraft.wiki/w/Llama) and trader llamas |
-| `1.17v0.3` | `Jun-11th-2022` | Added baby [Mooshroom](https://minecraft.wiki/w/Mooshroom) |
-| `1.18v0.4` | `Jan-30th-2023` | Added baby [Goat](https://minecraft.wiki/w/Goat) and updated baby [Mooshroom](https://minecraft.wiki/w/Mooshroom) |
-| `1.19v0.5` | `Apr-10th-2023` | Added death animations, added baby [Sheep](https://minecraft.wiki/w/Sheep), fixed MANY bugs |
-| `1.20v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.wiki/w/Wolf), added petting |
-| `1.20v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
-| `1.20v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.wiki/w/Bee) sometimes won't fly |
-| `1.20v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • minor compatibility `bug` fixes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [cat, parrot] |
-| `1.20v0.7.1` | `May-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` |
-| `1.20v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
-| `1.20v0.7.3` | `Jun-19th-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` • fixed bug where `wolves` stop moving when begging</br> <br></br><br>**ENTITIES:**</br><br>Updated [Wolf](https://minecraft.wiki/w/Wolf) variants</br> |
-| `1.20v0.7.4` | `Jun-21st-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.1` |
-| `1.20v0.7.5` | `Jun-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.2` |
-| `1.20v0.7.6` | `Jun-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.3` |
-| `1.20v0.7.7` | `Jul-2nd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.4` |
-| `1.20v0.7.8` | `Jul-5th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.5` |
-| `1.20v0.7.9` | `Jul-9th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.6` |
-| `1.21v0.7.10` | `Jul-27-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0`</br> <br></br><br>**COMPATABILITY:**</br><br>Added compatability with `Jade`</br> <br></br><br>**ENTITY:**</br><br>Updated `baby_chicken`</br> |
-| `1.21v0.7.11` | `Aug-2nd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1`</br> <br></br><br>**ENTITIES:**</br><br>Updated `baby_wolf` model</br> |
-| `1.21v0.7.12` | `Aug-10th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
-| `1.21v0.7.13` | `Aug-17th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
+| `1.16_v0.0` | `Jul-6th-2020` | Added baby [bees](https://minecraft.wiki/w/Bee), [chickens](https://minecraft.wiki/w/Chicken), [cows](https://minecraft.wiki/w/Cow), [pigs](https://minecraft.wiki/w/Pig), [sheeps](https://minecraft.wiki/w/Sheep) |
+| `1.16_v0.1` | `Feb-20th-2021` | Added moving and hurt animations to models |
+| `1.16_v0.2` | `Jul-17th-2021` | Added baby [llamas](https://minecraft.wiki/w/Llama) and trader llamas |
+| `1.17_v0.3` | `Jun-11th-2022` | Added baby [Mooshroom](https://minecraft.wiki/w/Mooshroom) |
+| `1.18_v0.4` | `Jan-30th-2023` | Added baby [Goat](https://minecraft.wiki/w/Goat) and updated baby [Mooshroom](https://minecraft.wiki/w/Mooshroom) |
+| `1.19_v0.5` | `Apr-10th-2023` | Added death animations, added baby [Sheep](https://minecraft.wiki/w/Sheep), fixed MANY bugs |
+| `1.20_v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.wiki/w/Wolf), added petting |
+| `1.20_v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
+| `1.20_v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.wiki/w/Bee) sometimes won't fly |
+| `1.20_v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • minor compatibility `bug` fixes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [cat, parrot] |
+| `1.20_v0.7.1` | `May-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` |
+| `1.20_v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
+| `1.20_v0.7.3` | `Jun-19th-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` • fixed bug where `wolves` stop moving when begging</br> <br></br><br>**ENTITIES:**</br><br>Updated [Wolf](https://minecraft.wiki/w/Wolf) variants</br> |
+| `1.20_v0.7.4` | `Jun-21st-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.1` |
+| `1.20_v0.7.5` | `Jun-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.2` |
+| `1.20_v0.7.6` | `Jun-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.3` |
+| `1.20_v0.7.7` | `Jul-2nd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.4` |
+| `1.20_v0.7.8` | `Jul-5th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.5` |
+| `1.20_v0.7.9` | `Jul-9th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.6` |
+| `1.21_v0.7.10` | `Jul-27-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0`</br> <br></br><br>**COMPATABILITY:**</br><br>Added compatability with `Jade`</br> <br></br><br>**ENTITY:**</br><br>Updated `baby_chicken`</br> |
+| `1.21_v0.7.11` | `Aug-2nd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1`</br> <br></br><br>**ENTITIES:**</br><br>Updated `baby_wolf` model</br> |
+| `1.21_v0.7.12` | `Aug-10th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
+| `1.21_v0.7.13` | `Aug-17th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
 </details>
 
 
