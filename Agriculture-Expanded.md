@@ -187,5 +187,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 | :-: |
 | [![](https://i.imgur.com/Cy3Nq3H.png "Agrarian's Workbench")](https://i.imgur.com/iz2Smo8.png) [![](https://i.imgur.com/cCTB7P5.jpg "Rancher's Manual Feedback")](https://i.imgur.com/FCl0Hej.jpg) [![](https://i.imgur.com/WJzADhE.jpg "Diamond Fishing Rod on a Smithing Table")](https://i.imgur.com/qzJRUcG.jpg) [![](https://i.imgur.com/KnFo19N.png "Beehive info given when using a Rancher's Manual")](https://i.imgur.com/mOw6IBl.png) [![](https://i.imgur.com/LVNyU4m.png "Loot Chests")](https://i.imgur.com/HZHCpfi.png) |
 
+
+
 <br></br>
 <br></br>
