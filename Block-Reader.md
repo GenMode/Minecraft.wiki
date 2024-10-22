@@ -115,11 +115,11 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 
 | Promotional Images |
 | :-: |
-| [![](https://i.imgur.com/tkLQaN3.png "An older prototype version of the pack")](https://i.imgur.com/GUEX1dA.png) |
+| [![](https://i.imgur.com/9S9PRcT.png "An older prototype version of the pack")](https://i.imgur.com/GUEX1dA.png) |
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/5N5yVhh.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/jhLjcVG.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/WSPVkSI.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yLRlBJ4.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) |
+| [![](https://i.imgur.com/kvrT8Ha.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/7iElYjb.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/EfTOvHf.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yG2z0Fa.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) |
 
 
 
