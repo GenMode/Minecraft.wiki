@@ -38,7 +38,7 @@ Material blocks are normally a storage item as they can be crafted between their
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/kkKoXkq.png)](https://i.imgur.com/P70FEH6.png) |
+| [![](https://i.imgur.com/oEAk0XY.png "Clay")](https://i.imgur.com/Z55BwKy.png) |
 </details>
 
 <details>
