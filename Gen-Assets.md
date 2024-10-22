@@ -72,7 +72,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.20` | `Sep-10th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.21` | `Sep-28th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.22` | `Oct-11th-2024` | Updated resources for [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
-</display>
+</details>
 
 
 
