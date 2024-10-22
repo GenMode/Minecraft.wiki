@@ -45,7 +45,7 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 
 | Promotional Images |
 | :-: |
-| [![](https://i.imgur.com/bsmFHR6.png "Shulker dyed red")](https://i.imgur.com/VKNwOTy.png) [![](https://i.imgur.com/dRvAjsR.png "Chicken dropping a feather")](https://i.imgur.com/SXwdfGu.png) [![](https://i.imgur.com/tSlLzXx.png "Netherite Armor set boost")](https://i.imgur.com/IV1q42X.png) [![](https://i.imgur.com/x0PDJHm.png "A potion being captured")](https://i.imgur.com/nZOQ9U4.png) |
+| [![](https://i.imgur.com/bsmFHR6.png "Shulker dyed red")](https://i.imgur.com/VKNwOTy.png) [![](https://i.imgur.com/dRvAjsR.png "Chicken dropping a feather")](https://i.imgur.com/SXwdfGu.png) [![](https://i.imgur.com/tSlLzXx.png "Netherite armor set boost")](https://i.imgur.com/IV1q42X.png) [![](https://i.imgur.com/x0PDJHm.png "A potion being captured")](https://i.imgur.com/nZOQ9U4.png) |
 
 | Screenshots |
 | :-: |
