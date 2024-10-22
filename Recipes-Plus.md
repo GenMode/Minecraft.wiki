@@ -123,7 +123,7 @@ There are now 100+ stonecutting recipes aimed at filling out gaps left by vanill
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/TbmE5iU.png "Smooth Stone in the Stonecutter")](https://i.imgur.com/mcy60pQ.png) [![](https://i.imgur.com/re8AMaU.png "Granite Stairs stonecutting")](https://i.imgur.com/tgsssaS.png) [![](https://i.imgur.com/M7rC3hv.png "Blackstone Wall stonecutting")](https://i.imgur.com/xGoARRa.png) [![](https://i.imgur.com/V5muEUX.png "Deepslate Slab stonecutting")](https://i.imgur.com/1NWurXt.png)  |
+| [![](https://i.imgur.com/QeoOhid.png "Smooth Stone stonecutting")](https://i.imgur.com/YfFhn60.png) [![](https://i.imgur.com/wvRR6UN.png "Granite Stairs stonecutting")](https://i.imgur.com/SedXPLl.png) [![](https://i.imgur.com/8jDBATX.png "Blackstone Wall stonecutting")](https://i.imgur.com/DvIPsEx.png) [![](https://i.imgur.com/NDqy2Ui.png "Deepslate Slab stonecutting")](https://i.imgur.com/9vjBwzK.png)  |
 </details>
 
 <details>
