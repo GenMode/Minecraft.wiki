@@ -51,14 +51,6 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | :-: |
 | |
 
-| Legacy Sheep Painter |
-| :-: |
-| |
-
-| Legacy Self Placing Objects |
-| :-: |
-| |
-
 
 
 <br></br>
