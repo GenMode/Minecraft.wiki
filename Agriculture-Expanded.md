@@ -182,11 +182,11 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 
 | Promotional Images |
 | :-: |
-| [![](https://i.imgur.com/v0IZvcO.png "Drafts of Manual Textures")](https://i.imgur.com/Guoj1RJ.png) [![](https://i.imgur.com/l0DjvXI.png "Smelting Stone")](https://i.imgur.com/eOtqr32.png) |
+| [![](https://i.imgur.com/xYqJG59.png "Drafts of Manual Textures")](https://i.imgur.com/Guoj1RJ.png) [![](https://i.imgur.com/w44nq48.png "Smelting Stone")](https://i.imgur.com/eOtqr32.png) [![](https://i.imgur.com/PFhHBe0.png "Agrarian's Workbench")](https://i.imgur.com/iz2Smo8.png) [![](https://i.imgur.com/D2VE8HY.jpeg "Rancher's Manual Feedback")](https://i.imgur.com/FCl0Hej.jpg) [![](https://i.imgur.com/20A7PHs.jpeg "Diamond Fishing Rod on a Smithing Table")](https://i.imgur.com/qzJRUcG.jpg) [![](https://i.imgur.com/9CKr336.png "Beehive info given when using a Rancher's Manual")](https://i.imgur.com/mOw6IBl.png) [![](https://i.imgur.com/gMaFh93.png "Loot Chests")](https://i.imgur.com/HZHCpfi.png) |
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/Cy3Nq3H.png "Agrarian's Workbench")](https://i.imgur.com/iz2Smo8.png) [![](https://i.imgur.com/cCTB7P5.jpg "Rancher's Manual Feedback")](https://i.imgur.com/FCl0Hej.jpg) [![](https://i.imgur.com/WJzADhE.jpg "Diamond Fishing Rod on a Smithing Table")](https://i.imgur.com/qzJRUcG.jpg) [![](https://i.imgur.com/KnFo19N.png "Beehive info given when using a Rancher's Manual")](https://i.imgur.com/mOw6IBl.png) [![](https://i.imgur.com/LVNyU4m.png "Loot Chests")](https://i.imgur.com/HZHCpfi.png) |
+| |
 
 
 
