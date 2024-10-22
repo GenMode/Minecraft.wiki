@@ -48,7 +48,7 @@ Many recipes have now been added to dyes so that you can mix more together as we
 
 | Sample |
 | :-: | 
-| [![](https://i.imgur.com/ZoLHvr4.png "Green Dye recipe")](https://i.imgur.com/nPXi4YQ.png) [![](https://i.imgur.com/8bjYOKg.png "Brown Dye recipe")](https://i.imgur.com/TrH9KqH.png) [![](https://i.imgur.com/ZApjvGS.png "Alternative Gray Dye recipe")](https://i.imgur.com/V9xxQY2.png) |
+| [![](https://i.imgur.com/GFcq8os.png "Green Dye mixing")](https://i.imgur.com/TNjdaZf.png) [![](https://i.imgur.com/qNCwlJm.png "Brown Dye mixing")](https://i.imgur.com/SBGS7yN.png) [![](https://i.imgur.com/8YhqcMQ.png "Light Gray Dye mixing")](https://i.imgur.com/HfJ23a8.png) |
 </details>
 
 <details>
