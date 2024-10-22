@@ -96,7 +96,7 @@ Some items can now be cleared or salvaged into other materials.
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/NQ5mPhd.png "Beetroot Soup being emptied")](https://i.imgur.com/r92zAIP.png) [![](https://i.imgur.com/1ZdoGrQ.png "Potion being cleared leaving a Glass Bottle")](https://i.imgur.com/Fk2Yokj.png) [![](https://i.imgur.com/yd3zQoK.png "A stick being salvaged from a Sapling")](https://i.imgur.com/zjS6g6W.png) [![](https://i.imgur.com/Kmp9ZGm.png "Moss being removed from Mossy Stone Brick Stairs")](https://i.imgur.com/7oNkdFB.png) [![](https://i.imgur.com/PuzIIf4.png "Leather binding being removed from a Book")](https://i.imgur.com/yDWJySG.png) [![](https://i.imgur.com/hf3VMNp.png "Filled Map being cleared")](https://i.imgur.com/bxCNuH2.png) |
+| [![](https://i.imgur.com/UxZkEu6.png "Bowl emptying")](https://i.imgur.com/oSPDEeC.png) [![](https://i.imgur.com/yZVBYvq.png "Bottle emptying")](https://i.imgur.com/W0OLCxx.png) [![](https://i.imgur.com/zC6tV84.png "Sticks from Saplings")](https://i.imgur.com/0jozJyC.png) [![](https://i.imgur.com/s8XfPUK.png "Moss removal")](https://i.imgur.com/xqsITSs.png) [![](https://i.imgur.com/9BC1qEu.png "Leather taken from a Book")](https://i.imgur.com/zY6MaZ1.png) [![](https://i.imgur.com/pkwhRHv.png "Map clearing")](https://i.imgur.com/wq7R4P3.png) |
 </details>
 
 <details>
