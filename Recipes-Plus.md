@@ -153,7 +153,7 @@ All stairs are now able to be crafted into their slab variants
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/VSlRdKT.png "Polished Granite Slabs from stairs")](https://i.imgur.com/WbKeEBG.png) [![](https://i.imgur.com/DvCvl7J.png "Crimson Stairs turning into Crimson Slabs")](https://i.imgur.com/rxrcFGE.png) [![](https://i.imgur.com/DLwZu6Q.png "Red Nether Brick Slabs")](https://i.imgur.com/W2aJIPZ.png) |
+| [![](https://i.imgur.com/leXaA9x.png "Polished Granite Slab")](https://i.imgur.com/0QenJyc.png) [![](https://i.imgur.com/QSADyDt.png "Crimson Slabs")](https://i.imgur.com/Hv5UmsF.png) [![](https://i.imgur.com/JPU6mEi.png "Red Nether Bricks Slab")](https://i.imgur.com/QMOsECE.png) |
 </details>
 
 <details>
