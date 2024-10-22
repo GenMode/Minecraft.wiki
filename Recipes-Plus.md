@@ -76,7 +76,7 @@ Things like [Cobblestone from Lava and Water](https://minecraft.wiki/w/Tutorials
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/cvuzfFb.png)](https://i.imgur.com/aLRr5Ra.png) |
+| [![](https://i.imgur.com/uW1CwgG.png "Copper rusting")](https://i.imgur.com/4kNnyGB.png) |
 </details>
 
 <details>
