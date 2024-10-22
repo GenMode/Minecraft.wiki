@@ -86,7 +86,7 @@ Things like Cobblestone Stairs can now be smelted, Granite Walls can now be poli
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/Pr7KICF.png "Stone Slabs being smelted in the Furnace")](https://i.imgur.com/ZMq9pFx.png) [![](https://i.imgur.com/2l3yl7E.png "Cobblestone Wall having Moss added to it")](https://i.imgur.com/8BI7iNt.png) [![](https://i.imgur.com/gcEGAao.png "Polished Deepslate Slabs being turned into Bricks")](https://i.imgur.com/qLEmq9m.png) |
+| [![](https://i.imgur.com/5FEOfRR.png "Slab smelting")](https://i.imgur.com/codG4MZ.png) [![](https://i.imgur.com/NOJFSGj.png "Mossy Wall")](https://i.imgur.com/n1EBmNN.png) [![](https://i.imgur.com/sdpUR7u.png "Slabs being turned into Bricks")](https://i.imgur.com/pBEMEJi.png) |
 </details>
 
 <details>
