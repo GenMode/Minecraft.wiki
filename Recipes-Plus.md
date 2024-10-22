@@ -133,11 +133,11 @@ If you mix a Pottery Sherd with 4 bricks in the crafting table you can duplicate
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/UxOObwH.png "Angler Pottery Sherd duping")](https://i.imgur.com/Y9oWPyV.png) |
+| [![](https://i.imgur.com/74h0PyC.png "Pottery Sherd copying")](https://i.imgur.com/poMQE3z.png) |
 </details>
 
 <details>
-<summary> Stairs to Slabs and Slabs to Blocks </summary>
+<summary> Stairs to Slabs/Slabs to Blocks </summary>
 
 All stairs are now able to be crafted into their slab variants and all slabs can now be crafted into their block variants
 
