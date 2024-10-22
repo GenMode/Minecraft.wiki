@@ -137,13 +137,23 @@ If you mix a Pottery Sherd with 4 bricks in the crafting table you can duplicate
 </details>
 
 <details>
-<summary> Stairs to Slabs/Slabs to Blocks </summary>
+<summary> Slabs to Blocks </summary>
 
-All stairs are now able to be crafted into their slab variants and all slabs can now be crafted into their block variants
+All slabs can now be crafted into their block variants
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/VSlRdKT.png "Polished Granite Slabs from stairs")](https://i.imgur.com/WbKeEBG.png) [![](https://i.imgur.com/rHyI6ld.png "Birch Slabs being turned back into a block")](https://i.imgur.com/PtJIOle.png) [![](https://i.imgur.com/DvCvl7J.png "Crimson Stairs turning into Crimson Slabs")](https://i.imgur.com/rxrcFGE.png) [![](https://i.imgur.com/Tu8VVDW.png "Blackstone Slabs becoming Blackstone")](https://i.imgur.com/ePB1MFr.png) [![](https://i.imgur.com/DLwZu6Q.png "Red Nether Brick Slabs")](https://i.imgur.com/W2aJIPZ.png) |
+| [![](https://i.imgur.com/f9DPFWG.png "Birch Planks")](https://i.imgur.com/nmZVfKL.png) [![](https://i.imgur.com/F2OXtM4.png "Blackstone")](https://i.imgur.com/x4ozHHV.png) |
+</details>
+
+<details>
+<summary> Stairs to Slabs </summary>
+
+All stairs are now able to be crafted into their slab variants
+
+| Sample |
+| :-: |
+| [![](https://i.imgur.com/VSlRdKT.png "Polished Granite Slabs from stairs")](https://i.imgur.com/WbKeEBG.png) [![](https://i.imgur.com/DvCvl7J.png "Crimson Stairs turning into Crimson Slabs")](https://i.imgur.com/rxrcFGE.png) [![](https://i.imgur.com/DLwZu6Q.png "Red Nether Brick Slabs")](https://i.imgur.com/W2aJIPZ.png) |
 </details>
 
 <details>
