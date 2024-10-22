@@ -47,9 +47,17 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | :-: |
 | |
 
-| Legacy Mob Tweaks | Legacy Sheep Painter | Legacy Self Placing Objects |
-| :-: | :-: | :-: |
-| [![](https://i.imgur.com/zaxPZPz.png "Shulker dyed red")](https://i.imgur.com/VKNwOTy.png) [![](https://i.imgur.com/K6TDhbO.png "Chicken dropping a feather")](https://i.imgur.com/SXwdfGu.png) [![](https://i.imgur.com/6yd8SsC.png "Netherite Armor set boost")](https://i.imgur.com/IV1q42X.png) [![](https://i.imgur.com/Yr1E5XY.png "A captured potion")](https://i.imgur.com/nZOQ9U4.png) | | |
+| Legacy Mob Tweaks |
+| :-: |
+| [![](https://i.imgur.com/zaxPZPz.png "Shulker dyed red")](https://i.imgur.com/VKNwOTy.png) [![](https://i.imgur.com/K6TDhbO.png "Chicken dropping a feather")](https://i.imgur.com/SXwdfGu.png) [![](https://i.imgur.com/6yd8SsC.png "Netherite Armor set boost")](https://i.imgur.com/IV1q42X.png) [![](https://i.imgur.com/Yr1E5XY.png "A captured potion")](https://i.imgur.com/nZOQ9U4.png) |
+
+| Legacy Sheep Painter |
+| :-: |
+| |
+
+| Legacy Self Placing Objects |
+| :-: |
+| |
 
 
 
