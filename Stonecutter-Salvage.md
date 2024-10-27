@@ -75,7 +75,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/fA8BlsS.png "Bed being salvaged into Wool")](https://i.imgur.com/67XC7Kw.png) [![](https://imgur.com/q7TbMtG.png "Beacon being salvaged into Obsidian")](https://i.imgur.com/tJw2dI1.png) [![](https://i.imgur.com/WwXrLWP.png "Cartography Table being salvaged into Paper")](https://i.imgur.com/wxkoTLz.png) [![](https://i.imgur.com/nlRghg3.png "Enchanting Table being salvaged into Diamond")](https://i.imgur.com/36JsZ4g.png) [![](https://i.imgur.com/1ECDVtH.png "Piston being salvaged into Planks")](https://i.imgur.com/iJoJHin.png) [![](https://i.imgur.com/lSVKiJ6.png "Recovery Compass being salvaged into Echo Shards")](https://i.imgur.com/QBNfSvY.png) |
+| [![](https://i.imgur.com/DdyxTkF.png "Bed being salvaged into Wool")](https://i.imgur.com/67XC7Kw.png) [![](https://i.imgur.com/GWM0NFx.png "Beacon being salvaged into Obsidian")](https://i.imgur.com/tJw2dI1.png) [![](https://i.imgur.com/EJMCGtD.png "Cartography Table being salvaged into Paper")](https://i.imgur.com/wxkoTLz.png) [![](https://i.imgur.com/U3FDLAe.png "Enchanting Table being salvaged into Diamond")](https://i.imgur.com/36JsZ4g.png) [![](https://i.imgur.com/UP1143Y.png "Piston being salvaged into Planks")](https://i.imgur.com/iJoJHin.png) [![](https://i.imgur.com/bEZCafO.png "Recovery Compass being salvaged into Echo Shards")](https://i.imgur.com/QBNfSvY.png) |
 
 
 
