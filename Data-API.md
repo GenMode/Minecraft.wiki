@@ -511,6 +511,14 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
+<summary> Input </summary>
+
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| `1.21.2+` | `v1.7.0+` | data_api:input/`...` | Checks if [player](https://minecraft.wiki/w/Player) pressed a specific input <br></br><br>Can use the following parameters:</br> <br>`backward`, `forward`, `jump`, `left`, `right`, `sneak`, `sprint` |
+</details>
+
+<details>
 <summary> Light Level </summary>
 
 | MC Version | DP Update | Predicate | Description |
