@@ -16,7 +16,7 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 ### Custom Development Support
 
 <details>
-<summary> Armor Color </summary>
+<summary> † Armor Color </summary>
 
 Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/) custom armor textures
 
@@ -24,7 +24,8 @@ Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
-| `1.21+` | `v1.6.0+` | {"minecraft:custom_data":{`custom_armor_data`:{color:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data":{`custom_armor_data`:{color:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model":"..."` |
 </details>
 
 <details>
@@ -103,12 +104,13 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 </details>
 
 <details>
-<summary> Hats </summary>
+<summary> † Hats </summary>
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{`CustomHatData`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
-| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`custom_hat_data`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
+| `1.20.5 to 1.21.1` | `v0.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_hat_data`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
+| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model":"..."` |
 </details>
 
 <details>
@@ -421,13 +423,14 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
-<summary> Prevent Equipping </summary>
+<summary> † Prevent Equipping </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item  |
 | `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
+| `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
+| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"!minecraft:equippable"` |
 </details>
 
 <details>
