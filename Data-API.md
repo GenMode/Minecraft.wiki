@@ -16,19 +16,6 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 ### Custom Development Support
 
 <details>
-<summary> † Armor Color </summary>
-
-Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/) custom armor textures
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
-| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data":{`custom_armor_data`:{color:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
-| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model":"..."` |
-</details>
-
-<details>
 <summary> † Durability </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
@@ -46,6 +33,19 @@ Prevents dye crafting from breaking [shader based](https://jeqo.net/guide/armor/
 | `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:[{`...`}]}} | Copies data to [enchantments](https://minecraft.wiki/w/Enchanting) tag to fix clearing of invalid enchantments <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:...}`, `{Name:'{...}'}` |
 | `1.20.5 to 1.20.6` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer stores invalid data |
 | `1.21+` | `VANILLA` | | Made obsolete by `custom enchantments` |
+</details>
+
+<details>
+<summary> † Equipment </summary>
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data":{`custom_armor_data`:{color:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{`CustomHatData`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
+| `1.20.5 to 1.21.1` | `v0.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_hat_data`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
+| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model":"..."` |
 </details>
 
 <details>
@@ -101,16 +101,6 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`1..`} |
 | `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
 | `1.21+` | `v1.6.0+` | data_api:container/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
-</details>
-
-<details>
-<summary> † Hats </summary>
-
-| MC Version | DP Update | NBT Tag | Description | 
-| :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{`CustomHatData`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
-| `1.20.5 to 1.21.1` | `v0.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_hat_data`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
-| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model":"..."` |
 </details>
 
 <details>
@@ -266,11 +256,12 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
-<summary> Food Presets </summary>
+<summary> † Food Presets </summary>
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
-| `1.20.5+` | `v1.5.0+` | minecraft:food_preset/`...` | Sets the `"minecraft:food"` data of an [item](https://minecraft.wiki/w/Food) from vanilla minecraft |
+| `1.20.5 to 1.21.1` | `v1.5.0 v1.6.3` | minecraft:food_preset/`...` | Sets the `"minecraft:food"` data of an [item](https://minecraft.wiki/w/Food) from vanilla minecraft |
+| `1.21.2+` | `REDUNDANT` | REMOVED | Not useful enough to keep |
 </details>
 
 <details>
