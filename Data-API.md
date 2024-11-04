@@ -247,7 +247,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 <details>
 <summary> Raycast </summary>
 
-Runs a command either on the block or as the entity you're looking at. The following temporary tags are applied as well to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
+Runs a command either on the block or as the entity you're looking at. The following temporary tags are also applied to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
