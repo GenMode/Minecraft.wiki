@@ -244,6 +244,16 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.21+` | `v1.6.0+` | data_api:command/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 </details>
 
+<details>
+<summary> Raycast </summary>
+
+Runs a command either on the block or as the entity you're looking at. The following temporary tags are applied as well to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.2+` | `v1.7.0+` | data_api:command/raycast/`...` | {`cast:"#BLOCKTAG"`, `command:"..."`, `entity:"..."`, `distance:"#"`} | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at.  <br></br><br>Can use the following parameters:</br><br>`on_block`, `on_block_and_entity`, `on_block_and_entity_with_cast`, `on_block_with_cast`, `on_entity`, `on_entity_with_cast` |
+</details>
+
 <details> 
 <summary> Remove Entity </summary>
 
