@@ -118,7 +118,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 Due to the new `item_model` component, this system has been reworked to be simpler. Now all you need is the models specified by name under `custom_entity_data.animations[...]` and they'll switch to `custom_model_data` overrides automatically
 
 | MC Version | DP Update | Name | CustomModelData ID |
-| :- | :- | :-: | :-: |
+| :-: | :-: | :- | :- |
 | `1.21.2+` | `v1.7.0+` | "hurt" | 1 |
 | `1.21.2+` | `v1.7.0+` | "death" | 1, 2, 3, 4, 5 `(frames in order)` |
 | `1.21.2+` | `v1.7.0+` | "standing" | 6 |
