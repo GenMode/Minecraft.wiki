@@ -110,9 +110,10 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.3.0+` the display mob ([item_display](https://minecraft.wiki/w/Display)) is no longer teleported to the base mob, it's now riding it instead
+- in `v1.7.0+` a more userfriendly system has been made. The old system has not been removed though as both options have their strengths.
 
 
-
+<br></br>
 **Animations:**
 
 Due to the new `item_model` component, this system has been reworked to be simpler. Now all you need is the models specified by name under `custom_entity_data.animations[...]` and they'll switch to `custom_model_data` overrides automatically
