@@ -115,7 +115,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 
 **Animations:**
 
-Due to the new `item_model` component, this system has been reworked to be simpler. Now all you need is the models specified by name under `"minecraft:custom_data".custom_entity_data.animations["...", "...", ...]` and they'll switch to `custom_model_data` overrides automatically
+Due to the new `item_model` component, this system has been reworked to be simpler. Now all you need is the models specified by name under `custom_entity_data.animations[...]` and they'll switch to `custom_model_data` overrides automatically
 
 | MC Version | DP Update | Name | CustomModelData ID |
 | :- | :- | :-: | :-: |
