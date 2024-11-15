@@ -105,6 +105,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.21_v1.3.7` | `Aug-31st-2024` | Updated to Minecraft `1.21` |
 | `1.20_v1.3.8` | `Sep-4th-2024` | Added compatibility to `New World` |
 | `1.21_v1.3.9` | `Sep-9th-2024` | Updated to Minecraft `1.21.1` |
+| `1.21_v1.3.10` | `TBA` | Added dependency to [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version 1.7.1 |
 </details>
 
 
