@@ -99,6 +99,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | `1.21_v0.1.14` | `Aug-4th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1` |
 | `1.21_v0.1.15` | `Aug-14th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
 | `1.21_v0.1.16` | `Aug-20th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
+| `1.21_v0.1.17` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.1` • updated `assets` |
 </details>
 
 
