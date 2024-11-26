@@ -198,8 +198,8 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.3.3` | `Oct-7th-2024` | Added compatability to `New World`<br>Updated compatability for `Enchanted Vertical Slabs`</br> |
 | `1.21_v1.3.4` | `Oct-8th-2024` | Misc `bug` fixes |
 | `1.21_v1.3.5` | `Oct-10th-2024` | Updated to Minecraft `1.21.1` |
-| `1.21_v1.4.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.2`</br> <br></br><br>**ITEM:**</br><br>Updated `Netherite Elytra` to be fire resistant</br> <br></br><br>**RECIPES:**</br><br>Added `Armor Stand` variants from Stonecutting • added `Minecart with Command Block` recipe • added material reverting to the following items [`candle`, `command_block`, `glass`, `glass_pane`, `terracotta`] • updated `Paper` material reverting • removed alternative `Stone Tool` textures (redundant) • removed `Flint Tool` textures (redundant)</br> <br></br><br>**TAGS:**</br><br>Added the following to `stone_crafting_materials` [deepslate, polished_andesite, polished_blackstone, polished_deepslate, polished_diorite, polished_granite]</br> |
-| `1.21_v1.4.1` | `TBA` |
+| `1.21_v1.4.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.2`</br> <br></br><br>**ITEM:**</br><br>Updated `Netherite Elytra` to be fire resistant</br> <br></br><br>**RECIPES:**</br><br>Added `Armor Stand` variants from Stonecutting • added `Minecart with Command Block` recipe • added material reverting to the following items [`candle`, `command_block`, `glass`, `glass_pane`, `terracotta`] • updated `Paper` material reverting • removed alternative `Stone Tool` textures (redundant) • removed `Flint Tool` textures (redundant)</br> <br></br><br>**TAGS:**</br><br>Added the following to `stone_crafting_materials` [`deepslate`, `polished_andesite`, `polished_blackstone`, `polished_deepslate`, `polished_diorite`, `polished_granite`]</br> |
+| `1.21_v1.4.1` | `TBA` | Added compatability for `Hyliacraft`<br>Updated compatibility for `Handcrafted` • updated compatibility for `More Geodes`</br> |
 </details>
 
 
