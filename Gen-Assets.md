@@ -75,6 +75,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.23` | `Nov-8th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20_v0.2.24` | `Nov-15th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20_v0.2.25` | `Nov-20th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
+| `1.21_v0.2.26` | `Nov-27th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 </details>
 
 
