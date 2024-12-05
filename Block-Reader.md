@@ -55,10 +55,10 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 <details>
 <summary> Options </summary>
 
-| Pack Version | Command | Description | Macro Arguments |
+| Pack Update | Command | Description | Macro Arguments |
 | :-: | :- | :-: | :- |
-| `v1.2.0+` | function gamerule:block_reader/display_color | Changes the `color` of the displayed text | {`set`:`"..."`} |
-| `v1.2.0+` | function gamerule:block_reader/display_mode | If set to "always" will run constantly; if set to "item" will run only for players holding a `Spyglass` | {`set`:"<`always\|item>`"} |
+| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/... | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} |
+| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/... | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} |
 </details>
 
 <details>
