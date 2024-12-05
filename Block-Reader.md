@@ -57,8 +57,8 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 
 | Pack Update | Command | Description | Macro Arguments |
 | :-: | :- | :-: | :- |
-| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} <br></br><br>Can use the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
-| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} <br></br><br>Can use the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
+| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
+| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
 </details>
 
 <details>
