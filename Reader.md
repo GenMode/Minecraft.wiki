@@ -1,9 +1,9 @@
 # About
-*Welcome to the Block Reader wiki*
+*Welcome to the Reader wiki*
 
-| Block Reader |
+| Reader |
 | :-: |
-| [![](https://i.imgur.com/sl9IS61.png "Title card for Block Reader")](https://i.imgur.com/v5mDeuK.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.3.11](https://modrinth.com/datapack/block-reader/version/1.3.11)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/block-reader)</br><br>• [Modrinth](https://modrinth.com/datapack/block-reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br><br>• [Smithed](https://smithed.net/packs/block_reader)</br> |
+| [![](https://i.imgur.com/I7FMXpm.png "Title card for Reader")](https://i.imgur.com/MyolFYz.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Dec 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.3.11](https://modrinth.com/datapack/reader/version/1.3.11)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br><br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/reader)</br><br>• [Modrinth](https://modrinth.com/datapack/reader)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-entity-block-display/)</br><br>• [Smithed](https://smithed.net/packs/reader)</br> |
 
 This datapack is inspired by the [WAILA](https://www.curseforge.com/minecraft/mc-mods/waila) series. It is compatible with mods and has support for custom blocks from datapacks.
 
@@ -43,7 +43,7 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 <details>
 <summary> Block Reading </summary>
 
-If you hover over a [block](https://minecraft.wiki/w/Block) it will display the name of it on your screen
+If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://minecraft.wiki/w/Entity) it will display the name of it on your screen
 </details>
 
 
@@ -57,8 +57,9 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 
 | Pack Update | Command | Description | Macro Arguments |
 | :-: | :- | :-: | :- |
-| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
-| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes the `color` of the displayed `text` <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
+| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
+| `v1.3.10 to v1.3.11` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
+| `v2.0.0+` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`block_border`, `color`, `entity_border`, `mode`, `trigger`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (trigger)`, `blocks (mode)`, `blocks_and_entities (mode)`, `"#COLORNAME" (color)`, `entities (mode)`, `"#HEXCODE" (color)`, `"item" (trigger)`</br> |
 </details>
 
 <details>
@@ -66,7 +67,8 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 
 | Pack Version | Command |
 | :-: | :- |
-| `v1.2.0+` | /function uninstall:block_reader |
+| `v1.2.0 to v1.3.11` | /function uninstall:block_reader |
+| `v2.0.0+` | /function uninstall:reader |
 </details>
 
 
@@ -107,6 +109,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) it will display the 
 | `1.21_v1.3.9` | `Sep-9th-2024` | Updated to Minecraft `1.21.1` |
 | `1.21_v1.3.10` | `Nov-16th-2024` | Updated code using [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.1` |
 | `1.21_v1.3.11` | `Nov-18th-2024` | Added compatibility to `Amendments` |
+| `1.21_v2.0.0` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2` • renamed to `Reader`</br> <br></br><br>**BUGS:**</br><br>Fixed `potted plants` not displaying properly</br> <br></br><br>**GAMEPLAY:**</br><br>Added `Entity` feedback</br><br>Updated feedback text</br> <br></br><br>**SETTINGS:**</br><br>Renamed `mode` setting to `trigger`</br><br>Added `setting` to change what is displayed `(named "mode")` • added settings to change `border` of the feedback texts</br> |
 </details>
 
 
