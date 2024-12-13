@@ -59,7 +59,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | :-: | :- | :-: | :- |
 | `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
 | `v1.3.10 to v1.3.11` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
-| `v2.0.0+` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`format`, `mode`, `trigger`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"..." (format)`, `{#JSONTEXT} (format)`, `"always" (trigger)`, `blocks (mode)`, `blocks_and_entities (mode)`, `entities (mode)`, `"item" (trigger)`</br> |
+| `v2.0.0+` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`format`, `mode`, `trigger`</br>  | {`...`} <br></br><br>Uses the following inputs:</br> <br>`set:"{#JSONTEXT}" (format)`,`set:"..." (format)`, `set:"<always\|item>" (trigger)`, `set:"<blocks\|blocks_and_entities\|entities>" (mode)`, `type:"<block\|entity>" (format)`</br> |
 </details>
 
 <details>
