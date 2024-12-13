@@ -109,7 +109,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v1.3.9` | `Sep-9th-2024` | Updated to Minecraft `1.21.1` |
 | `1.21_v1.3.10` | `Nov-16th-2024` | Updated code using [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.1` |
 | `1.21_v1.3.11` | `Nov-18th-2024` | Added compatibility to `Amendments` |
-| `1.21_v2.0.0` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2` • renamed to `Reader`</br> <br></br><br>**BUGS:**</br><br>Fixed `potted plants` not displaying properly</br> <br></br><br>**GAMEPLAY:**</br><br>Added `Entity` feedback</br><br>Updated feedback text</br> <br></br><br>**SETTINGS:**</br><br>Renamed `color` setting to `format` • renamed `mode` setting to `trigger`</br><br>Added `setting` to change what is displayed `(named "mode")`</br> |
+| `1.21_v2.0.0` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2` • renamed to `Reader`</br> <br></br><br>**BUGS:**</br><br>Fixed `potted plants` not displaying properly</br> <br></br><br>**GAMEPLAY:**</br><br>Added `Entity` feedback</br> <br></br><br>**SETTINGS:**</br><br>Renamed `color` setting to `format` • renamed `mode` setting to `trigger`</br><br>Added `setting` to change what is displayed `(named "mode")`</br> |
 </details>
 
 
