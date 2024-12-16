@@ -250,7 +250,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.7.3+` | data_api:command/drop_items | {type:"<block\|entity>", target:"...", nbt:"..."} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
+| `1.21.4+` | `v1.7.3+` | data_api:command/drop_items | {type:`"<block\|entity>"`, target:`"..."`, nbt:`"..."`} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
 </details>
 
 <details>
