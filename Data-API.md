@@ -240,7 +240,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `1.7.3+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:`"..."`, damage:`{...}`} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #} (optional if "minecraft:max_damage" is present on item)`, `{value: #}` |
+| `1.21.4+` | `1.7.3+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:`"..."`, damage:`{...}`} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
 </details>
 
 <details>
