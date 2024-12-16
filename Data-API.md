@@ -244,6 +244,12 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 | `1.21+` | `v1.6.0+` | data_api:command/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 </details>
+| `1.21.4+` | `v1.7.3+` | data_api:command/drop_items | {type:"<block\|entity>", target:"...", nbt:"..."} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
+
+<details>
+<summary> Drop Items </summary>
+
+</details>
 
 <details>
 <summary> Raycast </summary>
