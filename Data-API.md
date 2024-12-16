@@ -236,6 +236,14 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
+<summary> Damage Item </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.4+` | `1.7.3+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:`"..."`, damage:`{...}`} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item |
+</details>
+
+<details>
 <summary> Drop Item </summary>
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
