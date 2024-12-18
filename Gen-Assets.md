@@ -3,7 +3,7 @@
 
 | Gen Assets |
 | :-: |
-| [![](https://i.imgur.com/rUnplkt.png "Title card for Gen Assets")](https://i.imgur.com/hWpxU2i.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 18th, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.2.28](https://modrinth.com/resourcepack/gen-assets/version/0.2.28)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/resourcepack/gen-assets)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-datapack-resources/)</br> |
+| [![](https://i.imgur.com/rUnplkt.png "Title card for Gen Assets")](https://i.imgur.com/hWpxU2i.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 18th, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.2.29](https://modrinth.com/resourcepack/gen-assets/version/0.2.29)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/resourcepack/gen-assets)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-datapack-resources/)</br> |
 
 This is just a resourcepack that contains needed assets for some [datapacks](https://minecraft.wiki/w/Data_Pack) to work. Nobody wants to download a resourcepack per datapack so having it all centralized makes it easier on the people using it.
 
@@ -67,8 +67,8 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.20_v0.2.15` | `Jun-25th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20_v0.2.16` | `Jul-27th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20_v0.2.17` | `Jul-31st-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) and [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.21_v0.2.18` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
-| `1.21_v0.2.19` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Block-Reader) |
+| `1.21_v0.2.18` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
+| `1.21_v0.2.19` | `Aug-21st-2024` | Updated resources for [Block Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
 | `1.21_v0.2.20` | `Sep-10th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.21` | `Sep-28th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.22` | `Oct-11th-2024` | Updated resources for [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
@@ -78,6 +78,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.26` | `Nov-27th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.27` | `Nov-29th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.28` | `Dec-11th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
+| `1.21_v0.2.29` | `Dec-18th-2024` | Updated resources for [Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
 </details>
 
 
