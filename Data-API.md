@@ -266,7 +266,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.7.3+` | data_api:command/set_player_data | {nbt: "...", value: "..."} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.4+` | `v1.7.3+` | data_api:command/set_player_data | {nbt: `"..."`, value: `"..."`} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
 </details>
 
 <details>
