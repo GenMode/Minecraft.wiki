@@ -262,6 +262,14 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
+<summary> Modify Player Data </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.4+` | `v1.7.3+` | data_api:command/set_player_data | {nbt: "...", value: "..."} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
+</details>
+
+<details>
 <summary> Raycast </summary>
 
 Runs a command either on the block or as the entity you're looking at. The following temporary tags are also applied to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
