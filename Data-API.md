@@ -226,6 +226,16 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
+<summary> Command as Item </summary>
+
+Runs a command as if the [item](https://minecraft.wiki/w/Item) has executed it (it's a lot more useful than it sounds trust me I swear). The following temporary tags are also applied to help targeting: `item.copy (returns data, true by default)`, `item.target`, `item.user`
+
+| MC Version | DP Update | Function | Description | Macro Arguments |
+| :-: | :-: | :- | :- | :- |
+| `1.21.4+` | `1.7.3+` | data_api:command/run_command_on_item | Runs specified [command](https://minecraft.wiki/w/Commands) as selected item | {type:`"<block\|entity>"`, target:`"..."`, slot:`"..."`, command:`"..."` } |
+</details>
+
+<details>
 <summary> † Disable Feedback </summary>
 
 | MC Version | DP Update | Function | Description |
