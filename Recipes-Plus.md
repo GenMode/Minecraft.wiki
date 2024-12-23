@@ -100,12 +100,12 @@ Some items can now be cleared or salvaged into other materials.
 </details>
 
 <details>
-<summary> Material Variation </summary>
+<summary> † Material Variation </summary>
 
 Some tools will now match the materials they're made from
 
 Notes:
-- Available in [Minecraft](https://minecraft.wiki/w/Minecraft) version `1.20.5` and above
+- Available from [Minecraft](https://minecraft.wiki/w/Minecraft) version `1.20.5` to version `1.21.3`
 - This feature doesn't change anything besides the item model
 - Variations are only accessible if you either have the [Gen Assets](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) resourcepack applied or if you are using the mod version of **Recipes Plus**
 
@@ -201,6 +201,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.4.0` | `Nov-27th-2024` | **MISC:**<br>Updated to Minecraft `1.21.2`</br> <br></br><br>**ITEM:**</br><br>Updated `Netherite Elytra` to be fire resistant</br> <br></br><br>**RECIPES:**</br><br>Added `Armor Stand` variants from Stonecutting • added `Minecart with Command Block` recipe • added material reverting to the following items [`candle`, `command_block`, `glass`, `glass_pane`, `terracotta`] • updated `Paper` material reverting • removed alternative `Stone Tool` textures (redundant) • removed `Flint Tool` textures (redundant)</br> <br></br><br>**TAGS:**</br><br>Added the following to `stone_crafting_materials` [`deepslate`, `polished_andesite`, `polished_blackstone`, `polished_deepslate`, `polished_diorite`, `polished_granite`]</br> |
 | `1.21_v1.4.1` | `Nov-29th-2024` | **MISC:**<br>Updated `armor stand` textures</br> <br></br><br>**COMPATABILITY:**</br><br>Added compatability for `Hyliacraft`</br><br>Updated compatibility for `Handcrafted` • updated compatibility for `More Geodes`</br> |
 | `1.21_v1.4.2` | `TBA` | Updated to Minecraft `1.21.3` • fixed `Blast Furnace` recipes for `raw ore block` smelting |
+| `1.21_v1.4.3` | `TBA` | **MISC:**<br>Updated to Minecraft 1.21.4</br> <br></br><br>**RECIPES:**</br><br>Added `Pale Oak Chest Boat` to material_consistency • added `Pale Oak Planks` to slabs_to_blocks • added `Pale Oak Sapling` to material_reverting • added `Pale Oak Slab` to stairs_to_slabs</br><br>Removed `tool` material_variations</br> <br></br><br>**TAGS:**</br><br>Added `Pale Moss Block` to moss_crafting_materials</br> |
 </details>
 
 
