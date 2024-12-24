@@ -65,6 +65,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.6.0` | `TBA` | **MISC:**<br>Updated to Minecraft 1.21</br> <br></br><br>Added `Chiseled Copper Blocks` • added `Copper Blocks` • added `Copper Bulbs` • added `Copper Doors` • added `Copper Grates` • added `Copper Trapdoors` • added `Crafter` |
 | `1.21_v1.6.1` | `TBA` | **COMPATABILITY:**<br>Added compatability to `New World`</br> <br></br><br>**RECIPES:**</br><br>Added `Hanging Signs` & `Signs` |
 | `1.21_v1.6.2` | `TBA` | Updated to Minecraft 1.21.1 |
+| `1.21_v1.6.3` | `TBA` | **COMPATABILITY:**<br>Added compatability for `VinUrl`</br> <br></br><br>**RECIPES:**</br><br>Added `Wool` salvaging |
 </details>
 
 
