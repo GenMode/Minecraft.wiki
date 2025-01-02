@@ -67,7 +67,6 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.6.2` | `TBA` | Updated to Minecraft 1.21.1 |
 | `1.21_v1.6.3` | `TBA` | **COMPATABILITY:**<br>Added compatability for `VinUrl`</br> <br></br><br>**RECIPES:**</br><br>Added `Wool` salvaging |
 | `1.21_v1.6.4` | `TBA` | Updated to Minecraft 1.21.2 |
-| `1.21_v1.6.5` | `TBA` | Updated to Minecraft 1.21.3 |
 </details>
 
 
