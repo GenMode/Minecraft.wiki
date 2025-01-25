@@ -62,9 +62,9 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.20_v1.5.1` | `Oct-21st-2024` | **MISC:**<br>Updated to Minecraft 1.20.5</br> <br></br><br>**RECIPES:**</br><br>Added `Doors` & `Trapdoors`</br> |
 | `1.20_v1.5.2` | `Nov-3rd-2024` | Fixed bug where pack advancement won't display |
 | `1.20_v1.5.3` | `Dec-4th-2024` | Updated to Minecraft 1.20.6 |
-| `1.21_v1.6.0` | `Jan-11th-2024` | **MISC:**<br>Updated to Minecraft 1.21</br> <br></br><br>Added `Chiseled Copper Blocks` • added `Copper Blocks` • added `Copper Bulbs` • added `Copper Doors` • added `Copper Grates` • added `Copper Trapdoors` • added `Crafter` |
-| `1.21_v1.6.1` | `Jan-18th-2024` | **COMPATABILITY:**<br>Added compatability to `New World`</br> <br></br><br>**RECIPES:**</br><br>Added `Hanging Signs` & `Signs` |
-| `1.21_v1.6.2` | `TBA` | Updated to Minecraft 1.21.1 |
+| `1.21_v1.6.0` | `Jan-11th-2025` | **MISC:**<br>Updated to Minecraft 1.21</br> <br></br><br>Added `Chiseled Copper Blocks` • added `Copper Blocks` • added `Copper Bulbs` • added `Copper Doors` • added `Copper Grates` • added `Copper Trapdoors` • added `Crafter` |
+| `1.21_v1.6.1` | `Jan-18th-2025` | **COMPATABILITY:**<br>Added compatability to `New World`</br> <br></br><br>**RECIPES:**</br><br>Added `Hanging Signs` & `Signs` |
+| `1.21_v1.6.2` | `Jan-25th-2025` | Updated to Minecraft 1.21.1 |
 | `1.21_v1.6.3` | `TBA` | **COMPATABILITY:**<br>Added compatability for `VinUrl`</br> <br></br><br>**RECIPES:**</br><br>Added `Wool` salvaging |
 | `1.21_v1.6.4` | `TBA` | Updated to Minecraft 1.21.2 |
 | `1.21_v1.6.5` | `TBA` | Updated to Minecraft 1.21.3 |
