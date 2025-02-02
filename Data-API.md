@@ -236,7 +236,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `1.7.3+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Uses the following contexts:</br><br>`at_world_floor`, `on_item`, `while`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item exclusive)`, `target:"..." (on_item exclusive)`, `type:"<block\|entity> (on_item exclusive)"`} |
+| `1.21.4+` | `1.7.3+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_item`, `while`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item exclusive)`, `target:"..." (on_item exclusive)`, `type:"<block\|entity> (on_item exclusive)"`} |
 </details>
 
 <details>
