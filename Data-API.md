@@ -227,13 +227,16 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 </details>
 
 <details>
-<summary> Command as Item </summary>
+<summary> Command </summary>
 
-Runs a command as if the [item](https://minecraft.wiki/w/Item) has executed it (it's a lot more useful than it sounds trust me I swear). The following temporary tags are also applied to help targeting: `item.copy (returns data, true by default)`, `item.target`, `item.user`
+Runs a command based on multiple contexts
+
+Notes:
+- On Item adds temporary tags to help targeting: `item.target`, `item.user`
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `1.7.3+` | data_api:command/run_command_on_item | Runs specified [command](https://minecraft.wiki/w/Commands) as selected item | {type:`"<block\|entity>"`, target:`"..."`, slot:`"..."`, command:`"..."` } |
+| `1.21.4+` | `1.7.3+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Uses the following contexts:</br><br>`at_world_floor`, `on_item`, `while`</br>| {`command:"..."`, `context:"<execute context>"`, `slot:"..."(on_item exclusive)`, `target:"..." (on_item exclusive)`, `type:"<block\|entity> (on_item exclusive)"`} |
 </details>
 
 <details>
@@ -298,7 +301,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
-| `1.21+` | `v1.6.0+` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21 to 1.21.3` | `v1.6.0 to v1.6.3` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21.4+` | `v1.7.0+` | data_api:entity/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
 <details>
