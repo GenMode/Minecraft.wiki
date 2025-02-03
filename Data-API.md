@@ -301,8 +301,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
-| `1.21 to 1.21.3` | `v1.6.0 to v1.6.3` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
-| `1.21.4+` | `v1.7.0+` | data_api:entity/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21.4+` | `v1.7.3+` | data_api:entity/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
 <details>
