@@ -232,7 +232,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 Runs a command based on multiple contexts
 
 Notes:
-- On Item adds temporary tags to help targeting: `item.target`, `item.user`
+- On Container, On Inventory, & On Item adds temporary tags to help targeting: `item.target`, `item.user`
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
