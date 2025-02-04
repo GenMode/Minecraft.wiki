@@ -175,7 +175,7 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | `N/A` | `Demo Vid` | {data:{`smelt_data`:{item:{`...`}}}} | Merges item to output when [smelted](https://minecraft.wiki/w/Smelting)   |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.5 to 1.21.3` | `v1.5.0 to v1.7.2` | {"minecraft:custom_data":{`custom_smelt_data`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.21.4+` | `v1.7.3+` | {"minecraft:custom_data":{`smelt_data`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.21.4+` | `v1.7.3+` | {"minecraft:custom_data":{`smelting_output`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
 
 
