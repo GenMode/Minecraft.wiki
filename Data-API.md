@@ -111,8 +111,8 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.3.0+` the display mob ([item_display](https://minecraft.wiki/w/Display)) is no longer teleported to the base mob, it's now riding it instead
-- in `v1.7.0+` a more userfriendly system has been made. The old system has not been removed though as both options have their strengths.
-
+- In `v1.7.0+` a more userfriendly system has been made. The old system has not been removed though as both options have their strengths.
+- In `v1.7.3+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
 
 <br></br>
 **Animations:**
@@ -123,7 +123,7 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 | :-: | :-: | :- | :- |
 | `1.21.2+` | `v1.7.0+` | "fallback" | Removes `custom_model_data` component  |
 | `1.21.2+` | `v1.7.0+` | "hurt" | 1 |
-| `1.21.2+` | `v1.7.0+` | "death" | 1, 2, 3, 4, 5 `(frames in order)` |
+| `1.21.2+` | `v1.7.0+` | "death_1", "death_2", "death_3", "death_4" | 2, 3, 4, 5 `(frames in order)` |
 | `1.21.2+` | `v1.7.0+` | "standing" | 6 |
 | `1.21.2+` | `v1.7.0+` | "moving" | 7 |
 | `1.21.2+` | `v1.7.0+` | "flying" | 8 |
