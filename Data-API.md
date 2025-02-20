@@ -112,7 +112,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.3.0+` the display mob ([item_display](https://minecraft.wiki/w/Display)) is no longer teleported to the base mob, it's now riding it instead
 - In `v1.7.0+` a more userfriendly system has been made. The old system has not been removed though as both options have their strengths.
-- In `v1.7.3+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
+- In `v1.8.0+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
 
 <br></br>
 **Animations:**
@@ -175,7 +175,7 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 | `N/A` | `Demo Vid` | {data:{`smelt_data`:{item:{`...`}}}} | Merges item to output when [smelted](https://minecraft.wiki/w/Smelting)   |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.5 to 1.21.3` | `v1.5.0 to v1.7.2` | {"minecraft:custom_data":{`custom_smelt_data`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.21.4+` | `v1.7.3+` | {"minecraft:custom_data":{`smelting_output`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `1.21.4+` | `v1.8.0+` | {"minecraft:custom_data":{`smelting_output`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 </details>
 
 
@@ -236,7 +236,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `1.7.3+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item & on_container exclusive)`, `target:"..." (on_item & on_container exclusive)`, `type:"<block\|entity> (on_item & on_container exclusive)"`} |
+| `1.21.4+` | `1.8.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item & on_container exclusive)`, `target:"..." (on_item & on_container exclusive)`, `type:"<block\|entity> (on_item & on_container exclusive)"`} |
 </details>
 
 <details>
@@ -254,7 +254,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `1.7.3+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:`"..."`, damage:`{...}`} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
+| `1.21.4+` | `1.8.0+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:`"..."`, damage:`{...}`} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
 </details>
 
 <details>
@@ -272,7 +272,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.7.3+` | data_api:command/drop_items | {type:`"<block\|entity>"`, target:`"..."`, nbt:`"..."`} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
+| `1.21.4+` | `v1.8.0+` | data_api:command/drop_items | {type:`"<block\|entity>"`, target:`"..."`, nbt:`"..."`} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
 </details>
 
 <details>
@@ -280,7 +280,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.7.3+` | data_api:command/set_player_data | {nbt: `"..."`, value: `"..."`} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.4+` | `v1.8.0+` | data_api:command/set_player_data | {nbt: `"..."`, value: `"..."`} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
 </details>
 
 <details>
@@ -302,7 +302,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 | `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
-| `1.21.4+` | `v1.7.3+` | data_api:entity/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21.4+` | `v1.8.0+` | data_api:entity/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
 <details>
@@ -688,7 +688,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.21_v1.7.0` | `Nov-8th-2024` | **MISC:**<br>Updated to Minecraft `1.21.2`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_entity_data`</br> <br></br><br>**FUNCTIONS:**</br><br>Added `raycast/...`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Removed `food_preset/...`</br> <br></br><br>**NBT TAGS:**</br><br>Removed `custom_armor_data` • removed `custom_hat_data` • removed `prevent_equip`</br><br>Updated `use`</br> <br></br><br>**PREDICATES:**</br><br>Added `input/...`</br> <br></br><br>**SETTINGS:**</br><br>`blockEntities` is now set to `false` by default</br> |
 | `1.21_v1.7.1` | `Nov-13th-2024` | Fixed `log-spam` bug |
 | `1.21_v1.7.2` | `Dec-11th-2024` | **MISC:**<br>Updated to Minecraft `1.21.3`</br> <br></br><br>**NBT TAGS:**</br><br>Renamed `playsound` sub-data to match the vanilla `consumable` format</br> <br></br><br>**PREDICATES:**</br><br>Added `looking_at_entity` predicate</br> <br></br><br>**TAGS:**</br><br>Removed from `data_api:block_entities` [crafting_table, jukebox]</br> |
-| `1.21_1.7.3` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.4`</br> <br></br><br>**BUGS:**</br><br>Fixed `custom_mob` teleport incompatability • fixed `furnace` output inconsistency</br> <br></br><br>**FUNCTIONS:**</br><br>Added `drop_items` • added `run_command/...` • added `set_player_data`</br><br>Removed `reset_base_attributes`</br><br>Updated `command/remove` (now `entity/remove`)</br> <br></br><br>**NBT TAGS:**</br><br>Updated `apply_damage` sub-tag • updated `custom_entity_data` • updated `custom_smelt_data` (now `smelting_output`)</br> <br></br><br>**TAGS:**</br><br>Updated `data_api:compost/...`</br> |
+| `1.21_1.8.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.4`</br> <br></br><br>**BUGS:**</br><br>Fixed `custom_mob` teleport incompatability • fixed `furnace` output inconsistency</br> <br></br><br>**CONTAINERS:**</br><br>Removed `custon_gui` support</br> <br></br><br>**FUNCTIONS:**</br><br>Added `drop_items` • added `run_command/...` • added `set_player_data`</br><br>Removed `reset_base_attributes`</br><br>Updated `command/remove` (now `entity/remove`)</br> <br></br><br>**NBT TAGS:**</br><br>Updated `apply_damage` sub-tag • updated `custom_entity_data` • updated `custom_smelt_data` (now `smelting_output`)</br> <br></br><br>**TAGS:**</br><br>Updated `data_api:compost/...`</br> |
 </details>
 
 
