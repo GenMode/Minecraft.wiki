@@ -49,7 +49,7 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 </details>
 
 <details>
-<summary> GUIs </summary>
+<summary> † GUIs </summary>
 
 Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://minecraft.wiki/w/Marker) in the same location
 - [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")
@@ -63,6 +63,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.20.2+` | `v1.3.0+` | gui.Page | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..` swaps to designated page</br> |
 | `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
 | `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
+| `1.21.4+` | `REMOVED` | | Was too complex to keep up with |
 
 **NBT Tags:**
 | MC Version | DP Update | Item NBT Tag | Description |
@@ -72,17 +73,20 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
 | `1.21 to 1.21.2` | `v1.6.0 to v1.7.1` | {"minecraft:custom_data":{`gui`:{`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `run_command:"..."`, `summon:"..."` |
 | `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data":{`gui`:{`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `on_target:true`, `particle:"..."`, `run_command:"..."`, `sound:"..."`, `summon:"..."` |
+| `1.21.4+` | `REMOVED` | | Was too complex to keep up with |
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[{`...`}]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount:# (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
 | `1.21+` | `v1.6.0+` | {data:{`gui`:{pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
+| `1.21.4+` | `REMOVED` | | Was too complex to keep up with |
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :-: | :- |
 | `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data:store | PlayerGUI[{UUID:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
 | `1.21+` | `v1.6.0+` | data_api:store | player_gui[{uuid:`$(UUID)`}].pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
+| `1.21.4+` | `REMOVED` | | | Was too complex to keep up with |
 
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
@@ -102,6 +106,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`1..`} |
 | `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
 | `1.21+` | `v1.6.0+` | data_api:container/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data (barrel & minecart exclusive)`, `default_home (barrel exclusive)`, `keep_items`, `return_items (barrel exclusive)`, `store_items` | {page:`1..`} |
+| `1.21.4+` | `REMOVED` | | Was too complex to keep up with | |
 </details>
 
 <details>
