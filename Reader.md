@@ -125,7 +125,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/kvrT8Ha.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/7iElYjb.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/EfTOvHf.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yG2z0Fa.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) |
+| [![](https://i.imgur.com/kvrT8Ha.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/7iElYjb.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/EfTOvHf.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yG2z0Fa.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) [![](https://i.imgur.com/FzD2kfG.png "Chicken")](https://i.imgur.com/7lTN2F2.png) |
 
 
 
