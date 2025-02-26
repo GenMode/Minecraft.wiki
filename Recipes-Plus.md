@@ -202,6 +202,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.4.1` | `Nov-29th-2024` | **MISC:**<br>Updated `armor stand` textures</br> <br></br><br>**COMPATABILITY:**</br><br>Added compatability for `Hyliacraft`</br><br>Updated compatibility for `Handcrafted` • updated compatibility for `More Geodes`</br> |
 | `1.21_v1.4.2` | `Dec-29th-2024` | Updated to Minecraft `1.21.3` • fixed `Blast Furnace` recipes for `raw ore block` smelting |
 | `1.21_v1.4.3` | `Jan-4th-2024` | **MISC:**<br>Updated to Minecraft 1.21.4</br> <br></br><br>**RECIPES:**</br><br>Added `Pale Oak Chest Boat` to material_consistency • added `Pale Oak Planks` to slabs_to_blocks • added `Pale Oak Sapling` to material_reverting • added `Pale Oak Slab` to stairs_to_slabs • added `Resin Bricks` to slabs_to_blocks • added `Resin Brick Slab` to stairs_to_slabs • added `Resin Brick Slab` to more_stonecutting</br><br>Removed `tool` material_variations</br> <br></br><br>**TAGS:**</br><br>Added `Pale Moss Block` to moss_crafting_materials</br> |
+| `1.21_v1.4.4` | `TBA` | Fixed bug with `wooden and stone tool` recipes |
 </details>
 
 
