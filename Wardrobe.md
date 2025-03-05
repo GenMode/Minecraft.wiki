@@ -15,9 +15,33 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 
 ### Entities
 
+
 <br></br>
 ### Items
 
+<details>
+
+| Items | On Head |
+| :-: | :-: |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+</details>
+
+
+<br></br>
+### Recipes
 
 <br></br>
 ### Legacy
