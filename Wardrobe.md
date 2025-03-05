@@ -51,7 +51,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <details>
 <summary> Crafting Items </summary>
 
-| Item |
+| Items |
 | :-: |
 | sewing_needle |
 </details>
@@ -59,7 +59,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <details>
 <summary> Head Items </summary>
 
-| Helmet | On Head |
+| Item | On Head |
 | :-: | :-: |
 | armorers_hat | armorers_hat_on_head |
 | butchers_hat | butchers_hat_on_head |
