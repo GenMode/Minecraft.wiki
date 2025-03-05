@@ -18,7 +18,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <details>
 <summary> Mob Drops </summary>
 
-| Mob Type | Drops | Chance | Details |
+| Mob Type | Added Drops | Chance | Details |
 | :- | :-: | :- | :- |
 | [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle desert_hat farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat snow_hat swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
 </details>
