@@ -28,9 +28,16 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 ### Items
 
 <details>
+<summary> Crafting Items </summary>
+
+| Item |
+| :-: |
+| sewing_needle |
+
+<details>
 <summary> Head Items </summary>
 
-| Items | On Head |
+| Helmet | On Head |
 | :-: | :-: |
 | armorers_hat | armorers_hat_on_head |
 | butchers_hat | butchers_hat_on_head |
