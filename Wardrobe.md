@@ -33,6 +33,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | Item |
 | :-: |
 | sewing_needle |
+</details>
 
 <details>
 <summary> Head Items </summary>
