@@ -1,5 +1,5 @@
 # About
-*Welcome to the Villager Hats wiki*
+*Welcome to the Wardrobe wiki*
 
 | Villager Hats |
 | :-: |
