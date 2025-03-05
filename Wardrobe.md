@@ -56,10 +56,6 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | weaponsmiths_eye_patch | weaponsmiths_eye_patch_on_head |
 </details>
 
-
-<br></br>
-### Recipes
-
 <br></br>
 ### Legacy
 
