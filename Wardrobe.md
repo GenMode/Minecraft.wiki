@@ -53,28 +53,15 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Items |
 | :-: |
-| sewing_needle |
+| [![](https://i.imgur.com/vNiNfWw.png "Sewing Needle")](https://i.imgur.com/15SaG4Y.png) |
 </details>
 
 <details>
 <summary> Head Items </summary>
 
-| Item | On Head |
-| :-: | :-: |
-| armorers_hat | armorers_hat_on_head |
-| butchers_hat | butchers_hat_on_head |
-| cartographers_monocle | cartographers_monocle_on_head |
-| desert_hat | desert_hat_on_head |
-| farmers_hat | farmers_hat_on_head |
-| fishermans_hat | fishermans_hat_on_head |
-| fletchers_hat | fletchers_hat_on_head |
-| librarians_hat | librarians_hat_on_head |
-| savanna_hat | savanna_hat_on_head |
-| shepherds_hat | shepherds_hat_on_head |
-| snow_hat | snow_hat_on_head |
-| swamp_hat | swamp_hat_on_head |
-| wandering_traders_hood | wandering_traders_hood_on_head |
-| weaponsmiths_eye_patch | weaponsmiths_eye_patch_on_head |
+| Items |
+| :-: |
+| armorers_hat/armorers_hat_on_head butchers_hat/butchers_hat_on_head cartographers_monocle/cartographers_monocle_on_head desert_hat/desert_hat_on_head farmers_hat/farmers_hat_on_head fishermans_hat/fishermans_hat_on_head fletchers_hat/fletchers_hat_on_head librarians_hat/librarians_hat_on_head savanna_hat/savanna_hat_on_head shepherds_hat/shepherds_hat_on_head snow_hat/snow_hat_on_head swamp_hat/swamp_hat_on_head wandering_traders_hood/wandering_traders_hood_on_head weaponsmiths_eye_patch/weaponsmiths_eye_patch_on_head |
 </details>
 
 
