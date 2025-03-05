@@ -20,7 +20,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Mob Type | Added Drops | Chance | Details |
 | :- | :-: | :- | :- |
-| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat snow_hat swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
+| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
 </details>
 
 <details>
@@ -38,7 +38,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | librarians_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Librarian](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | savanna_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Savanna](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | shepherds_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Shepherd](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| snow_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Snow](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Snow](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | swamp_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Swamp](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | wandering_traders_hood | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x20 | [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | 5 |
 | weaponsmiths_eye_patch | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Weaponsmith](https://minecraft.wiki/w/Villager#Professions) | 5 |
@@ -61,7 +61,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Items |
 | :-: |
-| armorers_hat/armorers_hat_on_head, butchers_hat/butchers_hat_on_head, cartographers_monocle/cartographers_monocle_on_head, [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://i.imgur.com/NVNwnZK.png)/desert_hat_on_head, farmers_hat/farmers_hat_on_head, fishermans_hat/fishermans_hat_on_head, fletchers_hat/fletchers_hat_on_head, librarians_hat/librarians_hat_on_head, savanna_hat/savanna_hat_on_head, shepherds_hat/shepherds_hat_on_head, snow_hat/snow_hat_on_head, swamp_hat/swamp_hat_on_head, wandering_traders_hood/wandering_traders_hood_on_head, weaponsmiths_eye_patch/weaponsmiths_eye_patch_on_head |
+| armorers_hat/armorers_hat_on_head, butchers_hat/butchers_hat_on_head, cartographers_monocle/cartographers_monocle_on_head, [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://i.imgur.com/NVNwnZK.png)/desert_hat_on_head, farmers_hat/farmers_hat_on_head, fishermans_hat/fishermans_hat_on_head, fletchers_hat/fletchers_hat_on_head, librarians_hat/librarians_hat_on_head, savanna_hat/savanna_hat_on_head, shepherds_hat/shepherds_hat_on_head, [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://i.imgur.com/VpqRgjs.png)/snow_hat_on_head, swamp_hat/swamp_hat_on_head, wandering_traders_hood/wandering_traders_hood_on_head, weaponsmiths_eye_patch/weaponsmiths_eye_patch_on_head |
 </details>
 
 
