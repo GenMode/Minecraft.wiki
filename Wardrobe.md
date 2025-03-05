@@ -88,7 +88,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Pack Update | Command |
 | :-: | :- |
-| `v0.0.0+` | /function uninstall:villager_hats |
+| `v0.0.0 to v0.1.20` | /function uninstall:villager_hats |
 | `v1.0.0+` | /function uninstall:wardrobe |
 </details>
 
