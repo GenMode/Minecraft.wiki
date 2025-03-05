@@ -16,7 +16,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 ### Entities
 
 <details>
-<summary> Villager Trades </summary>
+<summary> Villager Trades [LEGACY] </summary>
 
 |  | Desert | Jungle | Plains | Savanna | Snow | Swamp | Taiga |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -36,7 +36,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 </details>
 
 <details>
-<summary> Wandering Trader Trades </summary>
+<summary> Wandering Trader Trades [LEGACY] </summary>
 
 | | Any |
 | :-: | :-: |
@@ -48,7 +48,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 ### Items
 
 <details>
-<summary> Hats </summary>
+<summary> Hats [LEGACY] </summary>
 
 | LIST |
 | :-: |
