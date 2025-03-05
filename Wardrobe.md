@@ -15,6 +15,15 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 
 ### Entities
 
+<details>
+<summary> Mob Drops </summary>
+
+| Mob Type | Drops | Chance | Details |
+| :- | :-: | :- | :- |
+| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | TBA | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
+
+</details>
+
 
 <br></br>
 ### Items
