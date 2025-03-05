@@ -20,8 +20,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 
 | Mob Type | Drops | Chance | Details |
 | :- | :-: | :- | :- |
-| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | TBA | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
-
+| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat, butchers_hat, cartographers_monocle, desert_hat, farmers_hat, fishermans_hat, fletchers_hat, librarians_hat, savanna_hat, shepherds_hat, snow_hat, swamp_hat, weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
 </details>
 
 
