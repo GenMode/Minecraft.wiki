@@ -28,20 +28,20 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Item Set | Cost | Profession/Type | Level |
 | :-: | :-: | :-: | :- |
-| armorers_hat | emerald x15 | [armorer](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| butchers_hat | emerald x15 | [butcher](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| cartographers_monocle | emerald x15 | [cartographer](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| desert_hat | emerald x10 | [desert](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| farmers_hat | emerald x15 | [farmer](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| fishermans_hat | emerald x15 | [fisherman](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| fletchers_hat | emerald x15 | [fletcher](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| librarians_hat | emerald x15 | [librarian](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| savanna_hat | emerald x10 | [savanna](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| shepherds_hat | emerald x15 | [shepherd](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| snow_hat | emerald x10 | [snow](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| swamp_hat | emerald x10 | [swamp](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| wandering_traders_hood | emerald x20 | [wandering_trader](https://minecraft.wiki/w/Wandering_Trader) | 5 |
-| weaponsmiths_eye_patch | emerald x15 | [weaponsmith](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| armorers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Armorer](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| butchers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Butcher](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| cartographers_monocle | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Cartographer](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| desert_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Desert](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| farmers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Farmer](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| fishermans_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Fisherman](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| fletchers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Fletcher](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| librarians_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Librarian](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| savanna_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Savanna](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| shepherds_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Shepherd](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| snow_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Snow](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| swamp_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Swamp](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| wandering_traders_hood | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x20 | [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | 5 |
+| weaponsmiths_eye_patch | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Weaponsmith](https://minecraft.wiki/w/Villager#Professions) | 5 |
 
 </details>
 
