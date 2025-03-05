@@ -20,7 +20,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Mob Type | Added Drops | Chance | Details |
 | :- | :-: | :- | :- |
-| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")]() farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat snow_hat swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
+| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat snow_hat swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
 </details>
 
 <details>
@@ -31,7 +31,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | armorers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Armorer](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | butchers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Butcher](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | cartographers_monocle | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Cartographer](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")]() | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Desert](https://minecraft.wiki/w/Villager#Professions) | 5 |
+| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Desert](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | farmers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Farmer](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | fishermans_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Fisherman](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | fletchers_hat | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Fletcher](https://minecraft.wiki/w/Villager#Professions) | 5 |
