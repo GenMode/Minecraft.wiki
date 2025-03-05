@@ -67,6 +67,7 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | Pack Update | Command |
 | :-: | :- |
 | `v0.0.0+` | /function uninstall:villager_hats |
+| `v1.0.0+` | /function uninstall:wardrobe |
 </details>
 
 
