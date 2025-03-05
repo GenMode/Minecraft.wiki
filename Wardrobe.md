@@ -15,6 +15,13 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 
 ### Entities
 
+<br></br>
+### Items
+
+
+<br></br>
+### Legacy
+
 <details>
 <summary> Villager Trades [LEGACY] </summary>
 
@@ -42,10 +49,6 @@ It's unfair that [villagers](https://minecraft.wiki/w/Villager) get hats and WE 
 | :-: | :-: |
 | `Wandering Trader` | [![](https://i.imgur.com/0uyfhXr.png "Wandering Trader's Hat")](https://github.com/GenMode/Minecraft/wiki/Villager-Hats#items) |
 </details>
-
-
-<br></br>
-### Items
 
 <details>
 <summary> Hats [LEGACY] </summary>
