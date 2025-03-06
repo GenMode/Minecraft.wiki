@@ -64,6 +64,16 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | armorers_hat/[![](https://i.imgur.com/lSRpeK3.png "Armorer's Hat (on head)")](https://i.imgur.com/FMdkTZt.png), butchers_hat/[![](https://i.imgur.com/Hv406WZ.png "Butcher's Hat (on head)")](https://i.imgur.com/gdMakNU.png), cartographers_monocle/[![](https://i.imgur.com/H11Dbnz.png "Cartographer's Monocle (on head)")](https://i.imgur.com/geDaHBg.png), [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://i.imgur.com/NVNwnZK.png)/[![](https://i.imgur.com/RRJcUMA.png "Desert Hat (on head)")](https://i.imgur.com/SFyyEQw.png), farmers_hat/[![](https://i.imgur.com/mFLTgbn.png "Farmer's Hat (on head)")](https://i.imgur.com/rSvGFQP.png), fishermans_hat/[![](https://i.imgur.com/WAlVJWe.png "Fisherman's Hat (on head)")](https://i.imgur.com/jMyoqmZ.png), fletchers_hat/[![](https://i.imgur.com/8O3GFaW.png "Fletcher's Hat (on head)")](https://i.imgur.com/zeodYzo.png), librarians_hat/[![](https://i.imgur.com/HUxNBcm.png "Librarian's Hat (on head)")](https://i.imgur.com/4YRJfUp.png), savanna_hat/[![](https://i.imgur.com/ASPqpHT.png "Savanna Hat (on head)")](https://i.imgur.com/jkcstDv.png), shepherds_hat/[![](https://i.imgur.com/6F8CQU9.png "Shepherd's Hat (on head)")](https://i.imgur.com/Zyri8if.png), [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://i.imgur.com/VpqRgjs.png)/[![](https://i.imgur.com/S9N0OKj.png "Snow Hat (on head)")](https://i.imgur.com/gx11nDF.png), swamp_hat/[![](https://i.imgur.com/tMLpff5.png "Swamp Hat (on head)")](https://i.imgur.com/Et7M5HU.png), wandering_traders_hood/[![](https://i.imgur.com/8Mmzo1P.png "Wandering Trader's Hood (on head)")](https://i.imgur.com/0924QBU.png), weaponsmiths_eye_patch/[![](https://i.imgur.com/wlTqIhE.png "Weaponsmith's Eye Patch (on head)")](https://i.imgur.com/ZZjaX1b.png) |
 </details>
 
+<br></br>
+### Recipes
+
+<details>
+<summary> Crafting </summary>
+
+| Sewing Needle |
+| :-: |
+| [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe")](https://i.imgur.com/IE3M83m.png) |
+
 
 
 <br></br>
