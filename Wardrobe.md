@@ -73,6 +73,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | Sewing Needle |
 | :-: |
 | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe")](https://i.imgur.com/IE3M83m.png) |
+</details>
 
 
 
