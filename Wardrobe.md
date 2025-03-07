@@ -79,11 +79,11 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <summary> Sewing </summary>
 
 | Result | Base | Additional Item | Cost | Biome | Dyeable |
-| :-: | :-: | :-: | :-: | :- | :-
-| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | | | |
-| savanna_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | | | |
-| [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | | | |
-| swamp_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | | | |
+| :-: | :-: | :-: | :-: | :- | :- |
+| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | | Yes |
+| savanna_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | | Yes |
+| [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | | Yes |
+| swamp_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | | Yes |
 </details>
 
 
