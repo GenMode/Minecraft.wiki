@@ -135,6 +135,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | `1.21_v0.1.18` | `Nov-22nd-2024` | Misc bug fixes |
 | `1.21_v0.1.19` | `Dec-21st-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2` |
 | `1.21_v0.1.20` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.1` |
+| `1.20_V1.0.0` | `TBA` | **MISC:**<br>Renamed to `"Wardrobe"`</br> <br></br><br>**ENTITIES:**</br><br>Updated `Villager Zombie` drop loot</br> <br></br><br>**ITEMS:**</br><br>Added `Sewing Needle`</br><br>Updated `Armorer's Hat` • updated `Butcher's Hat` • updated `Cartographer's Monicle` • updated `Desert Hat` • updated `Farmer's Hat` • updated `Fisherman's Hat` • updated `Fletcher's Hat` • updated `Librarian's Hat` • updated `Savanna Hat` • updated `Shepherd's Hat` • updated `Snow Hat` • updated `Swamp Hat` • updated `Wandering Trader's Hood` • updated `Weaponsmith's Eye Patch`</br> <br></br><br>**RECIPES:**</br><br>Added `Sewing Needle` recipe</br><br>Added `Desert Hat` to sewing • added `Savanna Hat` to sewing • added `Snow Hat` to sewing • added `Swamp Hat` to sewing</br>
 </details>
 
 
