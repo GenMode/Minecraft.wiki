@@ -80,6 +80,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.28` | `Dec-11th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.21_v0.2.29` | `Dec-18th-2024` | Updated resources for [Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
 | `1.21_v0.2.30` | `Feb-21st-2025` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
+| `1.21_v0.2.31` | `Mar-3rd-2025` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Villager-Hats) |
 </details>
 
 
