@@ -83,7 +83,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_desert](https://minecraft.wiki/w/Desert) | Yes |
 | savanna_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_savanna](https://minecraft.wiki/w/Savanna) | Yes |
 | [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_snowy](https://minecraft.wiki/w/Snowy_Plains) | Yes |
-| swamp_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/swamp_hut](https://minecraft.wiki/w/Swamp) | Yes |
+| swamp_hat | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | [![](https://i.imgur.com/eITK72d.png "Lily Pad")](https://minecraft.wiki/w/Lily_Pad) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/swamp_hut](https://minecraft.wiki/w/Swamp) | Yes |
 </details>
 
 
