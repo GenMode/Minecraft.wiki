@@ -75,6 +75,17 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe")](https://i.imgur.com/IE3M83m.png) |
 </details>
 
+<details>
+<summary> Sewing </summary>
+
+| Result | Base Item | Additional Item | Cost | Biome |
+| :-: | :-: | :-: | :-: | :- |
+| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | | | | |
+| savanna_hat | | | | |
+| [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | | | | |
+| swamp_hat | | | | |
+</details>
+
 
 
 <br></br>
