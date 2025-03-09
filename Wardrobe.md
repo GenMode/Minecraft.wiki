@@ -78,7 +78,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <details>
 <summary> Sewing </summary>
 
-Sewing is a new crafting system developed for this pack. To sew you need to place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [Smithing Table](https://minecraft.wiki/w/Smithing_Table) along with one or two ingredients for the item you want. Sneak + right-click to be given a message and select the available output by clicking on chat to craft.
+To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [Smithing Table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then sneak + right-click to select the desired output.
 
 | Result | Base | Additional Item | Cost | Biome | Dyeable |
 | :-: | :-: | :-: | :-: | :- | :- |
