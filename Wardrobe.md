@@ -78,6 +78,8 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <details>
 <summary> Sewing </summary>
 
+Sewing is a new crafting system developed for this pack. To sew you need to place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [Smithing Table](https://minecraft.wiki/w/Smithing_Table) along with one or two ingredients for the item you want. Sneak + right-click to be given a message and select the available output by clicking on chat to craft.
+
 | Result | Base | Additional Item | Cost | Biome | Dyeable |
 | :-: | :-: | :-: | :-: | :- | :- |
 | [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | None | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_desert](https://minecraft.wiki/w/Desert) | Yes |
