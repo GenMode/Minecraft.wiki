@@ -20,7 +20,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | Mob Type | Added Drops | Chance | Details |
 | :- | :-: | :- | :- |
-| [Zombie Villager](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
+| [![](https://i.imgur.com/KtWBgA0.png "Zombie Villager")](https://www.minecraft.wiki/w/Zombie_Villager) | armorers_hat butchers_hat cartographers_monocle [![](https://i.imgur.com/jpPtDgM.png "Desert Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) farmers_hat fishermans_hat fletchers_hat librarians_hat savanna_hat shepherds_hat [![](https://i.imgur.com/YAxtpT6.png "Snow Hat")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) swamp_hat weaponsmiths_eye_patch | 1% | Drops depend on [type and profession](https://minecraft.wiki/w/Villager#Professions)|
 </details>
 
 <details>
