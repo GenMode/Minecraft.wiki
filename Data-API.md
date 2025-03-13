@@ -384,29 +384,6 @@ Runs a command either on the block or as the entity you're looking at. The follo
 </details>
 
 <details>
-<summary> Attack Entity </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`attack`:{`...`}}} | Sets an attack function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`` |,
-| `1.21 to 1.21.2` | `v1.6.0 to v1.7.1` | {"minecraft:custom_data":{`attack`:{`...`}}} | Sets an attack function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:[...]` |
-| `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data":{`attack`:{`...`}}} | Sets an attack function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `sound:"..."`, `summon:"..."`, `swap:[...]` |
-
-*The hand of the last [item](https://minecraft.wiki/w/Item) used to "attack" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
-</details>
-
-<details>
-<summary> Consumed Item </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.5 to 1.21.2` | `v1.5.0 to v1.7.1` | {"minecraft:custom_data":{`consume`:{`...`}}} | Sets a consume function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
-| `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data":{`consume`:{`...`}}} | Sets a consume function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `sound:"..."`, `summon:"..."` |
-
-*The hand of the last [item](https://minecraft.wiki/w/Item) "consumed" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
-</details>
-
-<details>
 <summary> Drop From Inventory </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
@@ -442,19 +419,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 </details>
 
 <details>
-<summary> Inventory Actions </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`tick`:{`...`}}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `summon:"..."` |,
-| `1.21 to 1.21.2` | `v1.6.0 to v1.7.1` | {"minecraft:custom_data":{`tick`:{`...`}}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `summon:"..."`, `swap:[...]` |
-| `1.21.3+` | `v1.7.1+` | {"minecraft:custom_data":{`tick`:{`...`}}} | Sets a tick function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `sound:"..."`, `summon:"..."`, `swap:[...]` |
-
-*The slot of the last [item](https://minecraft.wiki/w/Item) "ticked" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed`*
-</details>
-
-<details>
-<summary> Item Entity </summary>
+<summary> Item Commands </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
@@ -463,9 +428,14 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
 | `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item_(entity)) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |
-| `1.21 to 1.21.2` | `v1.6.0 to v1.7.1` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item_(entity)) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:[...]` |
-| `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data":{`drop`:{`...`}}} | Sets a drop function to an [item](https://minecraft.wiki/w/Item_(entity)) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...}`, `delete:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `max_uses:...`, `on_ground:true`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `sound:"..."`, `summon:"..."`, `swap:[...]` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": `#TRIGGERS`: {`...`}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`</br> |
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": `#TRIGGER`: {`...`}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
+| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": `#TRIGGER`: {`...`}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
+| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.0` | {"minecraft:custom_data": `#TRIGGER`: {`...`}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
+
+*The hand of the last `attack|consume|use` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed (v1.8.1 and below)`, and `item.hand_used (v1.8.2+)`*
+*The hand of the last `tick` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed (v1.8.1 and below)`, and `item.slot_used (v1.8.2+)`*
 </details>
 
 <details>
@@ -523,20 +493,6 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
-</details>
-
-<details>
-<summary> Right-Click </summary>
-
-| MC Version | DP Update | NBT Tag | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."` |,
-| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`,`convert_item:{...}`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:[...]` |
-| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`animation:"..."`, `apply_damage:true`, `convert_item:{...}`, `cooldown:...`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `summon:"..."`, `swap:[...]` |
-| `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data":{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`animation:"..."`, `apply_damage:true`, `convert_item:{...}`, `cooldown:...`, `delete:true`, `disable_riding:true`, `function:"..."`, `hand:"<mainhand\|offhand>"`, `loot:"..."`, `max_uses:...`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `sound:"..."`, `summon:"..."`, `swap:[...]` |
-
-*The hand of the last [item](https://minecraft.wiki/w/Item) "used" will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed`*
 </details>
 
 
