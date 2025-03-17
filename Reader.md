@@ -111,6 +111,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v1.3.11` | `Nov-18th-2024` | Added compatibility to `Amendments` |
 | `1.21_v2.0.0` | `Dec-18th-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2` • renamed to `Reader`</br> <br></br><br>**BUGS:**</br><br>Fixed `potted plants` not displaying properly</br> <br></br><br>**GAMEPLAY:**</br><br>Added `Entity` feedback</br> <br></br><br>**SETTINGS:**</br><br>Renamed `color` setting to `format` • renamed `mode` setting to `trigger`</br><br>Added `setting` to change what is displayed `(named "mode")`</br> |
 | `1.21_v2.0.1` | `Mar-3rd-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.1` |
+| `1.21_v2.0.2` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.2` |
 </details>
 
 
