@@ -80,8 +80,8 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 | `1.21_v0.7.14` | `Nov-15th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.1` |
 | `1.21_v0.7.15` | `Dec-9th-2024` | Fixed `pack` advancement not displaying properly |
 | `1.21_v0.7.16` | `Dec-13rd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2`</br> <br></br><br>**PREDICATES:**</br><br>Added `trigger` predicate for petting action</br> |
-| `1.21_v0.7.17` | `Mar-12th-2025` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.1` • made `models` data driven</br> |
-| `1.21_v0.7.18` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.2`</br> |
+| `1.21_v0.7.17` | `Mar-12th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.1` • made `models` data driven |
+| `1.21_v0.7.18` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.2` |
 </details>
 
 
