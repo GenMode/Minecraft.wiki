@@ -24,7 +24,7 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 <br></br>
 <br></br>
 # Features
-### Custom Development Support
+### Developer Support
 
 <details>
 <summary> Custom Blocks </summary>
