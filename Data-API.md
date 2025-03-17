@@ -659,6 +659,7 @@ Notes:
 | `1.21_v1.7.2` | `Dec-11th-2024` | **MISC:**<br>Updated to Minecraft `1.21.3`</br> <br></br><br>**NBT TAGS:**</br><br>Renamed `playsound` sub-data to match the vanilla `consumable` format</br> <br></br><br>**PREDICATES:**</br><br>Added `looking_at_entity` predicate</br> <br></br><br>**TAGS:**</br><br>Removed from `data_api:block_entities` [crafting_table, jukebox]</br> |
 | `1.21_v1.8.0` | `Feb-21st-2025` | **MISC:**<br>Updated to Minecraft `1.21.4`</br> <br></br><br>**BUGS:**</br><br>Fixed `custom_mob` teleport incompatability • fixed `furnace` output inconsistency</br> <br></br><br>**CONTAINERS:**</br><br>Removed `custon_gui` support</br> <br></br><br>**FUNCTIONS:**</br><br>Added `drop_items` • added `run_command/...` • added `set_player_data`</br><br>Removed `reset_base_attributes`</br><br>Updated `command/remove` (now `entity/remove`)</br> <br></br><br>**NBT TAGS:**</br><br>Updated `apply_damage` sub-tag • updated `custom_entity_data` • updated `custom_smelt_data` (now `smelting_output`)</br> <br></br><br>**TAGS:**</br><br>Updated `data_api:compost/...`</br> |
 | `1.21_v1.8.1` | `Feb-26th-2025` | Fixed `bugs` relating to `NBT tags` |
+| `1.21_v1.8.2` | `TBA` | Fixed `loot` not summoning through `command_from_data` |
 </details>
 
 
