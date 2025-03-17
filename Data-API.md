@@ -13,7 +13,7 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 <br></br>
 # Features
 
-### Custom Development Support
+### Developer Support
 
 <details>
 <summary> † Durability </summary>
