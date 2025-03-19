@@ -16,7 +16,7 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 <details>
 <summary> Custom Baby Support </summary>
 
-Babies are now data driven, you just need to make the [item_model](https://minecraft.wiki/w/Data_component_format#item_model) in accordance with the library's [custom entity](https://github.com/GenMode/Minecraft/wiki/Data-API#custom-development-support) format. After that just fill in the data in the provided data storage
+Baby models are data driven meaning it's possible to make your own. TO do so you need to make an [item_model](https://minecraft.wiki/w/Data_component_format#item_model) in accordance with the library's [custom entity](https://github.com/GenMode/Minecraft/wiki/Data-API#custom-development-support) format. After that just fill in the data in the nbt storage provided
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
