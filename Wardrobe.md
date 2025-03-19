@@ -12,7 +12,17 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 <br></br>
 <br></br>
 # Features
+### Developer Support
 
+<details>
+<summary> Custom Recipes </summary>
+
+| MC Version | DP Update | Name | Path | Description |
+| :-: | :-: | :-: | :- | :- |
+| `1.21.4+` | `v0.7.17+` | wardrobe:store | recipes[{`...`}] | List of recipe data used for the [jeweling](https://github.com/GenMode/Minecraft/wiki/Wardrobe#recipes)/[sewing](https://github.com/GenMode/Minecraft/wiki/Wardrobe#recipes) recipe system <br></br><br>Can use the following parameters:</br><br>`test`</br> |
+</details>
+
+<br></br>
 ### Entities
 
 <details>
