@@ -20,7 +20,7 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.21.4+` | `v0.7.17+` | better_babies:store | entities[{...}] | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`default: {#MODEL_PARAMETERS}`, `id: "..."`, `toggle: <true\|false>`, `type: "#MOBTYPE"`, `variants: [{#MODEL_PARAMETERS}] (optional)`</br> <br></br><br>Both "default" and "variants" use the following model parameters:</br><br>`context: "#EXECUTE_PARAMETERS"`, `merge: {...}`, `model: "#ITEM_MODEL"`</br> |
+| `1.21.4+` | `v0.7.17+` | better_babies:store | entities[{`...`}] | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`default: {#MODEL_PARAMETERS}`, `id: "..."`, `toggle: <true\|false>`, `type: "#MOBTYPE"`, `variants: [{#MODEL_PARAMETERS}] (optional)`</br> <br></br><br>Both "default" and "variants" use the following model parameters:</br><br>`context: "#EXECUTE_PARAMETERS"`, `merge: {...}`, `model: "#ITEM_MODEL"`</br> |
 </details>
 
 <br></br>
