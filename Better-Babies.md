@@ -12,6 +12,18 @@ I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Moj
 <br></br>
 <br></br>
 # Features
+### Developer Support
+<details>
+<summary> Custom Baby Support </summary>
+
+Babies are now data driven, you just need to make the [item_model](https://minecraft.wiki/w/Data_component_format#item_model) in accordance with the library's [custom entity](https://github.com/GenMode/Minecraft/wiki/Data-API#custom-development-support) format. After that just fill in the data in the provided data storage
+
+| MC Version | DP Update | Name | Path | Description |
+| :-: | :-: | :-: | :- | :- |
+| `1.21.4+` | `v0.7.17+` | better_babies:store | entities[{...}] | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`default: {#MODEL_PARAMETERS}`, `id: "..."`, `toggle: <true\|false>`, `type: "#MOBTYPE"`, `variants: [{#MODEL_PARAMETERS}] (optional)`</br> <br></br><br>Both "default" and "variants" use the following model parameters:</br><br>`context: "#EXECUTE_PARAMETERS"`, `merge: {...}`, `model: "#ITEM_MODEL"`</br> |
+</details>
+
+<br></br>
 ### Entities
 *List of modified babies*
 | Temperment | Mob |
