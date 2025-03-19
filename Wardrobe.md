@@ -16,6 +16,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 <details>
 <summary> Custom Recipes </summary>
+Recipe customization is available through the provided storage below
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
