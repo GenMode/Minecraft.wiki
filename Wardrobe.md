@@ -19,7 +19,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Now available 
 
 | MC Version | DP Update | Storage | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.21.4+` | `v0.7.17+` | wardrobe:store | recipes[{`...`}] | List of recipe data used for the [jeweling](https://github.com/GenMode/Minecraft/wiki/Wardrobe#recipes)/[sewing](https://github.com/GenMode/Minecraft/wiki/Wardrobe#recipes) recipe system <br></br><br>Can use the following parameters:</br><br>`test`</br> |
+| `1.21.4+` | `v0.7.17+` | wardrobe:store | recipes[{`...`}] | List of recipe data used for the [jeweling](https://github.com/GenMode/Minecraft/wiki/Wardrobe#recipes)/[sewing](https://github.com/GenMode/Minecraft/wiki/Wardrobe#recipes) recipe system <br></br><br>Can use the following parameters:</br><br>`cost: {id: "...", name: "..."} (optional)`, `display: {font: "...", hover: [#JSON_TEXT], score: ..., value: "#STRING"}`, `ingredients: [{..., Slot: #b}]`, `output: {components: {...}, count: ..., id: "..."}`, `predicate: "..." (optional)`, `type: "wardrobe:<jeweling\|sewing>"`</br> |
 </details>
 
 <br></br>
