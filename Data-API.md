@@ -468,8 +468,10 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`craftable_on`:[`"..."`]}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option for custom recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:smithing_table"` |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`craftable_on`:[`"..."`]}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option for custom recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:smithing_table"` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`craftable_on`: [`"..."`]}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option for custom recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:smithing_table"` |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`craftable_on`: [`"..."`]}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option for custom recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:smithing_table"` |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.2` | {"minecraft:custom_data": {`craftable_on`: [`"..."`]}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option for custom recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:loom"`, `"minecraft:smithing_table"` |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`craftable_on`: {blocks: ["..."]}}} | Used with [block entities](https://github.com/GenMode/Minecraft/wiki/Data-API#blocks) as an option for custom recipes. <br></br><br>Can use the following parameters:</br><br>`"minecraft:anvil"`, `"minecraft:enchanting_table"`, `"minecraft:fletching_table"`, `"minecraft:loom"`, `"minecraft:smithing_table"` |
 </details>
 
 <details>
