@@ -464,7 +464,7 @@ Notes:
 </details>
 
 <details>
-<summary> Place on Crafter </summary>
+<summary> Place on Crafting Station </summary>
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
