@@ -218,7 +218,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:`"..."`, `set`:`...`} |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:"`...`", `set`:`...`} |
 | `1.21+` | `VANILLA` | REMOVED | Made obsolete by `base` attributes being kept when respawning |
 </details>
 
@@ -260,7 +260,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:`"..."`, damage:`{...}`} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
+| `1.21.4+` | `v1.8.0+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:"`...`"`, damage:{`...`}} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
 </details>
 
 <details>
@@ -278,7 +278,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/drop_items | {type:`"<block\|entity>"`, target:`"..."`, nbt:`"..."`} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
+| `1.21.4+` | `v1.8.0+` | data_api:command/drop_items | {type:`"<block\|entity>"`, target:"`...`", nbt:"`...`"} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
 </details>
 
 <details>
@@ -286,7 +286,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/set_player_data | {nbt: `"..."`, value: `"..."`} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.4+` | `v1.8.0+` | data_api:command/set_player_data | {nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
 </details>
 
 <details>
@@ -401,8 +401,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"#ANY_VANILLA_ITEM"`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
 | `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.wiki/w/Saturation) when consumed |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{...}` |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:`"..."`}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:"`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:"`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`return_item`:{`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{using_converts_to:{...}}` |
 </details>
@@ -430,14 +430,14 @@ Notes:
 | `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:{`...`}}} | Copies from provided data to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
-| `1.16 to 1.20.2` | `v0.2` | {`summon`:`"..."`} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
+| `1.16 to 1.20.2` | `v0.2` | {`summon`:"`...`"} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`#TRIGGER`: {`...`}}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`</br> |
 | `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`#TRIGGER`: {`...`}}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
 | `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`#TRIGGER`: {`...`}}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
 | `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGER`: {`...`}}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
-| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{`trigger: "#TRIGGER"`, `...`}]}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>``"minecraft:consumed_item", "minecraft:using_item"``</br> <br></br><br>Can use the following parameters:</br><br>`convert_item:{...} (!consume)`, `delete:true (!consume)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: "`#TRIGGER`", `...`}]}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>``"minecraft:consumed_item", "minecraft:using_item"``</br> <br></br><br>Can use the following parameters:</br><br>`convert_item:{...} (!consume)`, `delete:true (!consume)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
