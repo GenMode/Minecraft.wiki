@@ -296,7 +296,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.2+` | `v1.7.0+` | data_api:command/raycast/`...` | {`cast:"..." (with_cast only)`, `command:"..."`, `entity:"..." (on_entity only)`, `distance:"#"`} | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at.  <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` |
+| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.2` | data_api:command/raycast/`...` | {`cast:"..." (with_cast only)`, `command:"..."`, `entity:"..." (on_entity only)`, `distance:"#"`} | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at.  <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` |
+| `1.21.4+` | `v1.8.3+` | data_api:command/raycast/`...` | {`command:"..."`, `context:"..." (with_context only)`, `entity:"..." (on_entity only)`, `distance:"#"`} | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at.  <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` |
 </details>
 
 <details> 
