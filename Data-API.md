@@ -442,7 +442,7 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_command_data`: {`...`}}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `checked: <true\|false>`, `cooldown:... (use)`, `disable_riding:true`, `max_uses:...`, `swap_id:...`</br>
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_command_data`: {`...`}}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `checked: <true\|false>`, `cooldown:... (use)`, `disable_riding:true`, `max_uses:...`, `use_type: "..."`, `swap_id:...`</br>
 
 </details>
 
