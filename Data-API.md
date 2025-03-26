@@ -424,7 +424,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 Notes:
 - *The hand of the last `attack|consume|use` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed (v1.8.3 and below)`, and `item.hand_used (v1.8.3+)`*
-- *The hand of the last `tick` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed (v1.8.2 and below)`, and `item.slot_used (v1.8.3+)`*
+- *The slot of the last `tick` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed (v1.8.2 and below)`, and `item.slot_used (v1.8.3+)`*
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
