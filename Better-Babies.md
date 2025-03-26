@@ -94,6 +94,7 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `1.21_v0.7.16` | `Dec-13rd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2`</br> <br></br><br>**PREDICATES:**</br><br>Added `trigger` predicate for petting action</br> |
 | `1.21_v0.7.17` | `Mar-12th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.1` • made `models` data driven |
 | `1.21_v0.7.18` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.2` |
+| `1.21_v0.7.19` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.3` |
 </details>
 
 
