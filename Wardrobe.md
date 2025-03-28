@@ -82,6 +82,16 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 </details>
 
 <details>
+<summary> Jeweling </summary>
+
+To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [Smithing Table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then sneak + right-click to select the desired output.
+
+| Result | Recipe | Cost | Biome | Dyeable |
+| :-: | :-: | :-: | :- | :- |
+| `TBA` |  |  |  |  |
+</details>
+
+<details>
 <summary> Sewing </summary>
 
 To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [Smithing Table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then sneak + right-click to select the desired output.
