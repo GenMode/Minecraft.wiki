@@ -82,7 +82,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.30` | `Feb-21st-2025` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.21_v0.2.31` | `Mar-3rd-2025` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
 | `1.20_v0.2.32` | `Mar-12th-2025` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.21_v0.3.0` | `Mar-28th-2025` | Updated resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.21_v0.3.0` | `Mar-28th-2025` | Added resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
 </details>
 
 
