@@ -47,7 +47,7 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `v0.7.0+` | /function gamerule:better_babies/baby_`<mob>` | Toggles a `baby mob`'s model | {set:`"<true\|false>"`} |
 </details>
 
-<details>
+<details open>
 <summary> Uninstall </summary>
 
 | Pack Update | Command |
