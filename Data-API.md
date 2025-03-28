@@ -619,7 +619,7 @@ Notes:
 | `v1.6.3+` | /function gamerule:data_api/`...` | Toggles setting <br></br><br>Can use the following parameters:</br><br>`block_entities`, `developer_mode`, `load_text`</br> | {`set`:`"<true\|false>"`} |
 </details>
 
-<details>
+<details open>
 <summary> Uninstall </summary>
 
 | Pack Version | Command |
