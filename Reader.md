@@ -31,9 +31,9 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 
 | MC Version | DP Update | Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
-| `1.20.2` | `v1.2.0 to v1.2.1` | data.BLOCK | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
-| `1.20.2+` | `v1.3.0+` | data.block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed when looked at |
+| `1.17 to 1.20.2` | `v0.2 to v0.4.1` | data.Block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed as a block when looked at |
+| `1.20.2` | `v1.2.0 to v1.2.1` | data.BLOCK | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed as a block when looked at |
+| `1.20.2+` | `v1.3.0+` | data.block | Allows an [entity](https://minecraft.wiki/w/Entity) to have its name displayed as a block when looked at |
 </details>
 
 
