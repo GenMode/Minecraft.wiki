@@ -76,7 +76,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 <details open>
 <summary> Crafting </summary>
 
-| Jeweling Hammer | Sewing Needle |
+| Jeweling Hammer [v1.1.0+] | Sewing Needle [v1.0.0+] |
 | :-: | :-: |
 | [![](https://i.imgur.com/vc6LC2d.png "Jeweling Hammer recipe [v1.1.0+]")](https://i.imgur.com/iTczMho.png) | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe [v1.0.0+]")](https://i.imgur.com/IE3M83m.png) |
 </details>
