@@ -113,9 +113,16 @@ To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrob
 # Settings & Commands
 
 <details>
+<summary> Options </summary>
+| Pack Version | Command | Description | Macro Arguments |
+| :-: | :- | :- | :-: |
+| `v1.0.0+` | function gamerule:wardrobe/`...` | Toggles settings <br></br><br>Uses the following parameters:</br><br>`cosmetics`, `jeweling`, `mob_drops`, `sewing`</br> | {`set`: "`<true\|false>`"} |
+</details>
+
+<details>
 <summary> Uninstall </summary>
 
-| Pack Update | Command |
+| Pack Version | Command |
 | :-: | :- |
 | `v0.0.0 to v0.1.20` | /function uninstall:villager_hats |
 | `v1.0.0+` | /function uninstall:wardrobe |
