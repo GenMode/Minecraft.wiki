@@ -77,7 +77,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 <summary> Crafting </summary>
 
 | Result | Recipe |
-| :- | :-: |
+| :-: | :-: |
 | Jeweling Hammer | [![](https://i.imgur.com/vc6LC2d.png "Jeweling Hammer recipe")](https://i.imgur.com/iTczMho.png) |
 | [![](https://i.imgur.com/WG2aPiD.png "Sewing Needle")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe")](https://i.imgur.com/IE3M83m.png) |
 </details>
@@ -87,14 +87,14 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 
 To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [Smithing Table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then sneak + right-click to select the desired output.
 
-| Result | Base | Additional Item | Cost | Biome | Dyeable |
-| :-: | :-: | :-: | :-: | :- | :- |
-| [![](https://i.imgur.com/HFASAiG.png "Flower Pin [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | Any | No |
-| [![](https://i.imgur.com/0GlPxlK.png "Flower Crown [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | Any | No |
-| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_desert](https://minecraft.wiki/w/Desert) | Yes |
-| [![](https://i.imgur.com/tp8wjsT.png "Savanna Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | [![](https://i.imgur.com/fPSa05G.png "#any_leaves [v1.1.0+]")](https://minecraft.wiki/w/Leaves) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_savanna](https://minecraft.wiki/w/Savanna) | Yes |
-| [![](https://i.imgur.com/YAxtpT6.png "Snow Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_snowy](https://minecraft.wiki/w/Snowy_Plains) | Yes |
-| [![](https://i.imgur.com/JMgEN4G.png "Swamp Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | [![](https://i.imgur.com/eITK72d.png "Lily Pad")](https://minecraft.wiki/w/Lily_Pad) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/swamp_hut](https://minecraft.wiki/w/Swamp) | Yes |
+| Result | Recipe | Cost | Biome | Dyeable |
+| :-: | :-: | :-: | :- | :- |
+| [![](https://i.imgur.com/HFASAiG.png "Flower Pin [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | Any | No |
+| [![](https://i.imgur.com/0GlPxlK.png "Flower Crown [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) + [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | Any | No |
+| [![](https://i.imgur.com/jpPtDgM.png "Desert Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_desert](https://minecraft.wiki/w/Desert) | Yes |
+| [![](https://i.imgur.com/tp8wjsT.png "Savanna Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) + [![](https://i.imgur.com/fPSa05G.png "#any_leaves [v1.1.0+]")](https://minecraft.wiki/w/Leaves) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_savanna](https://minecraft.wiki/w/Savanna) | Yes |
+| [![](https://i.imgur.com/YAxtpT6.png "Snow Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/village_snowy](https://minecraft.wiki/w/Snowy_Plains) | Yes |
+| [![](https://i.imgur.com/JMgEN4G.png "Swamp Hat [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/sD3dTTR.png "Leather Cap")](https://minecraft.wiki/w/Armor) + [![](https://i.imgur.com/eITK72d.png "Lily Pad")](https://minecraft.wiki/w/Lily_Pad) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | [#minecraft:has_structure/swamp_hut](https://minecraft.wiki/w/Swamp) | Yes |
 </details>
 
 
