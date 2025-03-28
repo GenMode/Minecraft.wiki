@@ -57,6 +57,8 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 
 <br></br>
 ### Items
+<details>
+<summary> List </summary>
 
 | | Items |
 | :- | :-: |
@@ -66,6 +68,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 | Feet | |
 | Hand | |
 | Other | [![](https://i.imgur.com/WG2aPiD.png "Sewing Needle")](https://i.imgur.com/15SaG4Y.png) |
+</details>
 
 <br></br>
 ### Recipes
