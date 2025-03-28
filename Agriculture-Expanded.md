@@ -152,7 +152,7 @@ Crafted in the [Agrarian's Workbench](https://github.com/GenMode/Minecraft/wiki/
 | `v1.0.0+` | /function gamerule:agriculture_expanded/force_biome {`set`:"<`vanilla\|none\|caves\|deserts`>"} | Sets all fishing loot to one loot table `(mainly for development purposes)` |
 </details>
 
-<details>
+<details open>
 <summary> Uninstall </summary>
 
 | Pack Update | Command |
