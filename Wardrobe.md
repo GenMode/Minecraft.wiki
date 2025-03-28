@@ -76,10 +76,10 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 <details>
 <summary> Crafting </summary>
 
-| | Recipe |
+| | Recipes |
 | :- | :-: |
 | Jeweling Hammer | [![](https://i.imgur.com/vc6LC2d.png "Jeweling Hammer recipe")](https://i.imgur.com/iTczMho.png) |
-| Sewing Needle | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe")](https://i.imgur.com/IE3M83m.png) |
+| [![](https://i.imgur.com/WG2aPiD.png "Sewing Needle")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe")](https://i.imgur.com/IE3M83m.png) |
 </details>
 
 <details>
