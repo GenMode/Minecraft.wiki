@@ -62,7 +62,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `v2.0.0+` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`format`, `mode`, `trigger`</br>  | {`...`} <br></br><br>Uses the following inputs:</br> <br>`set:"{#JSONTEXT}" (format)`,`set:"..." (format)`, `set:"<always\|item>" (trigger)`, `set:"<blocks\|blocks_and_entities\|entities>" (mode)`, `type:"<block\|entity>" (format)`</br> |
 </details>
 
-<details>
+<details open>
 <summary> Uninstall </summary>
 
 | Pack Version | Command |
