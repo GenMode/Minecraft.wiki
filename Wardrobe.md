@@ -89,7 +89,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 
 To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [smithing table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then `sneak`+`interact` to select the desired output.
 
-| Result | Recipe | Cost | Biome |
+| Output | Recipe | Cost | Biome |
 | :-: | :-: | :-: | :- |
 | `TBA` | | | |
 </details>
@@ -99,7 +99,7 @@ To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Wardr
 
 To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [smithing table (v1.0.0+)](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then `sneak`+`interact` to select the desired output.
 
-| Result | Recipe | Cost | Biome |
+| Output | Recipe | Cost | Biome |
 | :-: | :-: | :-: | :- |
 | [![](https://i.imgur.com/HFASAiG.png "Flower Pin [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | Any |
 | [![](https://i.imgur.com/0GlPxlK.png "Flower Crown [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) | [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) + [![](https://i.imgur.com/FvriZPa.png "#any_flower")](https://minecraft.fandom.com/wiki/Flower) | [![](https://i.imgur.com/inyhqMX.png "String")](https://minecraft.wiki/w/String) | Any |
