@@ -97,7 +97,7 @@ To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Wardr
 <details>
 <summary> Sewing </summary>
 
-To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [smithing table(v1.0.0+)](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then sneak + right-click to select the desired output.
+To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [smithing table (v1.0.0+)](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then sneak + right-click to select the desired output.
 
 | Result | Recipe | Cost | Biome |
 | :-: | :-: | :-: | :- |
