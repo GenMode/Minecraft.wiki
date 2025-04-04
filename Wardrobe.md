@@ -89,9 +89,9 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 
 To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Wardrobe#items) on top of a [smithing table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then `sneak`+`interact` to select the desired output.
 
-| Result | Recipe | Cost | Biome | Dyeable |
-| :-: | :-: | :-: | :- | :- |
-| `TBA` |  |  |  |  |
+| Result | Recipe | Cost | Biome |
+| :-: | :-: | :-: | :- |
+| `TBA` | | | |
 </details>
 
 <details>
