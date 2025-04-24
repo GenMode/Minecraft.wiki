@@ -269,7 +269,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:"`...`"`, damage:{`...`}} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
+| `1.21.4+` | `v1.8.0+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:"`...`", damage:{`...`}} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
 </details>
 
 <details>
