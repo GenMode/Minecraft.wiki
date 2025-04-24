@@ -117,11 +117,11 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.8.0+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
-- In `v1.8.5+` data is now stored in `{"minecraft:custom_data": {model: {...}}}` and utilize `<true\|false>` booleans for flags and `"minecraft:custom_model_data": {flags: [...]}` is used to specify death animation frames
+- In `v1.8.5+` data is now stored in `{"minecraft:custom_data": {model: {...}}}` and `"minecraft:custom_model_data": {flags: [...]}` is used to specify death animation frames
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {`model`: {`...`: `<true\|false>}}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`  |
+| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {`model`: {`...`: `<true\|false>`}}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`  |
 
 <br></br>
 
