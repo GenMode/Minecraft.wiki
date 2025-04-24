@@ -119,9 +119,9 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 - In `v1.8.0+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
 - In `v1.8.5+` data is now stored in `{"minecraft:custom_data": {model: {...}}}` and `"minecraft:custom_model_data": {flags: [...]}` is used to specify death animation frames
 
-| MC Version | DP Update | NBT Tag | Description |
+| MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
-| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {`model`: {`...`: `<true\|false>`}}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`  |
+| `1.21.5+` | `v1.8.5+` | {`model`: {`...`: `<true\|false>`}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`  |
 
 <br></br>
 
@@ -449,9 +449,9 @@ Notes:
 | `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGER`: {`...`}}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
 | `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: "`#TRIGGER`", `...`}]}} | Runs commands when triggered <br></br><br>Uses the following triggers:</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consumed_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`convert_item:{...} (!consume)`, `delete:true (!consume)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `loot:"..."`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
 
-| MC Version | DP Update | NBT Tag | Description |
+| MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
-| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_command_data`: {`...`}}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `checked: <true\|false>`, `cooldown:... (use)`, `disable_riding:true`, `max_uses:...`, `use_type: "..."`, `swap_id:...`</br>
+| `1.21.4+` | `v1.8.3+` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `checked: <true\|false>`, `cooldown:... (use)`, `disable_riding:true`, `max_uses:...`, `use_type: "..."`, `swap_id:...`</br>
 
 </details>
 
