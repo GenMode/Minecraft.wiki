@@ -121,7 +121,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {`model`: {`...`}}} | Provides the following data:<br>`crouching: true`, `dead: true`, `hurt: true`, `moving: true`, `on_ground: true`, `sitting: true`, `sleeping: true`  |
+| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {`model`: {`...`: `<true\|false>}}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`  |
 
 <br></br>
 
