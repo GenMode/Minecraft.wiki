@@ -279,7 +279,8 @@ Notes:
 | :-: | :-: | :- | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
-| `1.21+` | `v1.6.0+` | data_api:command/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/drop_item | {pickup_delay:"`<true\|false>`", slot:"`...`", target:"`...`", type: "`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot |
 </details>
 
 <details>
