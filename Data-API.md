@@ -519,12 +519,13 @@ Notes:
 ### Objectives
 
 <details>
-<summary> Match Brightness </summary>
+<summary> † Match Brightness </summary>
 
 | MC Version | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
 | `1.20 to 1.20.2` | `v0.2` | dev.DsplLight | Set [display entity](https://minecraft.wiki/w/Display)'s brightness level based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
-| `1.20.2+` | `v1.3.0` | match.Brightness | Set [display entity](https://minecraft.wiki/w/Display)'s brightness level based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.20.2 to 1.21.4` | `v1.3.0 to v1.8.4` | match.Brightness | Set [display entity](https://minecraft.wiki/w/Display)'s brightness level based on surroundings instead of location. <br>Set to `-1` to initialize</br> |
+| `1.21.5+` | `REDUNDANT` | REMOVED | Not useful enough to keep |
 </details>
 
 <details>
