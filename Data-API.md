@@ -541,12 +541,13 @@ Notes:
 ### Predicates
 
 <details>
-<summary> Attributes </summary>
+<summary> † Attributes </summary>
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.wiki/w/Attribute) |
-| `1.20.2+` | `v1.3.0+` | data_api:attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.wiki/w/Attribute) |
+| `1.20.2 to 1.21.4` | `v1.3.0 to v1.8.4` | data_api:attributes/`...` | Checks if entity has a specified [attribute](https://minecraft.wiki/w/Attribute) |
+| `1.21.5+` | `REDUNDANT` | REMOVED | Not useful enough to keep |
 </details>
 
 <details>
