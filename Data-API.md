@@ -116,11 +116,18 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 Uses an invisible entity as a `base mob` and another entity to `display` a [model](https://minecraft.wiki/w/Model) with `custom_model_data`
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
-- In `v1.3.0+` the display mob ([item_display](https://minecraft.wiki/w/Display)) is no longer teleported to the base mob, it's now riding it instead
-- In `v1.7.0+` a more userfriendly system has been made. The old system has not been removed though as both options have their strengths.
 - In `v1.8.0+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
+- In `v1.8.5+` data is now stored in `{"minecraft:custom_data": {model: {...}}}` and utilize `<true\|false>` booleans for flags and `"minecraft:custom_model_data": {flags: [...]}` is used to specify death animation frames
+
+| MC Version | DP Update | NBT Tag | Description |
+| :-: | :-: | :- | :- |
+| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {model: {`...`}}} | Provides the following data:<br>`crouching: true`, `dead: true`, `hurt: true`, `moving: true`, `on_ground: true`, `sitting: true`, `sleeping: true`  |
 
 <br></br>
+
+<details>
+<summary> Legacy </summary>
+
 **Animations:**
 
 Due to the new `item_model` component, this system has been reworked to be simpler. Now all you need is the models specified by name under `custom_entity_data.animations[...]` and they'll switch to `custom_model_data` overrides automatically
@@ -140,7 +147,7 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 *List of model animation names and their corresponding custom model IDs*
 
 <details>
-<summary> Advanced/Legacy </summary>
+<summary> Advanced </summary>
 
 | MC Version | DP Update | NBT Tag | Description | Display Entity |
 | :-: | :-: | :-: | :- | :-: |
@@ -148,6 +155,7 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item:{tag:{data:{`CustomEntityData`:{animations:[{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {item:{components:{"minecraft:custom_data":{`custom_entity_data`:{animations:[{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
 | `1.21+` | `v1.6.0+` | {item:{components:{"minecraft:custom_data":{`custom_entity_data`:{animations:[{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"flying"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
+</details>
 </details>
 
 **NBT Tags:**
@@ -157,7 +165,8 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 | `1.20.2+` | `v1.3.0` | {data:{`CustomEntityData`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `CustomBucketData:{...}` |
 | `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data:{`CustomEntityData`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `CustomBucketData:{...}`, `track_color:true` |
 | `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `custom_bucket_data:{...}`, `track_color:true` |
-| `1.21.2` | `v1.7.0+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[...]`, `bucket:{...}`, `track_color:true` |
+| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.4` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[...]`, `bucket:{...}`, `track_color:true` |
+| `1.21.5` | `v1.8.5+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track_color:true` |
 </details>
 
 <details>
