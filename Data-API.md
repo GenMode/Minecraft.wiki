@@ -463,7 +463,7 @@ Notes:
 | :-: | :-: | :- | :- |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`compost`:`...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.4` | {"minecraft:custom_data":{`compost`:`...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
-| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_data":{`compost`:{`...`}}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`value: <1-100>` |
+| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_data":{`compostable`:{`...`}}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`value: <1-100>` |
 </details>
 
 <details>
