@@ -121,7 +121,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 
 | MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
-| `1.21.5+` | `v1.8.5+` | {`model`: {`...`: `<true\|false>`}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`angry`, `crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`, `has_owner`  |
+| `1.21.5+` | `v1.8.5+` | {`model`: {`...`: `<true\|false>`}} | Sets flags based on `vehicle` data for `item_models` to detect <br>Provides the following data:</br><br>`angry`, `crouching`, `dead`, `hurt`, `moving`, `on_ground`, `sitting`, `sleeping`  |
 
 <br></br>
 
