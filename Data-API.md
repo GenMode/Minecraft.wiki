@@ -92,16 +92,16 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 **Functions: (run as/at Marker)**
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :-: | :- | :-: |
-| `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items  | |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
-| `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/gui/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
-| `1.21+` | `v1.6.0` | data_api:container/commands/drop_items | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
-| `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/remove/page_# | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
-| `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
-| `1.21+` | `v1.6.0+` | data_api:container/commands/remove_page | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
+| `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/`drop_items` | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items  | |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/`drop_items` | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
+| `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/gui/commands/`drop_items` | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/`drop_items` | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
+| `1.21+` | `v1.6.0` | data_api:container/commands/`drop_items` | Clears all [gui](https://minecraft.wiki/w/Inventory) pages and drops stored items | |
+| `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/`remove`/page_# | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
+| `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
+| `1.21+` | `v1.6.0+` | data_api:container/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/set_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`to_convert_nbt/page_#`, `as_home/page_#`, `to_keep_items/page_#`, `to_return_items/page_#`, `as_storage/page_#`  | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items` | {page:`1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {page:`1..`} |
@@ -227,7 +227,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/attribute | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:"`...`", `set`:`...`} |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/`attribute` | Sets an [attribute](https://minecraft.wiki/w/Attribute) that persists after death | {`name`:"`...`", `set`:`...`} |
 | `1.21+` | `VANILLA` | REMOVED | Made obsolete by `base` attributes being kept when respawning |
 </details>
 
@@ -236,9 +236,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
-| `1.21` | `v1.6.0 to 1.6.2` | data_api:command/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
-| `1.21.1+` | `v1.6.3+` | data_api:command/calculate | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br>, <br></br><br>{args:{`restricted_output:true`}}</br> |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/`calculate` | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
+| `1.21` | `v1.6.0 to 1.6.2` | data_api:command/`calculate` | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br> |
+| `1.21.1+` | `v1.6.3+` | data_api:command/`calculate` | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer #`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min:#, max:#}` | {args:{`input`:`...`}}, <br></br><br>{args:{`input2`:`...`}}</br>, <br></br><br>{args:{`operation`:`<add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`}}</br>, <br></br><br>{args:{`output`:`...`}}</br>, <br></br><br>{args:{`restricted_output:true`}}</br> |
 </details>
 
 <details>
@@ -259,8 +259,8 @@ Notes:
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/feedback_null | Disable feedback text from a [function](https://minecraft.wiki/w/Function) (must be included in the code) |
-| `1.20.2` | `v1.3.0 to v1.3.1` | data_api:run/commands/feedback_null | Disable feedback text from a [function](https://minecraft.wiki/w/Function) (must be included in the code) |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/`feedback_null` | Disable feedback text from a [function](https://minecraft.wiki/w/Function) (must be included in the code) |
+| `1.20.2` | `v1.3.0 to v1.3.1` | data_api:run/commands/`feedback_null` | Disable feedback text from a [function](https://minecraft.wiki/w/Function) (must be included in the code) |
 | `1.20.3+` | `BROKEN` | REMOVED | Feedback text now runs before `function` instead of after |
 </details>
 
@@ -269,7 +269,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/damage_item | {type:`"<block\|entity>"`, target:"`...`", damage:{`...`}} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | {type:`"<block\|entity>"`, target:"`...`", damage:{`...`}} | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>Can use the following parameters under "damage":</br><br>`{break: <\|true\|false\|force>}`, `{max_damage: #}`, `{value: #}` |
 </details>
 
 <details>
@@ -278,9 +278,9 @@ Notes:
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
-| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/drop_item | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
-| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/drop_item | {pickup_delay:"`<true\|false>`", slot:"`...`", target:"`...`", type: "`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/`drop_item` | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | {slot:"`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | {pickup_delay:"`<true\|false>`", slot:"`...`", target:"`...`", type: "`...`"} | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot |
 </details>
 
 <details>
@@ -288,7 +288,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/drop_items | {type:`"<block\|entity>"`, target:"`...`", nbt:"`...`"} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | {type:`"<block\|entity>"`, target:"`...`", nbt:"`...`"} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
 </details>
 
 <details>
@@ -296,8 +296,8 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/set_player_data | {nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
-| `1.21.5+` | `v1.8.5+` | data_api:command/modify_player_data | {action: "`...`", nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | {nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.5+` | `v1.8.5+` | data_api:command/`modify_player_data` | {action: "`...`", nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> |
 </details>
 
 <details>
@@ -318,9 +318,9 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/remove/`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/commands/remove_`...` | Removes 1 from an [item](https://minecraft.wiki/w/Item) entity's `count` or kills entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) <br></br><br>Can use the following parameters:</br><br>`entity`, `item` |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
-| `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:command/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
-| `1.21.4+` | `v1.8.0+` | data_api:entity/remove | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:command/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+| `1.21.4+` | `v1.8.0+` | data_api:entity/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
 <details>
@@ -328,7 +328,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/tag_thrower | Tags an [item](https://minecraft.wiki/w/Item)'s thrower with `dev.TempThrower` to be targeted. Must be removed when finished (run as item entity)  |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:run/commands/`tag_thrower` | Tags an [item](https://minecraft.wiki/w/Item)'s thrower with `dev.TempThrower` to be targeted. Must be removed when finished (run as item entity)  |
 | `1.20.2+` | `VANILLA` | REMOVED | Made obsolete by `macros` |
 </details>
 
