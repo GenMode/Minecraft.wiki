@@ -251,7 +251,8 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Arguments |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item & on_container exclusive)`, `target:"..." (on_item & on_container exclusive)`, `type:"<block\|entity> (on_item & on_container exclusive)"`} |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item & on_container exclusive)`, `target:"..." (on_item & on_container exclusive)`, `type:"<block\|entity> (on_item & on_container exclusive)"`} |
+| `1.21.5+` | `v1.8.5+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `context:"<execute context>" (while exclusive)`, `slot:"..."(on_item & on_container exclusive)`, `target:"..." (on_item & on_container exclusive)`, `type:"<block\|entity> (on_item & on_container exclusive)"`} |
 </details>
 
 <details>
