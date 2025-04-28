@@ -680,6 +680,8 @@ Notes:
 | `1.21_v1.8.1` | `Feb-26th-2025` | Fixed `bugs` relating to `NBT tags` |
 | `1.21_v1.8.2` | `Mar-19th-2025` | Fixed bug where `loot` won't summon through `command_from_data` |
 | `1.21_v1.8.3` | `Apr-13th-2025` | **BUGS:**<br>Fixed `book` tag not playing sound when added to `chiseled_bookshelf` • fixed `crafting_station` `displays` disappearing • fixed `crafting_station` `interactions` disappearing when next to eachother • fixed `crafting_station` being unable to be `interacted` with</br> <br></br><br>**ENTITIES:**</br><br>Updated `block_entities`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `raycast`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `craftable_on` • updated `item_commands`: added `[equip, player_hurt]`, merged `[attack, consume, drop, tick, use]`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `item.hand_used` • updated `item.slot_used`</br> |
+| `1.21_v1.8.4` | `TBA` | Fixed `item_command` triggers: [`"data_api:dropped_item"`, `"minecraft:tick"`] • fixed function `command/apply_damage` ignoring `"minecraft:max_damage"` component • fixed function `command/calculate` mode operation |
+| `1.21_v1.8.5` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**BUGS:**</br><br>Fixed `composter` not being able to be interacted with</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `modify_player_data` • updated `run_command/...`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_mobs`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `compostable`</br> <br></br><br>**OBJECTIVES:**</br><br>Removed `match.Brightness`</br> <br></br><br>**PREDICATES:**</br><br>Removed `attributes/...`</br> <br></br><br>**STORAGES:**</br><br>Updated `data_api:store` entities</br> |
 </details>
 
 
