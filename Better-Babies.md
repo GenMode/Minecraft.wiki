@@ -97,6 +97,7 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `1.21_v0.7.18` | `Apr-5th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.2` |
 | `1.21_v0.7.19` | `May-3rd-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.3` |
 | `1.21_v0.7.20` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.4` |
+| `1.21_v0.7.21` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.5`</br> <br></br><br>**BUGS:**</br><br>Fixed `baby_mob` turning animations</br> <br></br><br>**DEVELOPER SUPPORT:**</br><br>Updated `custom_baby` data</br> <br></br><br>**ENTITIES:**</br><br>Updated `baby_cow` • updated `baby_pig` • updated `baby_sheep`</br> |
 </details>
 
 
