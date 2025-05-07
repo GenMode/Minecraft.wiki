@@ -203,6 +203,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.4.2` | `Dec-29th-2024` | Updated to Minecraft `1.21.3` • fixed `Blast Furnace` recipes for `raw ore block` smelting |
 | `1.21_v1.4.3` | `Jan-4th-2025` | **MISC:**<br>Updated to Minecraft `1.21.4`</br> <br></br><br>**RECIPES:**</br><br>Added `Pale Oak Chest Boat` to material_consistency • added `Pale Oak Planks` to slabs_to_blocks • added `Pale Oak Sapling` to material_reverting • added `Pale Oak Slab` to stairs_to_slabs • added `Resin Bricks` to slabs_to_blocks • added `Resin Brick Slab` to stairs_to_slabs • added `Resin Brick Slab` to more_stonecutting</br><br>Removed `tool` material_variations</br> <br></br><br>**TAGS:**</br><br>Added `Pale Moss Block` to moss_crafting_materials</br> |
 | `1.21_v1.4.4` | `Feb-28th-2025` | Fixed bug with `wooden and stone tool` recipes |
+| `1.21_v1.4.5` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**BLOCKS:**</br><br>`Bookshelves` now drop when mined with an axe • chiseled_bookshelves now drop when mined with an axe</br> <br></br><br>**RECIPES:**</br><br>Added 1.21.6 `lead` backport</br><br>Updated `gravel` from stonecutting</br> <br></br><br>**TAGS:**</br><br>Updated `stone_crafting_materials`</br> |
 </details>
 
 
