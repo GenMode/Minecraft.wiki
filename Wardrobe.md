@@ -91,7 +91,7 @@ To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Wardr
 
 | Output | Recipe | Cost | Details |
 | :-: | :-: | :-: | :- |
-| [![](https://i.imgur.com/r0SfymX.png "Glasses (dyeable)")](https://i.imgur.com/Ejnwn3H.png) | [![](https://i.imgur.com/2AybPWA.png "#any_glass_pane")](https://minecraft.wiki/w/Glass_Pane) + [![](https://i.imgur.com/2AybPWA.png "#any_glass_pane")](https://minecraft.wiki/w/Glass_Pane) | | |
+| [![](https://i.imgur.com/r0SfymX.png "Glasses [v1.1.0+]")](https://i.imgur.com/Ejnwn3H.png) | [![](https://i.imgur.com/2AybPWA.png "#any_glass_pane")](https://minecraft.wiki/w/Glass_Pane) + [![](https://i.imgur.com/2AybPWA.png "#any_glass_pane")](https://minecraft.wiki/w/Glass_Pane) | | |
 </details>
 
 <details>
