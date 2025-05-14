@@ -40,7 +40,7 @@ This is probably compatible with most projects, but it's not perfect. All incomp
 <br></br>
 ### Gameplay
 
-<details>
+<details open>
 <summary> Block and Entity Displaying </summary>
 
 If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://minecraft.wiki/w/Entity) it will display the name of it on your screen
