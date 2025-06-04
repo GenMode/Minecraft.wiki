@@ -181,9 +181,17 @@ To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrob
 <br></br>
 # Gallery
 
+| Promotional Images |
+| :-: |
+| [![](https://i.imgur.com/vBfZ0fJ.png "Flower Pin showcase")](https://i.imgur.com/vBfZ0fJ.png) |
+
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/VPSVetQ.png "A chest filled with hats")](https://i.imgur.com/pJ8l8pv.png) [![](https://i.imgur.com/U6YyqPB.png "Librarian hat in inventory")](https://i.imgur.com/uoB4jG2.png) [![](https://i.imgur.com/nmCOYnU.png "Villager trading a Fisherman's Hat")](https://i.imgur.com/EYgVyC1.png) [![](https://i.imgur.com/d8TQH3G.png "Wearing a Farmer's Hat")](https://i.imgur.com/Yar1nuW.png) [![](https://i.imgur.com/3Pybboh.png "A snow hat on an armor stand")](https://i.imgur.com/O9KEioF.png) |
+| [![](https://i.imgur.com/IGFTPK7.png "Villager Profession Hats")](https://i.imgur.com/cVT0D8a.png) [![](https://i.imgur.com/LYSMUj4.png "Flower Pins")](https://i.imgur.com/LYSMUj4.png) |
+
+| | Legacy |
+| :-: | :-: |
+| Villager Hats | [![](https://i.imgur.com/VPSVetQ.png "A chest filled with hats")](https://i.imgur.com/pJ8l8pv.png) [![](https://i.imgur.com/U6YyqPB.png "Librarian hat in inventory")](https://i.imgur.com/uoB4jG2.png) [![](https://i.imgur.com/nmCOYnU.png "Villager trading a Fisherman's Hat")](https://i.imgur.com/EYgVyC1.png) [![](https://i.imgur.com/d8TQH3G.png "Wearing a Farmer's Hat")](https://i.imgur.com/Yar1nuW.png) [![](https://i.imgur.com/3Pybboh.png "A snow hat on an armor stand")](https://i.imgur.com/O9KEioF.png) [![](https://i.imgur.com/E5vTOeY.png "Metal decorated hats")](https://i.imgur.com/zLEfCLH.png) |
 
 
 
