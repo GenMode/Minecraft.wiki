@@ -191,7 +191,7 @@ To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrob
 
 | Screenshots |
 | :-: |
-| [![](https://i.imgur.com/IGFTPK7.png "Villager profession hats")](https://i.imgur.com/cVT0D8a.png) [![](https://i.imgur.com/LYSMUj4.png "Flower Pins")](https://i.imgur.com/LYSMUj4.png) [![](https://i.imgur.com/E5vTOeY.png "Metal decorated hats")](https://i.imgur.com/zLEfCLH.png) |
+| [![](https://i.imgur.com/IGFTPK7.png "Villager profession hats")](https://i.imgur.com/cVT0D8a.png) [![](https://i.imgur.com/LYSMUj4.png "Flower Pins")](https://i.imgur.com/LYSMUj4.png) [![](https://i.imgur.com/E5vTOeY.png "Metal decorated hats")](https://i.imgur.com/zLEfCLH.png) [![](https://i.imgur.com/ItfDkTD.png "Crowns made of varying materials")](https://i.imgur.com/AYxqpjJ.png) |
 
 
 
