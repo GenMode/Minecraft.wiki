@@ -125,7 +125,8 @@ To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrob
 
 | Pack Version | Command | Description | Macro Arguments |
 | :-: | :- | :- | :-: |
-| `v1.0.0+` | function gamerule:wardrobe/`...` | Toggles settings <br></br><br>Uses the following parameters:</br><br>`cosmetics`, `jeweling`, `mob_drops`, `sewing`</br> | {`set`: "`<true\|false>`"} |
+| `v1.0.0 to v1.2.0` | function gamerule:wardrobe/`...` | Toggles settings <br></br><br>Uses the following parameters:</br><br>`cosmetics`, `jeweling`, `mob_drops`, `sewing`</br> | {`set`: "`<true\|false>`"} |
+| `v1.3.0+` | function gamerule:wardrobe/`...` | Toggles settings <br></br><br>Uses the following parameters:</br><br>`cosmetics`, `fancy_mobs`, `jeweling`, `mob_drops`, `sewing`</br> | {`set`: "`<true\|false>`"} |
 </details>
 
 <details open>
