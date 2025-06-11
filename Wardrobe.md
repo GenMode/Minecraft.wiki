@@ -190,7 +190,7 @@ To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Wardrob
 
 | Promotional Images |
 | :-: |
-| [![](https://i.imgur.com/vBfZ0fJ.png "Flower pin showcase")](https://i.imgur.com/vBfZ0fJ.png) |
+| [![](https://i.imgur.com/vBfZ0fJ.png "Flower pin showcase")](https://i.imgur.com/vBfZ0fJ.png) [![](https://i.imgur.com/EaC9q1W.png "A black sombrero")](https://i.imgur.com/gIRprpk.png) |
 
 | Screenshots |
 | :-: |
