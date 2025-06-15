@@ -16,7 +16,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 
 | Datapacks |
 | :-: |
-| [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded [WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/UXD2smM.png "Inventory Blocks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) [![](https://i.imgur.com/e0tO55I.png "Recipes Plus")](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) [![](https://i.imgur.com/bSQFOMe.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) [![](https://i.imgur.com/ptQM92D.png "Wardrobe")](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded [WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/UXD2smM.png "Inventory Blocks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) [![](https://i.imgur.com/e0tO55I.png "Recipes Plus")](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) [![](https://i.imgur.com/bSQFOMe.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) [![](https://i.imgur.com/ptQM92D.png "Vesture")](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 
 
 
@@ -58,11 +58,11 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.19_v2.6` | `Apr-4th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20_v2.7` | `Jun-19th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20_v0.2.8` | `Dec-6th-2023` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20_v0.2.9` | `Jan-27th-2024` | Added textures for [Gen's Villager Hats](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.20_v0.2.9` | `Jan-27th-2024` | Added textures for [Gen's Villager Hats](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.20_v0.2.10` | `May-11th-2024` | Updated textures for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20_v0.2.11` | `May-15th-2024` | Updated textures for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.20_v0.2.11` | `May-15th-2024` | Updated textures for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.20_v0.2.12` | `May-26th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20_v0.2.13` | `May-27th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.20_v0.2.13` | `May-27th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.20_v0.2.14` | `Jun-19th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.20_v0.2.15` | `Jun-25th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20_v0.2.16` | `Jul-27th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
@@ -74,16 +74,16 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.2.22` | `Oct-11th-2024` | Updated resources for [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
 | `1.21_v0.2.23` | `Nov-8th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.20_v0.2.24` | `Nov-15th-2024` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.20_v0.2.25` | `Nov-20th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.20_v0.2.25` | `Nov-20th-2024` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.21_v0.2.26` | `Nov-27th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.27` | `Nov-29th-2024` | Updated resources for [Recipes Plus](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) |
 | `1.21_v0.2.28` | `Dec-11th-2024` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 | `1.21_v0.2.29` | `Dec-18th-2024` | Updated resources for [Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
 | `1.21_v0.2.30` | `Feb-21st-2025` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
-| `1.21_v0.2.31` | `Mar-3rd-2025` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.21_v0.2.31` | `Mar-3rd-2025` | Updated resources for [Villager Hats](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.20_v0.2.32` | `Mar-12th-2025` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
-| `1.21_v0.3.0` | `Mar-28th-2025` | Added resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
-| `1.21_v0.3.1` | `May-11th-2025` | Added resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Wardrobe) |
+| `1.21_v0.3.0` | `Mar-28th-2025` | Added resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Vesture) |
+| `1.21_v0.3.1` | `May-11th-2025` | Added resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.20_v0.3.2` | `May-24th-2025` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 </details>
 
