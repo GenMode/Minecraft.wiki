@@ -7,6 +7,15 @@
 
 I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Mojang](https://minecraft.wiki/w/Mojang_Studios) hasn't done it yet and needs to.
 
+<details>
+<summary> Special Thanks </summary>
+
+| Bug Reporting | Bug Testing |
+| :-: | :-: |
+| [![](https://i.imgur.com/DVEgLQz.jpg "Mofabet (github)")](https://github.com/Mofabet) | [![](https://i.imgur.com/uufKzgj.png "Sgordon4 (github)")](https://github.com/Sgordon4) |
+</details>
+<br>
+
 
 
 <br></br>
