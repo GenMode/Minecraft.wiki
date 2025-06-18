@@ -38,6 +38,16 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 </details>
 
 <details>
+<summary> Fancy Mobs </summary>
+
+From update `v1.3.0` and onward mobs will have a `1%` chance to spawn with randomly pooled clothing
+
+| Mob Pool | [![](https://i.imgur.com/POgBPgD.png "Drowned")](https://www.minecraft.wiki/w/Drowned) [![](https://i.imgur.com/7lH7tXt.png "Husk")](https://www.minecraft.wiki/w/Husk) [![](https://i.imgur.com/8b6IHbr.png "Skeleton")](https://www.minecraft.wiki/w/Skeleton) [![](https://i.imgur.com/SuhGpnU.png "Stray")](https://www.minecraft.wiki/w/Stray) [![](https://i.imgur.com/HZLQuKG.png "Zombie")](https://www.minecraft.wiki/w/Zombie) | [![](https://i.imgur.com/aVVXyuE.png "Piglin")](https://www.minecraft.wiki/w/Piglin) [![](https://i.imgur.com/DcWpLdo.png "Piglin Brute")](https://www.minecraft.wiki/w/Piglin_Brute) [![](https://i.imgur.com/2aUzoCl.png "Zombified Piglin")](https://www.minecraft.wiki/w/Zombified_Piglin) |
+| :- | :-: | :-: |
+| Clothing Pool | | |
+</details>
+
+<details>
 <summary> Villager Trades </summary>
 
 | Item Set | Cost | Profession/Type | Level |
