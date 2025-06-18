@@ -69,6 +69,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.6.5` | `Mar-22nd-2025` | Updated to Minecraft `1.21.3` |
 | `1.21_v1.7.0` | `Mar-26th-2025` | **MISC:**<br>Updated to Minecraft `1.21.4`</br> <br></br><br>**RECIPES:**</br><br>Added `Block of Resin` • added `Pale Oak Boat` • added `Pale Oak Log` • added `Pale Oak Planks`</br><br>Updated `Chest` • updated `Iron Nugget` • updated `Oak Planks`</br> |
 | `1.21_v1.7.1` | `Jun-7th-2025` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**RECIPES:**</br><br>Updated `Leather` • updated `Iron Ingot`</br> |
+| `1.21_v1.7.2` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**RECIPES:**</br><br>Updated `Ghast Tear`, `Glass`, `Leather`, `Soul Sand`, and `Wool` salvaging |
 </details>
 
 
