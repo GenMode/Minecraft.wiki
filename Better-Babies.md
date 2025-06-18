@@ -85,28 +85,28 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `1.20_v0.6` | `Jun-19th-2023` | Now requires [Dev Resources](https://github.com/GenMode/Minecraft/wiki/Data-API), added baby [Wolf](https://minecraft.wiki/w/Wolf), added petting |
 | `1.20_v0.6.1` | `Dec-6th-2023` | Misc `bug` fixes  |
 | `1.20_v0.6.2` | `Jan-1st-2024` | Fixed `bug` where adult [bees](https://minecraft.wiki/w/Bee) sometimes won't fly |
-| `1.20_v0.7.0` | `May-11th-2024` | **MISC:**<br> • made compatible with latest version of `Data API` • minor compatibility `bug` fixes • transfered `assets`</br> <br>**ENTITIES:**</br><br> • added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br>**TAGS:**</br><br> • added the following to the `gen_baby:pets` tag: [cat, parrot] |
+| `1.20_v0.7.0` | `May-11th-2024` | **MISC:**<br>Made compatible with latest version of `Data API` • minor compatibility `bug` fixes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added `baby fox`</br><br>Updated `baby bee` (added angry state)</br> <br></br><br>**TAGS:**</br><br>Added the following to the `gen_baby:pets` tag: [cat, parrot] |
 | `1.20_v0.7.1` | `May-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.0` |
 | `1.20_v0.7.2` | `May-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.4.1` |
-| `1.20_v0.7.3` | `Jun-19th-2024` | **MISC:**<br> • made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` • fixed bug where `wolves` stop moving when begging</br> <br>**ENTITIES:**</br><br> • updated [Wolf](https://minecraft.wiki/w/Wolf) variants</br> |
+| `1.20_v0.7.3` | `Jun-19th-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.0` • fixed bug where `wolves` stop moving when begging</br> <br></br><br>**ENTITIES:**</br><br>Updated [Wolf](https://minecraft.wiki/w/Wolf) variants</br> |
 | `1.20_v0.7.4` | `Jun-21st-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.1` |
 | `1.20_v0.7.5` | `Jun-26th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.2` |
 | `1.20_v0.7.6` | `Jun-29th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.3` |
 | `1.20_v0.7.7` | `Jul-2nd-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.4` |
 | `1.20_v0.7.8` | `Jul-5th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.5` |
 | `1.20_v0.7.9` | `Jul-9th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.5.6` |
-| `1.21_v0.7.10` | `Jul-27-2024` | **MISC:**<br> • made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0`</br> <br>**COMPATABILITY:**</br><br> • added compatability with `Jade`</br> <br>**ENTITY:**</br><br> • updated `baby_chicken`</br> |
-| `1.21_v0.7.11` | `Aug-2nd-2024` | **MISC:**<br> • made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1`</br> <br>**ENTITIES:**</br><br> • updated `baby_wolf` model</br> |
+| `1.21_v0.7.10` | `Jul-27-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.0`</br> <br></br><br>**COMPATABILITY:**</br><br>Added compatability with `Jade`</br> <br></br><br>**ENTITY:**</br><br>Updated `baby_chicken`</br> |
+| `1.21_v0.7.11` | `Aug-2nd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.1`</br> <br></br><br>**ENTITIES:**</br><br>Updated `baby_wolf` model</br> |
 | `1.21_v0.7.12` | `Aug-10th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.2` |
 | `1.21_v0.7.13` | `Aug-17th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
 | `1.21_v0.7.14` | `Nov-15th-2024` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.1` |
 | `1.21_v0.7.15` | `Dec-9th-2024` | Fixed `pack` advancement not displaying properly |
-| `1.21_v0.7.16` | `Dec-13rd-2024` | **MISC:**<br> • made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2`</br> <br>**PREDICATES:**</br><br> • added `trigger` predicate for petting action</br> |
+| `1.21_v0.7.16` | `Dec-13rd-2024` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.2`</br> <br></br><br>**PREDICATES:**</br><br>Added `trigger` predicate for petting action</br> |
 | `1.21_v0.7.17` | `Mar-12th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.1` • made `models` data driven |
 | `1.21_v0.7.18` | `Apr-5th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.2` |
 | `1.21_v0.7.19` | `May-3rd-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.3` |
 | `1.21_v0.7.20` | `May-10th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.4` |
-| `1.21_v0.7.21` | `May-24th-2025` | **MISC:**<br> • made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.5`</br> <br>**BUGS:**</br><br> • fixed `baby_mob` turning animations</br> <br>**DEVELOPER SUPPORT:**</br><br> • updated `custom_baby` data</br> <br>**ENTITIES:**</br><br> • updated `baby_cow` • updated `baby_pig` • updated `baby_sheep`</br> |
+| `1.21_v0.7.21` | `May-24th-2025` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.8.5`</br> <br></br><br>**BUGS:**</br><br>Fixed `baby_mob` turning animations</br> <br></br><br>**DEVELOPER SUPPORT:**</br><br>Updated `custom_baby` data</br> <br></br><br>**ENTITIES:**</br><br>Updated `baby_cow` • updated `baby_pig` • updated `baby_sheep`</br> |
 </details>
 
 
