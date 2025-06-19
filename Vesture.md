@@ -95,7 +95,7 @@ From update `v1.3.0` and onward mobs will have a `1%` chance to spawn with rando
 
 | Jeweling Hammer [v1.1.0+] | Sewing Needle [v1.0.0+] |
 | :-: | :-: |
-| [![](https://i.imgur.com/vc6LC2d.png "Jeweling Hammer recipe [v1.1.0+]")](https://i.imgur.com/iTczMho.png) | [![](https://i.imgur.com/UJVqzlf.png "Sewing Needle recipe [v1.0.0+]")](https://i.imgur.com/IE3M83m.png) |
+| [![](https://i.imgur.com/rFP5x8g.png "Jeweling Hammer recipe [v1.1.0+]")](https://i.imgur.com/DA5lolc.png) | [![](https://i.imgur.com/I0jqJsC.png "Sewing Needle recipe [v1.0.0+]")](https://i.imgur.com/EuBt7Gc.png) |
 </details>
 
 <details>
