@@ -115,7 +115,7 @@ To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Vestu
 <details>
 <summary> Sewing </summary>
 
-To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Vesture#items) on top of a [smithing table (v1.0.0+)](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then `sneak`+`interact` to select the desired output.
+To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Vesture#items) on top of a [smithing table (v1.0.0 to v1.3.1)](https://minecraft.wiki/w/Smithing_Table)/[loom (v1.3.2+)](https://minecraft.wiki/w/Loom) along with ingredients for the item you want. Then `sneak`+`interact` to select the desired output.
 
 | Output | Recipe | Cost | Details |
 | :-: | :-: | :-: | :- |
