@@ -611,7 +611,7 @@ Notes:
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.21.6+` | `v1.8.6+` | global:store | components[{`...`}] | Sets components that can be used in the `/function global:give` command <br></br><br>Uses the following parameters:</br><br>`aliases: [...] (dynamic mode only)`, `id: "..."`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (dynamic mode only)`, `value: "..."`, `values: <"..." \| [{key: "...", value: "..."}]>`</br>
+| `1.21.6+` | `v1.8.6+` | global:store | components[{`...`}] | Sets components that can be used in the `/function global:give` command <br></br><br>Uses the following parameters:</br><br>`aliases: [...] (dynamic mode only)`, `id: "..."`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (dynamic mode only)`, `type: "<boolean \| int \| string>"`, `value: "..."`, `values: <"..." \| [{key: "...", value: "..."}]>`</br>
 </details>
 
 <details>
