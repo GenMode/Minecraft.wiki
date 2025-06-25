@@ -22,11 +22,11 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 # Features
 
 <details>
-<summary> Easter Eggs </summary>
+<summary> Head Items </summary>
 
 Some items are uniquely placed when they're in your head slot
 
-**Vanilla Easter Eggs:**
+**In the game by default:**
 | Item | Description |
 | :-: | :- |
 | Bone | Appears on player's mouth |
@@ -38,7 +38,7 @@ Some items are uniquely placed when they're in your head slot
 | Raw Cod | Appears on the left side of the player's head |
 | `???` | There may be more, feel free to report them to me |
 
-**Easter Eggs Added By This Pack:**
+**Added by this pack:**
 | Item | Update | Description |
 | :-: | :-: | :- |
 | Arrows | `v0.0.3` | Pierced through forehad |
