@@ -28,15 +28,15 @@ Some items are uniquely placed when they're in your head slot
 
 **Vanilla Easter Eggs:**
 | Item | Update | Description |
-| :-: | :-: | :- |
-| Bone | | Appears on player's mouth |
-| End Rod | | Resembles a unicorn horn |
-| Feathers | | Appears upright |
-| Fence Gates | | Resembles glasses |
-| Lead | | Resembles a monocle |
-| Lightning Rod | | Resembles an antenna |
-| Raw Cod | | Appears on the left side of the player's head |
-| `???` | `???` | There may be more, feel free to report them to me |
+| :-: | :- |
+| Bone | Appears on player's mouth |
+| End Rod | Resembles a unicorn horn |
+| Feathers | Appears upright |
+| Fence Gates | Resembles glasses |
+| Lead | Resembles a monocle |
+| Lightning Rod | Resembles an antenna |
+| Raw Cod | Appears on the left side of the player's head |
+| `???` | There may be more, feel free to report them to me |
 
 **Easter Eggs Added By This Pack:**
 | Item | Update | Description |
