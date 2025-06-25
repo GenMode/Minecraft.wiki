@@ -36,7 +36,6 @@ Some items have special placements when they're in your head slot
 | Lead | Resembles a monocle |
 | Lightning Rod | Resembles an antenna |
 | Raw Cod | Appears on the left side of the player's head |
-| `???` | There may be more, feel free to report them to me |
 
 **Added by this pack:**
 | Item | Update | Description |
