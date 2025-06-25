@@ -24,7 +24,7 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 <details>
 <summary> Head Items </summary>
 
-Some items have special placements when they're in your head slot
+Some items are uniquely placed when in a player's head slot
 
 **In the game by default:**
 | Item | Description |
