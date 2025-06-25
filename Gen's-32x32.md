@@ -21,26 +21,52 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 
 # Features
 
-<details open>
-<summary> Blocks </summary>
+<details>
+<summary> Easter Eggs </summary>
 
-| `TBA` |
-| :-: |
+Some items are uniquely placed when they're in your head slot
+
+**Vanilla Easter Eggs:**
+| Item | Update | Description |
+| :-: | :-: | :- |
+| Bone | | Appears on player's mouth |
+| End Rod | | Resembles a unicorn horn |
+| Feathers | | Appears upright |
+| Fence Gates | | Resembles glasses |
+| Lead | | Resembles a monocle |
+| Lightning Rod | | Resembles an antenna |
+| Raw Cod | | Appears on the left side of the player's head |
+| `???` | `???` | There may be more, feel free to report them to me |
+
+**Easter Eggs Added By This Pack:**
+| Item | Update | Description |
+| :-: | :-: | :- |
+| Arrows | `v0.0.3` | Pierced through forehad |
+| Axes | `v0.0.3` | Impaled in head |
+| Bamboo | `v0.0.3` | Resembles a snorkel |
+| Buttons | `v0.0.3` | Resembles a nose |
+| Fishing Rod | `v0.0.3` | Angled in front of player |
+| Ghast Tear | `v0.0.3` | Resembles a tear |
+| Ride Sticks | `v0.0.3` | Angled in front of player |
+| Swords | `v0.0.3` | Impaled in head |
 </details>
 
 <details open>
-<summary> Entities </summary>
+<summary> Textures </summary>
 
-| `TBA` |
+| Blocks |
 | :-: |
-</details>
+| `TBA` |
 
-<details open>
-<summary> Items </summary>
+| Entities |
+| :-: |
+| `TBA` |
 
+| Items |
+| :-: |
 | [![](https://i.imgur.com/egWVZUL.png "Bamboo")](https://i.imgur.com/I0xFs9m.png)[![](https://i.imgur.com/s9dhqv6.png "#banner_patterns")](https://i.imgur.com/YcqrQuL.png)[![](https://i.imgur.com/tkUMJeO.png "Blaze Powder")](https://i.imgur.com/DQdkmoJ.png)[![](https://i.imgur.com/a5xup5k.png "Blaze Rod")](https://i.imgur.com/YwRqD4y.png)[![](https://i.imgur.com/RTlimEK.png "Bone")](https://i.imgur.com/S8r1Miq.png)[![](https://i.imgur.com/hO1c2Md.png "Bone Meal")](https://i.imgur.com/9PeyMFF.png)[![](https://i.imgur.com/4jpAzbG.png "Disc Fragment 5")](https://i.imgur.com/32n20NW.png)[![](https://i.imgur.com/OcfrdPt.png "#eggs")](https://i.imgur.com/hVKylot.png)[![](https://i.imgur.com/8yVdyM0.png "Feather")](https://i.imgur.com/jwLyAKF.png)[![](https://i.imgur.com/JayuOvH.png "#maps")](https://i.imgur.com/ybNM5QX.png)[![](https://i.imgur.com/hxc9ZNE.png "Ghast Tear")](https://i.imgur.com/jxAZr0t.png)[![](https://i.imgur.com/kgz7snP.png "Glowstone Dust")](https://i.imgur.com/eqhliaZ.png)[![](https://i.imgur.com/SXWzi2x.png "Gunpowder")](https://i.imgur.com/oXOQKSS.png)[![](https://i.imgur.com/0kauctz.png "#ink_sacs")](https://i.imgur.com/FzzXvps.png)[![](https://i.imgur.com/T5w9Ct7.png "Leather")](https://i.imgur.com/3sjBe0u.png)[![](https://i.imgur.com/2k6rhqt.png "Magma Cream")](https://i.imgur.com/XEVisHd.png)[![](https://i.imgur.com/WtjWlyL.png "#music_discs")](https://i.imgur.com/5DhRVsJ.png)[![](https://i.imgur.com/6Qrp7Jk.png "Paper")](https://i.imgur.com/2GKJj8P.png)[![](https://i.imgur.com/iwHVRKd.png "Phantom Membrane")](https://i.imgur.com/WhCP3jw.png)[![](https://i.imgur.com/mnZ7EMT.png "Rabbit Foot")](https://i.imgur.com/HUtXgiZ.png)[![](https://i.imgur.com/wvVfymr.png "Rabbit Hide")](https://i.imgur.com/em43fk6.png)[![](https://i.imgur.com/DJ7gs2o.png "Redstone")](https://i.imgur.com/jJBvhc9.png)[![](https://i.imgur.com/x7f8o7A.png "Slime Ball")](https://i.imgur.com/LVGev0W.png)[![](https://i.imgur.com/yrk8Z6i.png "Stick")](https://i.imgur.com/hNrqXDC.png)[![](https://i.imgur.com/LNZEzqA.png "Sugar")](https://i.imgur.com/1hnjbSv.png) |
-| :-: |
 </details>
+
 
 
 <br></br>
