@@ -27,7 +27,7 @@ Since I've made a lot of resourcepacks for personal use over the years and have 
 Some items are uniquely placed when they're in your head slot
 
 **Vanilla Easter Eggs:**
-| Item | Update | Description |
+| Item | Description |
 | :-: | :- |
 | Bone | Appears on player's mouth |
 | End Rod | Resembles a unicorn horn |
