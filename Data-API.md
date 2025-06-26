@@ -260,7 +260,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6` | `v1.8.6+` | data_api:command/`convert_data` | {`nbt: "..."`, return: "`...`", `target: "..."`, `type: "..."`} | Changes data into another data type <br></br><br>"return" can use the following data types:</br><br></br>`boolean`, `byte`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+| `1.21.6+` | `v1.8.6+` | data_api:command/`convert_data` | {`nbt: "..."`, return: "`...`", `target: "..."`, `type: "..."`} | Changes data into another data type <br></br><br>"return" can use the following data types:</br><br></br>`boolean`, `byte`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
 </details>
 
 <details>
@@ -330,6 +330,14 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 | `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:command/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 | `1.21.4+` | `v1.8.0+` | data_api:entity/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+</details>
+
+<details>
+<summary> String Manipulation </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.6+` | `v1.8.6+` | data_api:command/string/... | {`nbt: "..."`, `target: "..."`, `type: "..."`} | Modifies string data <br></br><br>Offers the following options:</br><br></br>`combine`, `convert_to_list`, `unpack`</br> |
 </details>
 
 <details>
