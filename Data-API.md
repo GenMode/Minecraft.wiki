@@ -256,6 +256,14 @@ Notes:
 </details>
 
 <details>
+<summary> Convert Data </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.6` | `v1.9.0+` | data_api:command/`convert_data` | {} | Grabs data and outputs it <br></br><br>Uses the following parameters:</br><br></br>`nbt: "..."`, `return: "..."`, `target: "..."`, `type: "..."`</br> <br></br><br>"return" ueses the following data values:</br><br></br>`boolean`, `byte`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+</details>
+
+<details>
 <summary> † Disable Feedback </summary>
 
 | MC Version | DP Update | Function | Description |
@@ -290,6 +298,14 @@ Notes:
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
 | `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | {type:`"<block\|entity>"`, target:"`...`", nbt:"`...`"} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
+</details>
+
+<details>
+<summary> Get Data </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.6` | `v1.9.0+` | data_api:command/`get_from_data` | {args: {`...`}} | Grabs data and outputs it <br></br><br>Can use the following parameters:</br><br></br>`nbt: "..."`, `output: {...} (optional)`, `return: "..." (optional)`, `target: "..."`, `type: "..."`</br> |
 </details>
 
 <details>
