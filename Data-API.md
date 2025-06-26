@@ -260,7 +260,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6` | `v1.9.0+` | data_api:command/`convert_data` | {`nbt: "..."`, return: "`...`", `target: "..."`, `type: "..."`} | Changes one data type into another <br></br><br>"return" uses the following data values:</br><br></br>`boolean`, `byte`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+| `1.21.6` | `v1.8.6+` | data_api:command/`convert_data` | {`nbt: "..."`, return: "`...`", `target: "..."`, `type: "..."`} | Changes data into another data type <br></br><br>"return" can use the following data types:</br><br></br>`boolean`, `byte`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
 </details>
 
 <details>
@@ -305,7 +305,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6` | `v1.9.0+` | data_api:command/`get_from_data` | {args: {`...`}} | Grabs data and outputs it <br></br><br>Can use the following parameters:</br><br></br>`nbt: "..."`, `output: {...} (optional)`, `return: "..." (optional)`, `target: "..."`, `type: "..."`</br> |
+| `1.21.6` | `v1.8.6` | data_api:command/`get_from_data` | {args: {`...`}} | Grabs data and outputs it <br></br><br>Can use the following parameters:</br><br></br>`nbt: "..."`, `output: {...} (optional)`, `return: "..." (optional)`, `target: "..."`, `type: "..."`</br> |
 </details>
 
 <details>
