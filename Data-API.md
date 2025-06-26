@@ -301,14 +301,6 @@ Notes:
 </details>
 
 <details>
-<summary> Get Data </summary>
-
-| MC Version | DP Update | Function | Macro Arguments | Description |
-| :-: | :-: | :- | :-: | :- |
-| `1.21.6` | `v1.8.6` | data_api:command/`get_from_data` | {args: {`...`}} | Grabs data and outputs it <br></br><br>Can use the following parameters:</br><br></br>`nbt: "..."`, `output: {...} (optional)`, `return: "..." (optional)`, `target: "..."`, `type: "..."`</br> |
-</details>
-
-<details>
 <summary> Modify Player Data </summary>
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
