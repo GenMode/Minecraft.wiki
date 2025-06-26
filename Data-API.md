@@ -264,6 +264,14 @@ Notes:
 </details>
 
 <details>
+<summary> Data Manipulation </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.6+` | `v1.8.6+` | data_api:command/data/`...` | {`nbt: "..."`, return: "`...` (convert only)", `target: "..."`, `type: "..."`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`return`</br> <br></br><br>{return: "`...`"} can use the following data types:</br><br></br>`boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `list`, `long`, `short`, `string`</br> |
+</details>
+
+<details>
 <summary> † Disable Feedback </summary>
 
 | MC Version | DP Update | Function | Description |
