@@ -260,7 +260,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6+` | `v1.8.6+` | data_api:command/`convert_data` | {`nbt: "..."`, return: "`...`", `target: "..."`, `type: "..."`} | Changes data into another data type <br></br><br>"return" can use the following data types:</br><br></br>`boolean`, `byte`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+| `1.21.6+` | `v1.8.6+` | data_api:command/`convert_data` | {`nbt: "..."`, return: "`...`", `target: "..."`, `type: "..."`} | Changes data into another data type <br></br><br>"return" can use the following data types:</br><br></br>`boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `list`, `long`, `short`, `string`</br> |
 </details>
 
 <details>
