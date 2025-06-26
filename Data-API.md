@@ -260,7 +260,9 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | {`nbt: "..."`, `return: "#DATA_TYPES (convert only)"`, `target: "..."`, `type: "..."`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | {nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.5` | `v1.8.5` | data_api:command/`modify_player_data` | {action: "`...`", nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> |
+| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | {`action: "..." (player only)`, `nbt: "..."`, `return: "#DATA_TYPES" (return only)`, `target: "..." (!player)`, `type: "..."(!player)`, `value: "..." (player only)`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `player`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
 </details>
 
 <details>
@@ -298,15 +300,6 @@ Notes:
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
 | `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | {type:`"<block\|entity>"`, target:"`...`", nbt:"`...`"} | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) |
-</details>
-
-<details>
-<summary> Modify Player Data </summary>
-
-| MC Version | DP Update | Function | Macro Arguments | Description |
-| :-: | :-: | :- | :-: | :- |
-| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | {nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> |
-| `1.21.5+` | `v1.8.5+` | data_api:command/`modify_player_data` | {action: "`...`", nbt: "`...`", value: "`...`"} | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> |
 </details>
 
 <details>
