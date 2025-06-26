@@ -260,7 +260,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6+` | `v1.9.0` | data_api:command/data/`...` | {`nbt: "..."`, `return: "#DATA_TYPES (convert only)"`, `target: "..."`, `type: "..."`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | {`nbt: "..."`, `return: "#DATA_TYPES (convert only)"`, `target: "..."`, `type: "..."`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
 </details>
 
 <details>
