@@ -260,7 +260,7 @@ Notes:
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6+` | `v1.8.6+` | data_api:command/data/`...` | {`nbt: "..."`, `return: "#DATA_TYPES (convert only)"`, `target: "..."`, `type: "..."`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
+| `1.21.6+` | `v1.9.0` | data_api:command/data/`...` | {`nbt: "..."`, `return: "#DATA_TYPES (convert only)"`, `target: "..."`, `type: "..."`} | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> |
 </details>
 
 <details>
@@ -337,7 +337,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Macro Arguments | Description |
 | :-: | :-: | :- | :-: | :- |
-| `1.21.6+` | `v1.8.6+` | data_api:command/string/... | {`nbt: "..."`, `target: "..."`, `type: "..."`} | Modifies string data <br></br><br>Offers the following options:</br><br></br>`combine`, `convert_to_list`, `unpack`</br> |
+| `1.21.6+` | `v1.9.0+` | data_api:command/string/... | {`nbt: "..."`, `target: "..."`, `type: "..."`} | Modifies string data <br></br><br>Offers the following options:</br><br></br>`combine`, `convert_to_list`, `unpack`</br> |
 </details>
 
 <details>
@@ -627,7 +627,7 @@ Notes:
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.21.6+` | `v1.8.6+` | global:store | components[{`...`}] | Sets components that can be used in the `/function global:give` command <br></br><br>Uses the following parameters:</br><br>`aliases: [...] (dynamic mode only)`, `id: "..."`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (dynamic mode only)`, `type: "<boolean \| int \| string>"`, `value: "..."`, `values: <"..." \| [{key: "...", value: "..."}]>`</br>
+| `1.21.6+` | `v1.9.0+` | global:store | components[{`...`}] | Sets components that can be used in the `/function global:give` command <br></br><br>Uses the following parameters:</br><br>`aliases: [...] (dynamic mode only)`, `id: "..."`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (dynamic mode only)`, `type: "<boolean \| int \| string>"`, `value: "..."`, `values: <"..." \| [{key: "...", value: "..."}]>`</br>
 </details>
 
 <details>
