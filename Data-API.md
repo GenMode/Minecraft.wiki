@@ -303,6 +303,14 @@ Notes:
 </details>
 
 <details>
+<summary> Give Item </summary>
+
+| MC Version | DP Update | Function | Macro Arguments | Description |
+| :-: | :-: | :- | :-: | :- |
+| `1.21.6+` | `v1.9.0+` | global:`give` | {`item: "..."`} <br></br><br>{item: {`components: {...}`, `count: ...`, `id: "..."`}}</br> | Summons an item (can also summon custom items by name) |
+</details>
+
+<details>
 <summary> Raycast </summary>
 
 Runs a command either on the block or as the entity you're looking at. The following temporary tags are also applied to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
