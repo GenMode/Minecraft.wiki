@@ -618,7 +618,7 @@ Notes:
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.21.6` | `v1.9.0+` | data_api:trigger/`...` | Meant to be referenced in "minecraft:tick" advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `revived`</br> |
+| `1.21.6` | `v1.9.0+` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `revived`</br> |
 </details>
 
 
