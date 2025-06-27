@@ -613,6 +613,15 @@ Notes:
 | `1.20.5+` | `v1.5.0+` | data_api:random_chance/`...`\_of\_100 | Is true between two values at [random](https://minecraft.wiki/w/Predicate)  |
 </details>
 
+<details>
+<summary> Trigger </summary>
+
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| `1.21.6` | `v1.9.0+` | data_api:trigger/`...` | Meant to be referenced in "minecraft:tick" advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `revived`</br> |
+</details>
+
+
 
 <br></br>
 ### Storages
