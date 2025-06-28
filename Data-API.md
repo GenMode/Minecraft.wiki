@@ -261,7 +261,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data value <br></br><br>Uses the following parameters:</br><br>`array/<#ARRAY_ACTIONS>`, `string/<#STRING_ACTIONS>`</br> <br></br><br>`#ARRAY_ACTIONS` uses the following parameters:</br><br>`combine_to_string`, `convert_to_compound`</br> <br></br><br>`#STRING_ACTIONS` uses the following parameters:</br><br>`split_to_array`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} |
+| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data value <br></br><br>Uses the following parameters:</br><br>`array/<#ARRAY_ACTIONS>`, `string/<#STRING_ACTIONS>`</br> <br></br><br>`#ARRAY_ACTIONS` uses the following parameters:</br><br>`to_string`, `to_compound`</br> <br></br><br>`#STRING_ACTIONS` uses the following parameters:</br><br>`to_array`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} |
 </details>
 
 <details>
