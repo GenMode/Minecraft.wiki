@@ -264,17 +264,6 @@ Notes:
 | `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data value <br></br><br>Uses the following parameters:</br><br>`array/combine_to_string`, `string/split_to_array`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} |
 </details>
 
-
-<details>
-<summary> Data Manipulation </summary>
-
-| MC Version | DP Update | Function | Description | Macro Args |
-| :-: | :-: | :- | :- | :- |
-| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> | {`nbt: "..."`, `value: ...`} |
-| `1.21.5` | `v1.8.5` | data_api:command/`modify_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> | {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`} |
-| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `output`, `player`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> | {`nbt: "..."`,  `target: "..."`, `type: "..."`} <br></br><br>convert -> {`nbt: "..."`, `return: "#DATA_TYPES"`, `target: "..."`, `type: "..."`}</br> <br></br><br>export -> {`from: {...}`, `to: {...}`}</br> <br></br><br>player -> {`action: "..."`, `nbt: "..."`, `value: "..."`}</br> |
-</details>
-
 <details>
 <summary> † Disable Feedback </summary>
 
@@ -318,6 +307,16 @@ Notes:
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
 | `1.21.6+` | `v1.9.0+` | global:`give` | Summons an item `(custom items too)` | {`item: "..."`} <br>{item: {`components: {...}`, `count: ...`, `id: "..."`}}</br> |
+</details>
+
+<details>
+<summary> Modify Data </summary>
+
+| MC Version | DP Update | Function | Description | Macro Args |
+| :-: | :-: | :- | :- | :- |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> | {`nbt: "..."`, `value: ...`} |
+| `1.21.5` | `v1.8.5` | data_api:command/`modify_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> | {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`} |
+| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | Replaces data based on specifications <br></br><br>Offers the following actions:</br><br></br>`convert`, `output`, `player`, `return`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> | {`nbt: "..."`,  `target: "..."`, `type: "..."`} <br></br><br>convert -> {`nbt: "..."`, `return: "#DATA_TYPES"`, `target: "..."`, `type: "..."`}</br> <br></br><br>export -> {`from: {...}`, `to: {...}`}</br> <br></br><br>player -> {`action: "..."`, `nbt: "..."`, `value: "..."`}</br> |
 </details>
 
 <details>
