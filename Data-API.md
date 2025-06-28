@@ -261,7 +261,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data path <br></br><br>Uses the following parameters:</br><br>`array/combine_to_string`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} |
+| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data path <br></br><br>Uses the following parameters:</br><br>`array/combine_to_string`, `string/split_to_array`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} |
 </details>
 
 
