@@ -257,6 +257,15 @@ Notes:
 </details>
 
 <details>
+<summary> Data Actions </summary>
+
+| MC Version | DP Update | Function | Description | Macro Args |
+| :-: | :-: | :- | :- | :- |
+| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data path <br></br><br>Uses the following parameters:</br><br>`string/combine_from_array`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} |
+</details>
+
+
+<details>
 <summary> Data Manipulation </summary>
 
 | MC Version | DP Update | Function | Description | Macro Args |
