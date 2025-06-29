@@ -261,7 +261,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data value <br></br><br>Uses the following parameters:</br><br>`array/<#ARRAY_ACTIONS>`, `int/<#INT_ACTIONS>`, `string/<#STRING_ACTIONS>`</br> <br></br><br>`#ARRAY_ACTIONS` uses the following parameters:</br><br>`to_compound`, `to_string`</br> <br></br><br>`#INT_ACTIONS` uses the following parameters:</br><br>`restrict`</br> <br></br><br>`#STRING_ACTIONS` uses the following parameters:</br><br>`to_array`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} <br></br><br>int/restrict -> {`nbt: "..."`, `range: {max: ..., min: ...}`, `target: "..."`, `type: "..."`}</br> |
+| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data value <br></br><br>Uses the following parameters:</br><br>`array/<#ARRAY_ACTIONS>`, `int/<#INT_ACTIONS>`, `string/<#STRING_ACTIONS>`</br> <br></br><br>`#ARRAY_ACTIONS` uses the following parameters:</br><br>`to_compound`, `to_string`</br> <br></br><br>`#INT_ACTIONS` uses the following parameters:</br><br>`restrict`</br> <br></br><br>`#STRING_ACTIONS` uses the following parameters:</br><br>`to_array`, `to_lowercase`, `to_uppercase`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} <br></br><br>int/restrict -> {`nbt: "..."`, `range: {max: ..., min: ...}`, `target: "..."`, `type: "..."`}</br> |
 </details>
 
 <details>
