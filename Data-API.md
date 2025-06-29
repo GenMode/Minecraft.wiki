@@ -294,7 +294,7 @@ Notes:
 </details>
 
 <details>
-<summary> Drop Items </summary>
+<summary> Drop All Items </summary>
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
