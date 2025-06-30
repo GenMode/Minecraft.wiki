@@ -358,7 +358,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:entity/villager/set_trade {trade: {`...`}, `villager: "..."`} | Adds [items](https://minecraft.wiki/w/Item) to a villager's trade pool `(custom items too)` | {`buy: <"..."\|{...}\|[...]>`, `buyB: <"..."\|{...}> (optional)`, `sell: <"..."\|{...}>`, <`#/ALL_OTHER_TRADE_DATA`>} |
+| `1.21.6+` | `v1.9.0+` | data_api:entity/villager/set_trade | Adds [items](https://minecraft.wiki/w/Item) to a villager's trade pool `(custom items too)` <br></br><br>`#TRADE_DATA` uses the following values:</br><br>`buy: <"..."\|{...}\|[...]>`, `buyB: <"..."\|{...}> (optional)`, `sell: <"..."\|{...}>`, `#/ALL_OTHER_TRADE_DATA`</br> | {trade: {`<#TRADE_DATA>`}, `villager: "..."`} |
 </details>
 
 <details>
