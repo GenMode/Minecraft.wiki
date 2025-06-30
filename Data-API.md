@@ -326,8 +326,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.2` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at.  <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` | {`cast:"..." (with_cast only)`, `command:"..."`, `distance: ...`, `entity:"..."`} <br></br><br>on_block(with_cast) -> {`cast:"..." (with_cast only)`, `command:"..."`, `distance: ...`}</br> |
-| `1.21.4+` | `v1.8.3+` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at.  <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command:"..."`, `context:"..." (with_context only)`, `distance: ...`, `entity:"..."`} <br></br><br>on_block(with_context) -> {`command:"..."`, `context:"..." (with_cast only)`, `distance: ...`}</br> |
+| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.2` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` | {`cast:"..." (with_cast only)`, `command:"..."`, `distance: ...`, `entity:"..."`} <br></br><br>on_block(with_cast) -> {`cast:"..." (with_cast only)`, `command:"..."`, `distance: ...`}</br> |
+| `1.21.4+` | `v1.8.3+` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command:"..."`, `context:"..." (with_context only)`, `distance: ...`, `entity:"..."`} <br></br><br>on_block(with_context) -> {`command:"..."`, `context:"..." (with_cast only)`, `distance: ...`}</br> |
 </details>
 
 <details> 
@@ -340,6 +340,17 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | data_api:run/commands/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 | `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:command/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 | `1.21.4+` | `v1.8.0+` | data_api:entity/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
+</details>
+
+
+<details>
+<summary> Set Count </summary>
+
+Runs a command either on the block or as the entity you're looking at. The following temporary tags are also applied to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
+
+| MC Version | DP Update | Function | Description | Macro Args |
+| :-: | :-: | :- | :- | :- |
+| `1.21.6+` | `v1.9.0+` | data_api:command/`set_count` | Modifies the count of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `slot: "..."`, `target: "..."`, `type: "..."`, `value: ...`} |
 </details>
 
 <details>
@@ -385,12 +396,13 @@ Runs a command either on the block or as the entity you're looking at. The follo
 </details>
 
 <details>
-<summary> Set Count </summary>
+<summary> † Set Count </summary>
 
 | MC Version | DP Update | Modifier | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
-| `1.20.2+` | `v1.3.0+` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
+| `1.20.2 to 1.21.5` | `v1.3.0 to v1.8.5` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
+| `1.21.6+` | `v1.9.0+` | REMOVED | Made redundant by function `data_api:command/set_count` |
 </details>
 
 <details>
