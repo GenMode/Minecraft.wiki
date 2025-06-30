@@ -362,7 +362,6 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.2+` | `VANILLA` | REMOVED | Made obsolete by `macros` |
 </details>
 
-
 <br></br>
 ### Item Modifiers
 
@@ -402,7 +401,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
 | `1.20.2 to 1.21.5` | `v1.3.0 to v1.8.5` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
-| `1.21.6+` | `v1.9.0+` | REMOVED | Made redundant by function `data_api:command/set_count` |
+| `1.21.6+` | `v1.9.0+` | REMOVED | Made redundant by function: `data_api:command/set_count` |
 </details>
 
 <details>
