@@ -658,7 +658,7 @@ Notes:
 
 | MC Version | DP Update | Name | Path | Description | Macro Args |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | global:store | components[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`aliases: [...] (optional)`, `id: "..."`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<boolean \| int \| string>"`, `value: "..."`, `values: <"..." \| [{key: "...", value: "..."}]>`}
+| `1.21.6+` | `v1.9.0+` | global:store | components[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (optional)`, `type: "<boolean \| int \| string>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`}
 </details>
 
 <details>
