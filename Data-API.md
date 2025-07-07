@@ -258,14 +258,6 @@ Notes:
 </details>
 
 <details>
-<summary> Data Actions </summary>
-
-| MC Version | DP Update | Function | Description | Macro Args |
-| :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:data/`...` | Runs an action on a data value <br></br><br>Uses the following parameters:</br><br>`array/<#ARRAY_ACTIONS>`, `int/<#INT_ACTIONS>`, `string/<#STRING_ACTIONS>`</br> <br></br><br>`#ARRAY_ACTIONS` uses the following parameters:</br><br>`reverse_order`, `to_compound`, `to_string`</br> <br></br><br>`#INT_ACTIONS` uses the following parameters:</br><br>`add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> <br></br><br>`#STRING_ACTIONS` uses the following parameters:</br><br>`to_array`, `to_lowercase`, `to_uppercase`</br> | {`nbt: "..."`, `target: "..."`, `type: "..."`} <br></br><br>int/... -> {`nbt: "..."`, `value: ...`, `target: "..."`, `type: "..."`}</br><br>int/restrict -> {`nbt: "..."`, `range: {max: ..., min: ...}`, `target: "..."`, `type: "..."`}</br><br>int/square & int/square_root -> {`nbt: "..."`, `target: "..."`, `type: "..."`}</br> |
-</details>
-
-<details>
 <summary> † Disable Feedback </summary>
 
 | MC Version | DP Update | Function | Description |
@@ -313,11 +305,11 @@ Notes:
 <details>
 <summary> Modify Data </summary>
 
-| MC Version | DP Update | Function | Description | Macro Args |
-| :-: | :-: | :- | :- | :- |
-| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> | {`nbt: "..."`, `value: ...`} |
-| `1.21.5` | `v1.8.5` | data_api:command/`modify_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> | {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`} |
-| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | Replaces data based on specifications <br></br><br>Uses the following parameters:</br><br></br>`convert`, `export`, `import`, `player`, `return`, `trim`</br> <br></br><br>`#DATA_TYPES` offers the following values:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> <br></br><br>`#EXPORT_SELECTORS` offers the following values:</br><br></br>`block`, `chiseled_bookshelf`, `container`, `ender_chest`, `entity`, `inventory`, `nbt`, `score`, `slot`, `storage`</br> <br></br><br>`#IMPORT_SELECTORS` offers the following values:</br><br></br>`block`, `entity`, `entity_id`, `function`, `loot`, `loot_table`, `nbt`, `range`, `score`, `slot`, `storage`</br> | {`nbt: "..."`,  `target: "..."`, `type: "..."`} <br></br><br>convert -> {`nbt: "..."`, `return: "<#DATA_TYPES>"`,  `target: "..."`, `type: "..."`}</br> <br></br><br>export -> {`from: <...\|{#/DATA_SELECTORS}>`, `to: {<#EXPORT_SELECTORS>}`}</br> <br></br><br>import -> {`from: {<#IMPORT_SELECTORS>}`, `to: {<#/DATA_SELECTORS>}`}</br> <br></br><br>player -> {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`}</br> <br></br><br>trim -> {`nbt: ["..."]`, `target: "..."`, `type: "..."`}</br> |
+| MC Version | DP Update | Function | Description | Key | Macro Args |
+| :-: | :-: | :- | :- | :- | :- |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> | | {`nbt: "..."`, `value: ...`} |
+| `1.21.5` | `v1.8.5` | data_api:command/`modify_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> | | {`action: "</DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`} |
+| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | Replaces data based on specifications <br></br><br>Uses the following parameters:</br><br></br>`array/<#ARRAY_ACTIONS>`, `convert`, `export`, `import`, `int/<#INT_ACTIONS>`, `player`, `return`, `string/<#STRING_ACTIONS>`, `trim`</br> | #ARRAY_ACTIONS:<br>`reverse_order`, `to_compound`, `to_string`</br> <br></br><br>#DATA_TYPES:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> <br></br><br>#EXPORT_SELECTORS:</br><br></br>`block`, `chiseled_bookshelf`, `container`, `ender_chest`, `entity`, `inventory`, `nbt`, `score`, `slot`, `storage`</br> <br></br><br>#IMPORT_SELECTORS:</br><br></br>`block`, `entity`, `entity_id`, `function`, `loot`, `loot_table`, `nbt`, `range`, `score`, `slot`, `storage`</br> <br></br><br>#INT_ACTIONS:</br><br>`add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> <br></br><br>#STRING_ACTIONS:</br><br>`to_array`, `to_lowercase`, `to_uppercase`</br>  | {`nbt: "..."`,  `target: "..."`, `type: "..."`} <br></br><br>convert -> {`nbt: "..."`, `return: "<#DATA_TYPES>"`,  `target: "..."`, `type: "..."`}</br> <br></br><br>export -> {`from: <...\|{#/DATA_SELECTORS}>`, `to: {<#EXPORT_SELECTORS>}`}</br> <br></br><br>import -> {`from: {<#IMPORT_SELECTORS>}`, `to: {<#/DATA_SELECTORS>}`}</br> <br></br><br>int/... -> {`nbt: "..."`, `value: ...`, `target: "..."`, `type: "..."`}</br><br>int/restrict -> {`nbt: "..."`, `range: {max: ..., min: ...}`, `target: "..."`, `type: "..."`}</br><br>int/square & int/square_root -> {`nbt: "..."`, `target: "..."`, `type: "..."`}</br> <br></br><br>player -> {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`}</br> <br></br><br>trim -> {`nbt: ["..."]`, `target: "..."`, `type: "..."`}</br> |
 </details>
 
 <details>
@@ -359,7 +351,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:entity/villager/`append_trade` | Adds [items](https://minecraft.wiki/w/Item) to a villager's trade pool `(custom items too)` <br></br><br>`#TRADE_DATA` uses the following values:</br><br>`buy: <"..."\|{...}\|[...]>`, `buyB: <"..."\|{...}> (optional)`, `sell: <"..."\|{...}>`, `#/ALL_OTHER_TRADE_DATA`</br> | {`trade: {<#TRADE_DATA>}`, `villager: "..."`} |
+| `1.21.6+` | `v1.9.0+` | data_api:entity/villager/`append_trade` | Adds [items](https://minecraft.wiki/w/Item) to a villager's trade pool `(custom items too)` <br></br><br>`#TRADE_DATA` uses the following values:</br><br>`buy: <"..."\|{...}\|[...]>`, `buyB: <"..."\|{...}> (optional)`, `sell: <"..."\|{...}>`, `/ALL_OTHER_TRADE_DATA`</br> | {`trade: {<#TRADE_DATA>}`, `villager: "..."`} |
 </details>
 
 <details>
