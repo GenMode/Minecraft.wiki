@@ -118,6 +118,7 @@ Uses an invisible entity as a `base mob` and another entity to `display` a [mode
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
 - In `v1.8.0+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
 - In `v1.8.5+` data is now stored in `{"minecraft:custom_data": {model: {...}}}` and `"minecraft:custom_model_data": {flags: [...]}` is used to specify death animation frames
+- In `v1.9.0+` `"minecraft:custom_model_data": {strings: ["..."]}` is used to specify variant
 
 | MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
