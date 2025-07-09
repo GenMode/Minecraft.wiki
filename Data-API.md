@@ -116,9 +116,9 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 Uses an invisible entity as a `base mob` and another entity to `display` a [model](https://minecraft.wiki/w/Model) with `custom_model_data`
 - Using a [Name Tag](https://minecraft.wiki/w/Name_Tag) on a custom [mob](https://minecraft.wiki/w/Mob) will display the name on the model as well
 - In `v0.1 to 0.2` the base mob and the display mob ([armor_stand](https://minecraft.wiki/w/Armor_Stand)) need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2`
-- In `v1.8.0+` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
+- In `v1.8.0 to v1.8.4` the names are saved under `strings: [...]`, and the number values are saved under `floats: [...]`
 - In `v1.8.5+` data is now stored in `{"minecraft:custom_data": {model: {...}}}` and `"minecraft:custom_model_data": {flags: [...]}` is used to specify death animation frames
-- In `v1.9.0+` `"minecraft:custom_model_data": {strings: ["..."]}` is used to specify variant
+- In `v1.9.0+` `"minecraft:custom_model_data": {strings: ["..."]}` is used to specify state, variant, and type
 
 | MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
@@ -168,7 +168,7 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 | `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `custom_bucket_data:{...}`, `track_color:true` |
 | `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.4` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[...]`, `bucket:{...}`, `track_color:true` |
 | `1.21.5` | `v1.8.5` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track_color:true` |
-| `1.21.6+` | `v1.9.0+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track: ["color", "state", "variant"]` |
+| `1.21.6+` | `v1.9.0+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track: ["color", "state", "variant", "type"]` |
 </details>
 
 <details>
