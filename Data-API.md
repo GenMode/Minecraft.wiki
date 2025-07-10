@@ -274,7 +274,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>`#DAMAGE_ACTIONS` uses the following parameters:</br><br>`break: <\|true\|false\|force>`, `max_damage: ...`, `value: ...` | {`damage: {<#DAMAGE_ACTIONS>}`, `target: "..."`, `type: "<block\|entity>"`} |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>`#DAMAGE_ACTIONS` uses the following parameters:</br><br>`break: <\|true\|false\|force>`, `max_damage: ...`, `value: ...` | {`damage: {<#DAMAGE_ACTIONS>}`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} |
 </details>
 
 <details>
