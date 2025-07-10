@@ -339,13 +339,13 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 
 <details>
-<summary> Set Count </summary>
+<summary> Set Count & Damage </summary>
 
 Runs a command either on the block or as the entity you're looking at. The following temporary tags are also applied to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:command/`set_count` | Modifies the count of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `slot: "..."`, `target: "..."`, `type: "..."`, `value: ...`} |
+| `1.21.6+` | `v1.9.0+` | data_api:command/`set_<count\|damage>` | Modifies the <count\|damage> of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `slot: "..."`, `target: "..."`, `type: "..."`, `value: ...`} |
 </details>
 
 <details>
