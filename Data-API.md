@@ -168,7 +168,7 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 | `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `custom_bucket_data:{...}`, `track_color:true` |
 | `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.4` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[...]`, `bucket:{...}`, `track_color:true` |
 | `1.21.5` | `v1.8.5` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track_color:true` |
-| `1.21.6+` | `v1.9.0+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track: ["color", "state", "variant", "type"]` |
+| `1.21.5+` | `v1.9.0+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track: ["color", "state", "variant", "type"]` |
 </details>
 
 <details>
@@ -241,7 +241,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root>`, `output:...`}</br> |
 | `1.21` | `v1.6.0 to 1.6.2` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`}</br> |
 | `1.21.1 to 1.21.5` | `v1.6.3 to v1.8.5` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`, `restricted_output: true`}</br> |
-| `1.21.6+` | `v1.9.0+` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified <br></br><br>`#OPERATIONS` offers the following values:</br><br>`add`, `divide`, `mean`, `median`, `mode`, `multiply`, `range`, `square`, `square_root`, `subtract`</br> | {`inputs: [...]`, `operation: <#OPERATIONS>`, `output: ...`}</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified <br></br><br>`#OPERATIONS` offers the following values:</br><br>`add`, `divide`, `mean`, `median`, `mode`, `multiply`, `range`, `square`, `square_root`, `subtract`</br> | {`inputs: [...]`, `operation: <#OPERATIONS>`, `output: ...`}</br> |
 </details>
 
 <details>
@@ -256,7 +256,7 @@ Notes:
 | :-: | :-: | :- | :- | :- |
 | `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command:"..."`, `context:"<execute context>"`}</br> |
 | `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.6+` | `v1.9.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`context: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`context: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
 </details>
 
 <details>
@@ -301,7 +301,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | global:`give` | Summons an item `(custom items too)` | {`item: "..."`} <br>{item: {`components: {...}`, `count: ...`, `id: "..."`}}</br> |
+| `1.21.5+` | `v1.9.0+` | global:`give` | Summons an item `(custom items too)` | {`item: "..."`} <br>{item: {`components: {...}`, `count: ...`, `id: "..."`}}</br> |
 </details>
 
 <details>
@@ -311,7 +311,7 @@ Notes:
 | :-: | :-: | :- | :- | :- | :- |
 | `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/`set_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `SelectedItem`, `XpLevel`</br> | | {`nbt: "..."`, `value: ...`} |
 | `1.21.5` | `v1.8.5` | data_api:command/`modify_player_data` | Sets data similar to the [/data](https://minecraft.wiki/w/Commands/data) command but it works on players too <br></br><br>Can modify the following data:</br><br></br>`EnderItems`, `Dimension`, `equipment`, `Inventory`, `playerGameType`, `Pos`, `Rotation`, `respawn`, `SelectedItem`, `XpLevel`</br> | | {`action: "</DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`} |
-| `1.21.6+` | `v1.9.0` | data_api:command/modify_data/`...` | Replaces data based on specifications <br></br><br>Uses the following parameters:</br><br></br>`array/<#ARRAY_ACTIONS>`, `convert`, `export`, `import`, `integer/<#INTEGER_ACTIONS>`, `player`, `return`, `string/<#STRING_ACTIONS>`, `trim`</br> | #ARRAY_ACTIONS:<br>`reverse_order`, `to_compound`, `to_string`</br> <br></br><br>#DATA_TYPES:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> <br></br><br>#EXPORT_SELECTORS:</br><br></br>`block`, `chiseled_bookshelf`, `container`, `ender_chest`, `entity`, `inventory`, `nbt`, `score`, `slot`, `storage`</br> <br></br><br>#IMPORT_SELECTORS:</br><br></br>`block`, `entity`, `entity_id`, `function`, `loot`, `loot_table`, `nbt`, `range`, `score`, `slot`, `storage`</br> <br></br><br>#INTEGER_ACTIONS:</br><br>`add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> <br></br><br>#STRING_ACTIONS:</br><br>`to_array`, `to_lowercase`, `to_uppercase`</br>  | {`nbt: "..."`,  `target: "..."`, `type: "..."`} <br></br><br>convert -> {`nbt: "..."`, `return: "<#DATA_TYPES>"`,  `target: "..."`, `type: "..."`}</br> <br></br><br>export -> {`from: <...\|{#/DATA_SELECTORS}>`, `to: {<#EXPORT_SELECTORS>}`}</br> <br></br><br>import -> {`from: {<#IMPORT_SELECTORS>}`, `to: {<#/DATA_SELECTORS>}`}</br> <br></br><br>integer/... -> {`nbt: "..."`, `value: ...`, `target: "..."`, `type: "..."`}</br><br>integer/restrict -> {`nbt: "..."`, `range: <{max: ..., min: ...}\|[..., ...]>`, `target: "..."`, `type: "..."`}</br><br>integer/square & int/square_root -> {`nbt: "..."`, `target: "..."`, `type: "..."`}</br> <br></br><br>player -> {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`}</br> <br></br><br>trim -> {`nbt: ["..."]`, `target: "..."`, `type: "..."`}</br> |
+| `1.21.5+` | `v1.9.0` | data_api:command/modify_data/`...` | Replaces data based on specifications <br></br><br>Uses the following parameters:</br><br></br>`array/<#ARRAY_ACTIONS>`, `convert`, `export`, `import`, `integer/<#INTEGER_ACTIONS>`, `player`, `return`, `string/<#STRING_ACTIONS>`, `trim`</br> | #ARRAY_ACTIONS:<br>`reverse_order`, `to_compound`, `to_string`</br> <br></br><br>#DATA_TYPES:</br><br></br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br> <br></br><br>#EXPORT_SELECTORS:</br><br></br>`block`, `chiseled_bookshelf`, `container`, `ender_chest`, `entity`, `inventory`, `nbt`, `score`, `slot`, `storage`</br> <br></br><br>#IMPORT_SELECTORS:</br><br></br>`block`, `entity`, `entity_id`, `function`, `loot`, `loot_table`, `nbt`, `range`, `score`, `slot`, `storage`</br> <br></br><br>#INTEGER_ACTIONS:</br><br>`add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> <br></br><br>#STRING_ACTIONS:</br><br>`to_array`, `to_lowercase`, `to_uppercase`</br>  | {`nbt: "..."`,  `target: "..."`, `type: "..."`} <br></br><br>convert -> {`nbt: "..."`, `return: "<#DATA_TYPES>"`,  `target: "..."`, `type: "..."`}</br> <br></br><br>export -> {`from: <...\|{#/DATA_SELECTORS}>`, `to: {<#EXPORT_SELECTORS>}`}</br> <br></br><br>import -> {`from: {<#IMPORT_SELECTORS>}`, `to: {<#/DATA_SELECTORS>}`}</br> <br></br><br>integer/... -> {`nbt: "..."`, `value: ...`, `target: "..."`, `type: "..."`}</br><br>integer/restrict -> {`nbt: "..."`, `range: <{max: ..., min: ...}\|[..., ...]>`, `target: "..."`, `type: "..."`}</br><br>integer/square & int/square_root -> {`nbt: "..."`, `target: "..."`, `type: "..."`}</br> <br></br><br>player -> {`action: "<#/DATA_ACTIONS>"`, `nbt: "..."`, `value: ...`}</br> <br></br><br>trim -> {`nbt: ["..."]`, `target: "..."`, `type: "..."`}</br> |
 </details>
 
 <details>
@@ -345,7 +345,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:command/`set_<count\|damage>` | Modifies the <count\|damage> of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `slot: "..."`, `target: "..."`, `type: "..."`, `value: ...`} |
+| `1.21.5+` | `v1.9.0+` | data_api:command/`set_<count\|damage>` | Modifies the <count\|damage> of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `slot: "..."`, `target: "..."`, `type: "..."`, `value: ...`} |
 </details>
 
 <details>
@@ -353,7 +353,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | data_api:entity/villager/`append_trade` | Adds [items](https://minecraft.wiki/w/Item) to a villager's trade pool `(custom items too)` <br></br><br>`#TRADE_DATA` uses the following values:</br><br>`buy: <"..."\|{...}\|[...]>`, `buyB: <"..."\|{...}> (optional)`, `sell: <"..."\|{...}>`, `/ALL_OTHER_TRADE_DATA`</br> | {`trade: {<#TRADE_DATA>}`, `villager: "..."`} |
+| `1.21.5+` | `v1.9.0+` | data_api:entity/villager/`append_trade` | Adds [items](https://minecraft.wiki/w/Item) to a villager's trade pool `(custom items too)` <br></br><br>`#TRADE_DATA` uses the following values:</br><br>`buy: <"..."\|{...}\|[...]>`, `buyB: <"..."\|{...}> (optional)`, `sell: <"..."\|{...}>`, `/ALL_OTHER_TRADE_DATA`</br> | {`trade: {<#TRADE_DATA>}`, `villager: "..."`} |
 </details>
 
 <details>
@@ -394,7 +394,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.17 to 1.20.2` | `v0.2` | dev:set_nbt/display/color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
 | `1.20.5 to 1.21.5` | `v1.5.0 to v1.8.5` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
-| `1.21.6+` | `v1.9.0+` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[trim](https://minecraft.wiki/w/Smithing_Template) colors |
+| `1.21.5+` | `v1.9.0+` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[trim](https://minecraft.wiki/w/Smithing_Template) colors |
 </details>
 
 <details>
@@ -404,7 +404,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.0 to v0.2` | dev:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
 | `1.20.2 to 1.21.5` | `v1.3.0 to v1.8.5` | data_api:set_count/`<add\|remove\|set>`_`...` | Adds, removes, or sets an [item](https://minecraft.wiki/w/Item)'s `count` nbt |
-| `1.21.6+` | `v1.9.0+` | REMOVED | Made redundant by function: `data_api:command/set_count` |
+| `1.21.5+` | `v1.9.0+` | REMOVED | Made redundant by function: `data_api:command/set_count` |
 </details>
 
 <details>
@@ -488,7 +488,7 @@ Notes:
 | MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
 | `1.21.4+` | `v1.8.3+` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `checked: <true\|false>`, `cooldown: ... (use)`, `disable_riding: true`, `max_uses: ...`, `use_type: "..."`, `swap_id: ...`</br> |
-| `1.21.6+` | `v1.9.0+` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `checked: <true\|false>`, `cooldown: ... (use)`, `dismount: true`, `max_uses: ...`, `use_type: "..."`, `swap_id: ...`</br> |
+| `1.21.5+` | `v1.9.0+` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `checked: <true\|false>`, `cooldown: ... (use)`, `dismount: true`, `max_uses: ...`, `use_type: "..."`, `swap_id: ...`</br> |
 
 </details>
 
@@ -642,7 +642,7 @@ Notes:
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.21.6` | `v1.9.0+` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `revived`</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `player_slept`, `revived`</br> |
 </details>
 
 
@@ -654,7 +654,7 @@ Notes:
 
 | MC Version | DP Update | Name | Path | Description | Macro Args |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.21.6+` | `v1.9.0+` | global:store | components[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<#/DATA_TYPES>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`}
+| `1.21.5+` | `v1.9.0+` | global:store | components[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<#/DATA_TYPES>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`}
 </details>
 
 <details>
@@ -666,7 +666,7 @@ Notes:
 | `1.21` | `v1.6.0` | data_api:store | ENTITY.`<#ENTITY_TYPES>`[...].`function` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`dead ("minecraft:player" only)`, `level_up ("#minecraft:villagers" only)`, `loadup`, `glow_item_frame ("#minecraft:item_frames" only)`, `item_frame ("#minecraft:item_frames" only)`, `revived ("minecraft:player" only)`, `villager ("#minecraft:villagers" only)`, `wandering_trader ("#minecraft:villagers" only)` | #ENTITY_TYPES:</br><br>`"minecraft:item"`, `"#minecraft:item_frames"`, `"minecraft:player"`, `"#minecraft:villagers"`</br> |
 | `1.21 to 1.21.4` | `v1.6.1 to v1.8.4` | data_api:store | ENTITY.`<#ENTITY_TYPES>`[...].`function` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`dead (player only)`, `level_up (villager only)`, `loadup`, `revived (player only)`</br> | #ENTITY_TYPES:</br><br>`"minecraft:item"`, `"minecraft:item_frame"`, `"minecraft:glow_item_frame"`, `"minecraft:player"`, `"minecraft:villager"`, `"minecraft:wandering_trader"`</br> |
 | `1.21.5` | `v1.8.5` | data_api:store | entities.`<#ENTITY_TYPES>`[...].`function` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`dead (player only)`, `level_up (villager only)`, `revived (player only)`</br> | #ENTITY_TYPES:</br><br>`"minecraft:player"`, `"minecraft:villager"`</br> |
-| `1.21.6+` | `v1.9.0+` | data_api:store | villager_level_up[...].`function` | Sets an array of functions to be run by a [villager](https://minecraft.wiki/Villager) when it levels up |
+| `1.21.5+` | `v1.9.0+` | data_api:store | villager_level_up[...].`function` | Sets an array of functions to be run by a [villager](https://minecraft.wiki/Villager) when it levels up |
 </details>
 
 
@@ -734,6 +734,7 @@ Notes:
 | `1.21_v1.8.3` | `Apr-13th-2025` | **BUGS:**<br>Fixed `book` tag not playing sound when added to `chiseled_bookshelf` • fixed `crafting_station` `displays` disappearing • fixed `crafting_station` `interactions` disappearing when next to eachother • fixed `crafting_station` being unable to be `interacted` with</br> <br></br><br>**ENTITIES:**</br><br>Updated `block_entities`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `raycast`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `craftable_on` • updated `item_commands`: added `[equip, player_hurt]`, merged `[attack, consume, drop, tick, use]`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `item.hand_used` • updated `item.slot_used`</br> |
 | `1.21_v1.8.4` | `May-7th-2025` | Fixed `item_command` triggers: [`"data_api:dropped_item"`, `"minecraft:tick"`] • fixed function `command/apply_damage` ignoring `"minecraft:max_damage"` component • fixed function `command/calculate` mode operation |
 | `1.21_v1.8.5` | `May-12th-2025` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**BUGS:**</br><br>Fixed `composter` not being able to be interacted with</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `modify_player_data` • updated `run_command/...`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_mobs`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `compostable`</br> <br></br><br>**OBJECTIVES:**</br><br>Removed `match.Brightness`</br> <br></br><br>**PREDICATES:**</br><br>Removed `attributes/...`</br> <br></br><br>**STORAGES:**</br><br>Updated `data_api:store` entities</br> |
+| `1.21_v1.9.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Added </br><br></br>Added `data_api:command/modify_data/...`, `data_api:command/set_count`, `data_api:command/set_damage`, `data_api:entity/villager/append_trade`, add `global:give`</br><br>Updated `data_api:command/calculate` and `data_api:command/run_command/...`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Rmoved `set_count/...`</br><br>Updated `function/dye_randomly` and `function/set_color/...`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**PREDICATES:**</br><br>Added `data_api:trigger/...`</br> <br></br><br>**STORAGES:**<br>Added `global:store`</br><br>Updated `data_api:store`</br> |
 </details>
 
 
