@@ -215,6 +215,8 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.4.4` | `Feb-28th-2025` | Fixed bug with `wooden and stone tool` recipes |
 | `1.21_v1.4.5` | `May-31st-2025` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**BLOCKS:**</br><br>`Bookshelves` now drop when mined with an axe • chiseled_bookshelves now drop when mined with an axe</br> <br></br><br>**RECIPES:**</br><br>Added 1.21.6 `lead` backport  •  added 1.21.6 `saddle` backport</br><br>Updated `gravel` from stonecutting</br> <br></br><br>**TAGS:**</br><br>Updated `stone_crafting_materials`</br> |
 | `1.21_v1.4.6` | `June-26th-2025` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**RECIPES:**</br><br>Updated `Ghast Harness` recipe</br> |
+| `1.21_v1.5.0` | `TBA` | **RECIPES:**<br>Added `Carpets to Blocks` • added `Dead Bush`, `Short Dry Grass`, `Tall Dry Grass` from smelting • added `Painting` to data variants</br><br>Updated `Black Dye`, `Gray Dye`, `Green Dye`, `Magenta Dye`, `Red Dye`, `Redstone Comparator`, `Redstone Repeater`, `Stonecutter`, and `Yellow Dye` |
+| `1.21_v1.5.1` | `TBA` | Updated to Minecraft `1.21.7` |
 </details>
 
 
