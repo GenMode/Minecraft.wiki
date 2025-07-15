@@ -44,7 +44,7 @@ Material blocks are normally a storage item as they can be crafted between their
 <details>
 <summary> Data Variants </summary>
 
-The following is a list of items that can be modified in the stonecutter
+The following is a list of items that can be modified in the [stonecutter](https://minecraft.wiki/w/Painting)
 
 | Recipes Available |
 | :-: |
