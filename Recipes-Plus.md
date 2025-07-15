@@ -42,6 +42,16 @@ Material blocks are normally a storage item as they can be crafted between their
 </details>
 
 <details>
+<summary> Data Variants </summary>
+
+The following is a list of items that can be modified in the stonecutter
+
+| Recipes Available |
+| :-: |
+| [![](https://i.imgur.com/GgjMHXI.png "Armor Stand")](https://minecraft.wiki/w/Armor_Stand) [![](https://i.imgur.com/Plui22p.png "Painting")](https://minecraft.wiki/w/Painting) |
+</details>
+
+<details>
 <summary> Dyes </summary>
 
 Many recipes have now been added to dyes so that you can mix more together as well as 1.20's universal dyeing being backported so it can be used in earlier versions.
@@ -163,7 +173,7 @@ The following is a list of previously uncraftable items that now have been given
 
 | Type | Recipes Available |
 | :-: | :-:
-| `Crafting` | [![](https://i.imgur.com/GgjMHXI.png "Armor Stand")](https://minecraft.wiki/w/Armor_Stand) [![](https://i.imgur.com/rQeXpWX.png "Brown Mushroom Block")](https://minecraft.wiki/w/Mushroom_Block) [![](https://i.imgur.com/FUtxAPb.png "Bundle")](https://minecraft.wiki/w/Bundle) [![](https://i.imgur.com/2hmjkT4.png "Cobweb")](https://minecraft.wiki/w/Cobweb) [![](https://i.imgur.com/YOERukg.png "Coral Blocks")](https://minecraft.wiki/w/Coral_Block) [![](https://i.imgur.com/Fo0ekM1.png "Chainmail Boots")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/mMf4r5a.png "Chainmail Chestplate")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/lFDrnrp.png "Chainmail Helmet")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/L8zOBVu.png "Chainmail Leggings")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/6C1fMwZ.png "Diamond Horse Armor")](https://minecraft.wiki/w/Horse_Armor) [![](https://i.imgur.com/vnaChbz.png "Flint")](https://minecraft.wiki/w/Flint) [![](https://i.imgur.com/gYLc1hJ.png "Golden Horse Armor")](https://minecraft.wiki/w/Horse_Armor) [![](https://i.imgur.com/fTGw6Rd.png "Iron Horse Armor")](https://minecraft.wiki/w/Horse_Armor) [![](https://i.imgur.com/okSuB3e.png "Red Mushroom Block")](https://minecraft.wiki/w/Mushroom_Block) [![](https://i.imgur.com/ONv8qmT.png "Saddle")](https://minecraft.wiki/w/Saddle) |
+| `Crafting` | [![](https://i.imgur.com/rQeXpWX.png "Brown Mushroom Block")](https://minecraft.wiki/w/Mushroom_Block) [![](https://i.imgur.com/FUtxAPb.png "Bundle")](https://minecraft.wiki/w/Bundle) [![](https://i.imgur.com/2hmjkT4.png "Cobweb")](https://minecraft.wiki/w/Cobweb) [![](https://i.imgur.com/YOERukg.png "Coral Blocks")](https://minecraft.wiki/w/Coral_Block) [![](https://i.imgur.com/Fo0ekM1.png "Chainmail Boots")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/mMf4r5a.png "Chainmail Chestplate")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/lFDrnrp.png "Chainmail Helmet")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/L8zOBVu.png "Chainmail Leggings")](https://minecraft.wiki/w/Armor) [![](https://i.imgur.com/6C1fMwZ.png "Diamond Horse Armor")](https://minecraft.wiki/w/Horse_Armor) [![](https://i.imgur.com/vnaChbz.png "Flint")](https://minecraft.wiki/w/Flint) [![](https://i.imgur.com/gYLc1hJ.png "Golden Horse Armor")](https://minecraft.wiki/w/Horse_Armor) [![](https://i.imgur.com/fTGw6Rd.png "Iron Horse Armor")](https://minecraft.wiki/w/Horse_Armor) [![](https://i.imgur.com/okSuB3e.png "Red Mushroom Block")](https://minecraft.wiki/w/Mushroom_Block) [![](https://i.imgur.com/ONv8qmT.png "Saddle")](https://minecraft.wiki/w/Saddle) |
 | `Smelting` | [![](https://i.imgur.com/tIpPxkc.png "Block of Copper")](https://minecraft.wiki/w/Block_of_Copper) [![](https://i.imgur.com/Z1a9gUY.png "Block of Gold")](https://minecraft.wiki/w/Block_of_Gold) [![](https://i.imgur.com/krAGnd8.png "Block of Iron")](https://minecraft.wiki/w/Block_of_Iron) |
 </details>
 
