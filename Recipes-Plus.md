@@ -19,7 +19,14 @@ If you would like a compatibility added please request it on my [issue tracker](
 
 *Projects with added compatibility*
 </details>
+<details>
+<summary> Special Thanks </summary>
 
+| Suggested Some Ideas |
+| :-: |
+| [![](https://i.imgur.com/SatTon3.png "Nieadni (Modrinth)")](https://modrinth.com/user/Nieadni) |
+</details>
+<br>
 
 
 <br></br>
