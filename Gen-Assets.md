@@ -87,6 +87,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.20_v0.3.2` | `May-24th-2025` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `1.21_v0.3.3` | `Jun-18th-2025` | Added resources for [Wardrobe](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.21_v0.3.4` | `Jun-21st-2025` | Added resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
+| `1.21_v0.3.5` | `Jul-16th-2025` | Updated resources for [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) |
 </details>
 
 
