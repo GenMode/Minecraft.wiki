@@ -71,6 +71,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.7.1` | `Jun-7th-2025` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**RECIPES:**</br><br>Updated `Leather` • updated `Iron Ingot`</br> |
 | `1.21_v1.7.2` | `Jul-4th-2025` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**RECIPES:**</br><br>Updated `Ghast Tear`, `Glass`, `Leather`, `Soul Sand`, and `Wool` salvaging |
 | `1.21_v1.7.3` | `TBA` | Updated to Minecraft `1.21.7` |
+| `1.21_v1.7.4` | `TBA` | Updated to Minecraft `1.21.8` |
 </details>
 
 
