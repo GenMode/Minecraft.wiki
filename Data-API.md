@@ -736,6 +736,7 @@ Notes:
 | `1.21_v1.8.5` | `May-12th-2025` | **MISC:**<br>Updated to Minecraft `1.21.5`</br> <br></br><br>**BUGS:**</br><br>Fixed `composter` not being able to be interacted with</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `modify_player_data` • updated `run_command/...`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_mobs`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `compostable`</br> <br></br><br>**OBJECTIVES:**</br><br>Removed `match.Brightness`</br> <br></br><br>**PREDICATES:**</br><br>Removed `attributes/...`</br> <br></br><br>**STORAGES:**</br><br>Updated `data_api:store` entities</br> |
 | `1.21_v1.9.0` | `Jun-16th-2025` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Added </br><br></br>Added `data_api:command/modify_data/...`, `data_api:command/set_count`, `data_api:command/set_damage`, `data_api:entity/villager/append_trade`, add `global:give`</br><br>Updated `data_api:command/calculate` and `data_api:command/run_command/...`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Rmoved `set_count/...`</br><br>Updated `function/dye_randomly` and `function/set_color/...`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**PREDICATES:**</br><br>Added `data_api:trigger/...`</br> <br></br><br>**STORAGES:**<br>Added `global:store`</br><br>Updated `data_api:store`</br> |
 | `1.21_v1.9.1` | `TBA` | Updated to Minecraft `1.21.7` |
+| `1.21_v1.9.2` | `TBA` | Updated to Minecraft `1.21.8` |
 </details>
 
 
