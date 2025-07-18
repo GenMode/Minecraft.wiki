@@ -224,6 +224,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.4.6` | `June-26th-2025` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**RECIPES:**</br><br>Updated `Ghast Harness` recipe</br> |
 | `1.21_v1.5.0` | `TBA` | **RECIPES:**<br>Added `Carpets to Blocks` • added `Dead Bush`, `Short Dry Grass`, `Tall Dry Grass` from smelting • added `Painting` to data variants</br><br>Updated `Black Dye`, `Gray Dye`, `Green Dye`, `Magenta Dye`, `Red Dye`, `Redstone Comparator`, `Redstone Repeater`, `Stonecutter`, and `Yellow Dye` |
 | `1.21_v1.5.1` | `TBA` | Updated to Minecraft `1.21.7` |
+| `1.21_v1.5.2` | `TBA` | Updated to Minecraft `1.21.8` |
 </details>
 
 
