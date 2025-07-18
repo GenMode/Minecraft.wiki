@@ -118,6 +118,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v2.0.6` | `May-17th-2025` | Added compatability with `Tensura: Reincarnated`<br>Updated compatability with `Cobblemon` • updated compatability with `HyliaCraft` • updated compatability with `New World` |
 | `1.21_v2.0.7` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.0` |
 | `1.21_v2.0.8` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.1` |
+| `1.21_v2.0.9` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.2` |
 </details>
 
 
