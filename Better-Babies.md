@@ -56,7 +56,7 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `v0.6` | /function gen_baby:settings | Summons `settings book` | |
 | `v0.6.1 to v0.6.2` | /function settings:better_babies | Summons `settings book` | |
 | `v0.7.0 to v0.7.16` | /function gamerule:better_babies/baby_`<mob>` | Toggles a `baby mob`'s model | {`set: "<true\|false>"`} |
-| `v0.7.17+` | `/function gamerule:better_babies` | Toggles a `baby mob`'s model | {`set: "<true\|false>"`, `type: "baby_"`} |
+| `v0.7.17+` | `/function gamerule:better_babies` | Toggles a `baby mob`'s model | {`set: "<true\|false>"`, `type: "baby_<mob>"`} |
 </details>
 
 <details open>
