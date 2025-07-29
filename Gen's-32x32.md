@@ -3,7 +3,7 @@
 
 | Gen's 32x32 |
 | :-: |
-| [![](https://i.imgur.com/6Ry6B0S.png "Title card for Gen's 32x32")](https://i.imgur.com/897SGZ8.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `October 9h, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.0.3](https://modrinth.com/project/eOoqH4J0/version/0.0.3)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.12](https://minecraft.wiki/w/Java_Edition_1.12) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [CurseForge](https://www.curseforge.com/minecraft/texture-packs/gens-32x32)</br><br>• [Modrinth](https://modrinth.com/project/eOoqH4J0)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-32x32/)</br> |
+| [![](https://i.imgur.com/6Ry6B0S.png "Title card for Gen's 32x32")](https://i.imgur.com/897SGZ8.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `October 9h, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.0.4](https://modrinth.com/project/eOoqH4J0/version/0.0.4)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.12](https://minecraft.wiki/w/Java_Edition_1.12) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [CurseForge](https://www.curseforge.com/minecraft/texture-packs/gens-32x32)</br><br>• [Modrinth](https://modrinth.com/project/eOoqH4J0)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-32x32/)</br> |
 
 Since I've made a lot of resourcepacks for personal use over the years and have done item textures for a number of mods I thought it was time to make one of these to release to the public.
 
@@ -81,7 +81,7 @@ Some items are uniquely placed when in a player's head slot
 | `1.21_v0.0.1` | `Feb-18th-2025` | Added `font` textures |
 | `1.21_v0.0.2` | `Jun-14th-2025` | **MISC:**</br><br>Made compatible with Minecraft `1.21.5`</br> <br></br><br>**GUI:**</br><br>Updated `Inventory` • updated `Villager`</br> <br></br><br>**ITEMS:**</br><br>Updated `Disc Fragment` • updated `Eggs` • updated `Magma Cream` • updated `Music Disc` • updated `Phantom Membrane` • updated `Slime Ball` |
 | `1.21_v0.0.3` | `Jul-23th-2025` | **MISC:**<br></br><br>Added `Enchantment Glint` textures</br> <br></br><br>**GUI:**</br><br>Added `Crosshair`, `Horse`, `Hotbar`, and `Tooltip` textures</br><br>Updated `Villager`</br> <br></br><br>**ITEMS:**</br><br>Updated `Banner Patterns`</br><br>Updated `Arrow`, `Axe`, `Bamboo`, `Button`, `Fishing Rod`, `Ghast Tear`, `Ride Stick`, and `Sword` models</br> |
-| `1.21_v0.0.4` | `TBA` | **BLOCKS:**<br>Added `Bone Block` and `Breaking` textures</br> <br></br><br>**ITEMS:**</br><br>Updated `Bamboo` texture</br> |
+| `1.21_v0.0.4` | `Jul-29th-2025` | **BLOCKS:**<br>Added `Bone Block` and `Breaking` textures</br> <br></br><br>**ITEMS:**</br><br>Updated `Bamboo` texture</br> |
 </details>
 
 
