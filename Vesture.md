@@ -92,7 +92,7 @@ From update `v1.3.0` and onward mobs will have a `1%` chance to spawn with rando
 | [![](https://i.imgur.com/IeJ7Ojr.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Shepherd](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | [![](https://i.imgur.com/QUNi0Vg.png "Snow Hat (dyeable)")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Snow](https://minecraft.wiki/w/Villager#Professions) | 5 |
 | [![](https://i.imgur.com/nbXGj7B.png "Swamp Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Swamp](https://minecraft.wiki/w/Villager#Professions) | 5 |
-| [![](https://i.imgur.com/8rqIBXy.png "Wandering Trader's Hood")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x20 | [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | N/A |
+| [![](https://i.imgur.com/8rqIBXy.png "Wandering Trader's Hood")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x20 | [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | |
 | [![](https://i.imgur.com/qtvshKT.png "Weaponsmith's Eye Patch")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Weaponsmith](https://minecraft.wiki/w/Villager#Professions) | 5 |
 
 </details>
