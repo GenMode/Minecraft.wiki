@@ -110,7 +110,7 @@ From update `v1.3.0` and onward mobs will have a `1%` chance to spawn with rando
 | Legs | [![](https://i.imgur.com/oGbALVc.png "Barbarian Shorts (dyeable)")](https://i.imgur.com/qccXZTt.png)[![](https://i.imgur.com/66Fr6K3.png "Barbarian Shorts (dyeable)")](https://i.imgur.com/KdmRPz3.png) |
 | Feet | |
 | Hand | [![](https://i.imgur.com/mfdUmts.png "Arm Guard")](https://i.imgur.com/tBbzTaV.png)[![](https://i.imgur.com/UsHnOc3.png "Arm Guard (in hand)")](https://i.imgur.com/fVysQZu.png), [![](https://i.imgur.com/0EvWhIs.png "Bracelet")](https://i.imgur.com/68aKoo3.png)[![](https://i.imgur.com/AG34Y7v.png "Bracelet (in hand)")](https://i.imgur.com/tRkEoPN.png), [![](https://i.imgur.com/4KuztyA.png "Cuff")](https://i.imgur.com/OEyGQZr.png)[![](https://i.imgur.com/DMsw0aP.png "Cuff (in hand)")](https://i.imgur.com/RJzCNrn.png), [![](https://i.imgur.com/1sbSWSe.png "Gauntlet")](https://i.imgur.com/NsPNxiu.png)[![](https://i.imgur.com/hBuDwhL.png "Gauntlet (in hand)")](https://i.imgur.com/JODuza6.png), [![](https://i.imgur.com/JVAXoIq.png "Knuckle")](https://i.imgur.com/7sCEFA0.png)[![](https://i.imgur.com/Cq42dIi.png "Knuckle (in hand)")](https://i.imgur.com/MOnYpb0.png), [![](https://i.imgur.com/YsfmmTY.png "Wrist-Recovery Compass")](https://i.imgur.com/b8iqEbn.png)[![](https://i.imgur.com/ssgM4yF.png "Wrist-Recovery Compass (in hand)")](https://i.imgur.com/EzKJeWO.png), [![](https://i.imgur.com/ZnHhEEP.png "Wristcompass")](https://i.imgur.com/zKlX2XV.png)[![](https://i.imgur.com/2rM0DE9.png "Wristcompass (in hand)")](https://i.imgur.com/OeUASQS.png), [![](https://i.imgur.com/3mrfrWf.png "Wristwatch")](https://i.imgur.com/JOzVMus.png)[![](https://i.imgur.com/bUVnQDs.png "Wristwatch (in hand)")](https://i.imgur.com/Q7PlF54.png) |
-| Other | [![](https://i.imgur.com/Tnm5vBB.png "Jeweling Hammer")](https://i.imgur.com/mFY4Tks.png) [![](https://i.imgur.com/WG2aPiD.png "Sewing Needle")](https://i.imgur.com/15SaG4Y.png) |
+| Other | [![](https://i.imgur.com/jdsZCJs.png "Copper Jeweling Hammer")](https://i.imgur.com/p8LJdio.png)[![](https://i.imgur.com/PAPFFmi.png "Copper Hand Mirror")](https://i.imgur.com/8dDirt1.png)[![](https://i.imgur.com/Tnm5vBB.png "Jeweling Hammer")](https://i.imgur.com/mFY4Tks.png)[![](https://i.imgur.com/WG2aPiD.png "Sewing Needle")](https://i.imgur.com/15SaG4Y.png) |
 </details>
 
 <br></br>
@@ -119,9 +119,11 @@ From update `v1.3.0` and onward mobs will have a `1%` chance to spawn with rando
 <details open>
 <summary> Crafting </summary>
 
-| Jeweling Hammer [v1.1.0+] | Sewing Needle [v1.0.0+] |
-| :-: | :-: |
-| [![](https://i.imgur.com/rFP5x8g.png "Jeweling Hammer recipe [v1.1.0+]")](https://i.imgur.com/DA5lolc.png) | [![](https://i.imgur.com/I0jqJsC.png "Sewing Needle recipe [v1.0.0+]")](https://i.imgur.com/EuBt7Gc.png) |
+| Output | Recipe | Description |
+| :-: | :-: | :- |
+| [![](https://i.imgur.com/jdsZCJs.png "Copper Jeweling Hammer [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) [![](https://i.imgur.com/Tnm5vBB.png "Jeweling Hammer [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/nK3FUNj.png "Jeweling Hammer recipe")](https://i.imgur.com/VCy65Wb.png) | Used in [jeweling](https://github.com/GenMode/Minecraft/wiki/Vesture#recipes) |
+| [![](https://i.imgur.com/PAPFFmi.png "Copper Hand Mirror [v1.5.0]+")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/jzDwLtA.png "Hand Mirror recipe")](https://i.imgur.com/3itGOmp.png) | Used in applying [cosmetics](https://github.com/GenMode/Minecraft/wiki/Vesture#recipes) |
+| [![](https://i.imgur.com/WG2aPiD.png "Sewing Needle [v1.0.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/GR2an8m.png "Sewing Needle recipe")](https://i.imgur.com/hlyONT0.png) | Used in [sewing](https://github.com/GenMode/Minecraft/wiki/Vesture#recipes) |
 </details>
 
 <details>
