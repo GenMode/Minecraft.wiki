@@ -116,6 +116,14 @@ From update `v1.3.0` and onward mobs will have a `1%` chance to spawn with rando
 <br></br>
 ### Recipes
 
+<details>
+<summary> Cosmetics </summary>
+
+As of version `1.5.0+` cosmetics can be added to armor. Place a [hand mirror](https://github.com/GenMode/Minecraft/wiki/Vesture#items) on top of an [enchanting table](https://minecraft.wiki/w/Enchanting_Table) along with an armor item and a cosmetic item then `shift + right-click` to apply a cosmetic. Once applied, the armor's icon should stay the same but when worn it will take on the visual texture/model of the cosmetic item. Alternatively you can add glass to make the armor appear invisible when worn.
+
+To remove a cosmetic just place it back on the [enchanting table](https://minecraft.wiki/w/Enchanting_Table) with a [hand mirror](https://github.com/GenMode/Minecraft/wiki/Vesture#items) and `shift + right-click`
+</details>
+
 <details open>
 <summary> Crafting </summary>
 
