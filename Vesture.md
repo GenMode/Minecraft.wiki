@@ -141,7 +141,6 @@ To remove a cosmetic just place it back on the [enchanting table](https://minecr
 <summary> Jeweling </summary>
 
 To sew place a [jeweling hammer](https://github.com/GenMode/Minecraft/wiki/Vesture#items) on top of a [smithing table](https://minecraft.wiki/w/Smithing_Table) along with ingredients for the item you want. Then `sneak`+`interact` to select the desired output.
-
 | Output | Recipe | Cost | Details |
 | :-: | :-: | :-: | :- |
 | [![](https://i.imgur.com/PGioGUa.png "Circle Framed Glasses [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/Rvq3b3q.png "Framed Glasses [V1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/VCjyQli.png "Goggles [v1.2.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/IvckQJY.png "Thick Framed Glasses [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/hQmyw5n.png "Thin Framed Glasses [v1.1.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/r0SfymX.png "Glasses")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) + [![](https://i.imgur.com/rJU2pnB.png "#ingots")](https://minecraft.wiki/w/Ingot) or [![](https://i.imgur.com/HdaEyxQ.png "#glowstone_or_sea_lantern [v1.3.0+]")](https://minecraft.wiki/w/Light#Light-emitting_blocks) | | |
