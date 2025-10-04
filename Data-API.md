@@ -739,6 +739,7 @@ Notes:
 | `1.21_v1.9.0` | `Jul-16th-2025` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**ENTITIES:**</br><br>Updated `custom_mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Added </br><br></br>Added `data_api:command/modify_data/...`, `data_api:command/set_count`, `data_api:command/set_damage`, `data_api:entity/villager/append_trade`, add `global:give`</br><br>Updated `data_api:command/calculate` and `data_api:command/run_command/...`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Rmoved `set_count/...`</br><br>Updated `function/dye_randomly` and `function/set_color/...`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**PREDICATES:**</br><br>Added `data_api:trigger/...`</br> <br></br><br>**STORAGES:**<br>Added `global:store`</br><br>Updated `data_api:store`</br> |
 | `1.21_v1.9.1` | `Jul-24th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.9.2` | `Jul-30th-2025` | Updated to Minecraft `1.21.8` |
+| `1.21_v1.9.3` | `TBA` | **FUNCTIONS:**</br><br>Updated `modify_data`</br> <br></br><br>**SETTINGS:**</br><br>Updated `debug_mode`</br> |
 </details>
 
 
