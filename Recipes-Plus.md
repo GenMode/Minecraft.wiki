@@ -225,7 +225,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.5.0` | `Jul-23rd-2025` | **RECIPES:**<br>Added `Carpets to Blocks` • added `Dead Bush`, `Short Dry Grass`, `Tall Dry Grass` from smelting • added `Painting` to data variants</br><br>Updated `Black Dye`, `Gray Dye`, `Green Dye`, `Magenta Dye`, `Red Dye`, `Redstone Comparator`, `Redstone Repeater`, `Stonecutter`, and `Yellow Dye` |
 | `1.21_v1.5.1` | `Jul-27th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.5.2` | `Aug-9th-2025` | Updated to Minecraft `1.21.8` |
-| `1.21_v1.6.0` | `TBA` | **COMPATABILITY:**<br>Updated to Minecraft `1.21.9`</br> <br></br><br>**RECIPES:**</br><br>updated `data_variants`, `elytra_fortifying`, `environmental_crafting`, `expanded_stonecutting`, `material_consistency`, and `smelting`</br> |
+| `1.21_v1.6.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.9`</br> <br></br><br>**RECIPES:**</br><br>updated `data_variants`, `elytra_fortifying`, `environmental_crafting`, `expanded_stonecutting`, `material_consistency`, and `smelting`</br> |
 </details>
 
 
