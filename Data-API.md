@@ -740,6 +740,7 @@ Notes:
 | `1.21_v1.9.1` | `Jul-24th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.9.2` | `Jul-30th-2025` | Updated to Minecraft `1.21.8` |
 | `1.21_v1.9.3` | `Oct-4-2025` | **FUNCTIONS:**</br><br>Updated `modify_data`</br> <br></br><br>**SETTINGS:**</br><br>Updated `debug_mode`</br> |
+| `1.21_v1.9.4` | `TBA` | Updated to Minecraft `1.21.9` |
 </details>
 
 
