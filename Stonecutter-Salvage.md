@@ -72,6 +72,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.7.2` | `Jul-4th-2025` | **MISC:**<br>Updated to Minecraft `1.21.6`</br> <br></br><br>**RECIPES:**</br><br>Updated `Ghast Tear`, `Glass`, `Leather`, `Soul Sand`, and `Wool` salvaging |
 | `1.21_v1.7.3` | `Jul-28th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.7.4` | `Aug-13th-2025` | Updated to Minecraft `1.21.8` |
+| `1.21_v1.8.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.8`</br> <br></br><br>**RECIPES:**</br><br>Added `Carved Pumpkin` and `Copper Nugget` to salvaging</br><br></br><br>Updated `Chest`, `Copper Ingot`, `Iron Block`, and `Iron Ingot` salvaging |
 </details>
 
 
