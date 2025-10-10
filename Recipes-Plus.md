@@ -226,6 +226,7 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.5.1` | `Jul-27th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.5.2` | `Aug-9th-2025` | Updated to Minecraft `1.21.8` |
 | `1.21_v1.6.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.9`</br> <br></br><br>**RECIPES:**</br><br>updated `data_variants`, `elytra_fortifying`, `environmental_crafting`, `expanded_stonecutting`, `material_consistency`, and `smelting`</br> |
+| `1.21_v1.6.1` | `TBA` | Updated to Minecraft `1.21.10` |
 </details>
 
 
