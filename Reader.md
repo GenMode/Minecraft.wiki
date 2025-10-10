@@ -122,6 +122,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v2.0.10` | `Aug-30th-2025` | Misc bug fixes |
 | `1.21_v2.0.11` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.3` |
 | `1.21_v2.0.12` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.4` |
+| `1.21_v2.0.13` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.5` |
 </details>
 
 
