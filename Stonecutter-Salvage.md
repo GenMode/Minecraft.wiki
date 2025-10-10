@@ -73,6 +73,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.7.3` | `Jul-28th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.7.4` | `Aug-13th-2025` | Updated to Minecraft `1.21.8` |
 | `1.21_v1.8.0` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.8`</br> <br></br><br>**RECIPES:**</br><br>Added `Carved Pumpkin` and `Copper Nugget` to salvaging</br><br></br><br>Updated `Chest`, `Copper Ingot`, `Iron Block`, and `Iron Ingot` salvaging |
+| `1.21_v1.8.1` | `TBA` | Updated to Minecraft `1.21.10` |
 </details>
 
 
