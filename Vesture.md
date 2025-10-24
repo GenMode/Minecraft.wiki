@@ -255,6 +255,7 @@ To sew place a [sewing needle](https://github.com/GenMode/Minecraft/wiki/Vesture
 | `1.21_v1.4.1` | `Sep-20th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.6.3` |
 | `1.21_v1.4.2` | `TBA` | **COMPATIBILITY:**<br></br>Made compatible with [Cobblemon](https://cobblemon.com/en)</br> <br></br><br></br>**ITEMS:**</br><br>Added `Brendan's Hat`, `Calem's Hat`, `Dawn's Hat`, `Elio's Hat`, `Ethan's Hat`, `Floran's Hat`, `Gloria's Hat`, `Hilda's Hat`, `Juliana's Hat`, `Leaf's Hat`, `Lucas' Hat`, `Lyra's Hat`, `Lyra's Hat`, `May's Hat`, `Nate's Hat`, `Red's Hat`, `Rosa's Hat`, `Selene's Hat`, `Serena's Hat`, and `Victor's Hat`</br> <br></br><br>**RECIPES:**</br><br>Added `Brendan's Hat`, `Calem's Hat`, `Dawn's Hat`, `Elio's Hat`, `Ethan's Hat`, `Floran's Hat`, `Gloria's Hat`, `Hilda's Hat`, `Juliana's Hat`, `Leaf's Hat`, `Lucas' Hat`, `Lyra's Hat`, `Lyra's Hat`, `May's Hat`, `Nate's Hat`, `Red's Hat`, `Rosa's Hat`, `Selene's Hat`, `Serena's Hat`, and `Victor's Hat` to sewing</br> |
 | `1.21_v1.4.3` | `TBA` | **COMPATIBILITY:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.7.1`</br> <br></br><br>**ITEMS:**</br><br>Hats now have `armor` values and `durability`</br> |
+| `1.21_v1.5.0` | `TBA` | `TBA` |
 </details>
 
 
