@@ -573,7 +573,8 @@ Notes:
 | MC Versions | DP Update | Objective | Description |
 | :-: | :-: | :- | :- |
 | `1.17 to 1.20.2` | `v0.0 to v0.2` | dev.SetLight | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
-| `1.20.2+` | `v1.3.0+` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
+| `1.20.2 to 1.21.10` | `v1.3.0 to v1.9.5` | set.Light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
+| `1.21.9+` | `v1.9.6+` | set.light | Set a [light block](https://minecraft.wiki/w/Light_Block) where the entity is standing <br>Light level depends on the score</br> |
 </details>
 
 
@@ -643,7 +644,7 @@ Notes:
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.21.5 to 1.21.10` | `v1.9.0 to v1.9.6` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `player_slept`, `revived`</br> |
+| `1.21.5 to 1.21.10` | `v1.9.0 to v1.9.5` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `player_slept`, `revived`</br> |
 | `1.21.9+` | `v1.9.6+` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`N/A`</br> |
 </details>
 
