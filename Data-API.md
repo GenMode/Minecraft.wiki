@@ -643,7 +643,8 @@ Notes:
 
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
-| `1.21.5+` | `v1.9.0+` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `player_slept`, `revived`</br> |
+| `1.21.5 to 1.21.10` | `v1.9.0 to v1.9.6` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`dead`, `player_slept`, `revived`</br> |
+| `1.21.9+` | `v1.9.6+` | data_api:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`N/A`</br> |
 </details>
 
 
