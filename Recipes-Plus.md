@@ -157,7 +157,7 @@ If you mix a Pottery Sherd with 4 bricks in the crafting table you can duplicate
 <summary> Salvaging </summary>
 
 Notes:
-- In `v2.0.0+` resource salvaging from [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) has been made available
+- In `v1.7.0+` resource salvaging from [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) has been made available
 
 | Salvageable Items |
 | :-: |
