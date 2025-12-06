@@ -123,6 +123,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v2.0.11` | `Oct-19th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.3` |
 | `1.21_v2.0.12` | `Nov-22nd-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.4` |
 | `1.21_v2.0.13` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.5` |
+| `1.21_v2.0.14` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.6` |
 </details>
 
 
