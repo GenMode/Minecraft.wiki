@@ -19,8 +19,8 @@
 | ![](https://i.imgur.com/Fijxexk.png) [MC Calamity Team](https://github.com/Scourge-Nerds/mc_calamity/wiki) | Developer | Active |
 | ![](https://i.imgur.com/mDnsWYf.png) [Universal Modding Team](https://twitter.com/NewWorldMod) | Item Designer | Active |
 | ![](https://i.imgur.com/tpRJ1V9.png) [Ordinaryish Studios](https://twitter.com/OrdinaryishS) | Item Designer | Active |
-| ![](https://i.imgur.com/SOYQuAH.png) [ShatterFalls](https://modrinth.com/user/ShatterFalls) | Consultant, ~Developer~ | Active |
-| ![](https://i.imgur.com/msocIsj.png) [The Magic Tower](https://twitter.com/TheMagicTower01) | ~Developer~ | Unknown |
+| ~~![](https://i.imgur.com/SOYQuAH.png) [ShatterFalls](https://modrinth.com/user/ShatterFalls)~~ | ~~Consultant~~, ~Developer~ | Inactive |
+| ~~![](https://i.imgur.com/msocIsj.png) [The Magic Tower](https://twitter.com/TheMagicTower01)~~ | ~~Developer~~ | Cancelled |
 
 </details>
 
@@ -39,11 +39,11 @@
 | :- | :- | :- | :- |
 | [Calamity MC](https://modrinth.com/datapack/calamity-mc) | Datapack | Developer | Beta |
 | [Cenozoic Peaks](https://twitter.com/OrdinaryishS/status/1662509264789700610) | Mod | Item Designer, Translator | Beta |
-| ~~[Eldaria](https://twitter.com/TheMagicTower01)~~ | ~~Server~~ | ~~Developer~~ | ~~Cancelled~~ |
-| [Genshin Instruments](https://www.curseforge.com/minecraft/mc-mods/genshin-instruments) | Mod | Item Designer | Active |
+| ~~[Eldaria](https://twitter.com/TheMagicTower01)~~ | ~~Server~~ | ~~Developer~~ | Cancelled |
+| ~~[Genshin Instruments](https://www.curseforge.com/minecraft/mc-mods/genshin-instruments)~~ | ~~Mod~~ | ~~Item Designer~~ | Abandoned |
 | [HyliaCraft](https://www.curseforge.com/minecraft/mc-mods/hyliacraft) | Mod | Translator | Active |
 | [New World](https://www.curseforge.com/minecraft/mc-mods/new-world-mod) | Mod | Item Designer | Active |
-| [Shatterfalls](https://modrinth.com/user/ShatterFalls) | Server | Consultant, ~Developer~ | Active |
+| ~~[Shatterfalls](https://modrinth.com/user/ShatterFalls)~~ | ~~Server~~ | ~~Consultant~~, ~Developer~ | Ended |
 | [Tensura Mod - TTIGRIAS](https://www.curseforge.com/minecraft/mc-mods/tensura-mod-that-time-i-got-reincarnated-as-a-slime) | Mod | Artist, Translator | Active |
 | [Unordinary Basics](https://www.curseforge.com/minecraft/mc-mods/unordinary-basics) | Mod | Artist, Translator | Active |
 </details>
