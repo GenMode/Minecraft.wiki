@@ -749,6 +749,7 @@ Notes:
 | `1.21_v1.9.4` | `Oct-25th-2025` | Updated to Minecraft `1.21.9` |
 | `1.21_v1.9.5` | `Nov-30th-2025` | Updated to Minecraft `1.21.10` |
 | `1.21_v1.9.6` | `TBA` | **MISC:**<br>Optimized code</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `set.light`</br> <br></br><br>**PREDICATES:**</br><br>Updated `trigger` predicates</br> |
+| `1.21_v1.9.7` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**PREDICATES:**</br><br>Moved `data_api:effects/...` to `minecraft:effects/...`</br><br>Updated `flags/...`</br> |
 </details>
 
 
