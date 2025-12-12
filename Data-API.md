@@ -598,7 +598,8 @@ Notes:
 | MC Version | DP Update | Predicate | Description |
 | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | dev:entity_properties/effects/`...` | Checks if entity has a specified potion [effect](https://minecraft.wiki/w/Effect) |
-| `1.20.2+` | `v1.3.0+` | data_api:effects/`...` | Checks if entity has a specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.20.2 to 1.21.10` | `v1.3.0 to v1.9.6` | data_api:effects/`...` | Checks if entity has a specified potion [effect](https://minecraft.wiki/w/Effect) |
+| `1.21.11+` | `v1.9.7+` | minecraft:effects/`...` | Checks if entity has a specified potion [effect](https://minecraft.wiki/w/Effect) |
 </details>
 
 <details>
