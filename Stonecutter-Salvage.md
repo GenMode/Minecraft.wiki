@@ -3,7 +3,7 @@
 
 | Stonecutter Salvage |
 | :-: |
-| [![](https://i.imgur.com/yqpd55d.png "Title card for Stonecutter Salvage")](https://i.imgur.com/MNSrxrC.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Active Dates:** `Jun 17 2020` - `TBA`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Final Update:** [TBA](https://modrinth.com/project/w4oj6UFD/version/1.8.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stonecutter-salvage)</br><br>• [Modrinth](https://modrinth.com/project/w4oj6UFD)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/)</br><br>• [Smithed](https://smithed.net/packs/stonecutter_salvage)</br> |
+| [![](https://i.imgur.com/yqpd55d.png "Title card for Stonecutter Salvage")](https://i.imgur.com/MNSrxrC.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Active Dates:** `Jun 17 2020` - `TBA`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Final Update:** [v1.8.1](https://modrinth.com/project/w4oj6UFD/version/1.8.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stonecutter-salvage)</br><br>• [Modrinth](https://modrinth.com/project/w4oj6UFD)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-salvaging-overhaul-datapack/)</br><br>• [Smithed](https://smithed.net/packs/stonecutter_salvage)</br> |
 
 If blocks aren't used anymore they can become clutter. With this datapack you can use the [Stonecutter](https://minecraft.wiki/w/Stonecutter) to regain its ingredients so you can recycle them for other uses. This comes at a cost though, either at reduced yield or you'll need to choose between which resource you want to salvage.
 
@@ -73,7 +73,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `1.21_v1.7.3` | `Jul-28th-2025` | Updated to Minecraft `1.21.7` |
 | `1.21_v1.7.4` | `Aug-13th-2025` | Updated to Minecraft `1.21.8` |
 | `1.21_v1.8.0` | `Nov-15th-2025` | **MISC:**<br>Updated to Minecraft `1.21.8`</br> <br></br><br>**RECIPES:**</br><br>Added `Carved Pumpkin` and `Copper Nugget` to salvaging</br><br></br><br>Updated `Chest`, `Copper Ingot`, `Iron Block`, and `Iron Ingot` salvaging |
-| `1.21_v1.8.1` | `TBA` | Updated to Minecraft `1.21.10` |
+| `1.21_v1.8.1` | `Dec-205h-2025` | Updated to Minecraft `1.21.10` |
 </details>
 
 
