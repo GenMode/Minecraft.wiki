@@ -6,6 +6,10 @@
 
 There are a lot of things that don't make sense in minecraft. So this adds some options for better mob mechanics to the game.
 
+| Included |
+| :-: |
+| TBA |
+
 
 
 <br></br>
