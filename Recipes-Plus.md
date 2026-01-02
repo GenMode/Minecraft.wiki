@@ -26,6 +26,10 @@ If you would like a compatibility added please request it on my [issue tracker](
 | :-: |
 | [![](https://i.imgur.com/SatTon3.png "Nieadni (Modrinth)")](https://modrinth.com/user/Nieadni) |
 </details>
+
+| Included |
+| :-: |
+| [![](https://i.imgur.com/PJ4jTnf.png "[CLOSED] - Stonecutter Salvage")](https://github.com/GenMode/Minecraft/wiki/%5BCLOSED%5D-%E2%80%90-Stonecutter-Salvage) |
 <br>
 
 
