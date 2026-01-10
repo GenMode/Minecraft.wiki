@@ -3,7 +3,7 @@
 
 | Data API |
 | :-: |
-| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.9.4](https://modrinth.com/project/ZS3lIxKu/version/1.9.5)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`N/A`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/project/ZS3lIxKu)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br><br>• [Smithed](https://smithed.net/packs/data_api)</br> |
+| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.9.6](https://modrinth.com/project/ZS3lIxKu/version/1.9.6)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`N/A`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/project/ZS3lIxKu)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br><br>• [Smithed](https://smithed.net/packs/data_api)</br> |
 
 With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecraft)'s severe lack of tools for developer use
 
@@ -748,7 +748,7 @@ Notes:
 | `1.21_v1.9.3` | `Oct-4th-2025` | **FUNCTIONS:**</br><br>Updated `modify_data`</br> <br></br><br>**SETTINGS:**</br><br>Updated `debug_mode`</br> |
 | `1.21_v1.9.4` | `Oct-25th-2025` | Updated to Minecraft `1.21.9` |
 | `1.21_v1.9.5` | `Nov-30th-2025` | Updated to Minecraft `1.21.10` |
-| `1.21_v1.9.6` | `TBA` | **MISC:**<br>Optimized code</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `set.light`</br> <br></br><br>**PREDICATES:**</br><br>Updated `trigger` predicates</br> |
+| `1.21_v1.9.6` | `Jan-10th-2025` | **MISC:**<br>Optimized code</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `set.light`</br> <br></br><br>**PREDICATES:**</br><br>Updated `trigger` predicates</br> |
 | `1.21_v1.9.7` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**PREDICATES:**</br><br>Moved `data_api:effects/...` to `minecraft:effects/...`</br><br>Updated `flags/...`</br> |
 </details>
 
