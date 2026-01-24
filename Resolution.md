@@ -82,6 +82,7 @@ Some items are uniquely placed when in a player's head slot
 | `1.21_v0.0.2` | `Jun-14th-2025` | **MISC:**</br><br>Made compatible with Minecraft `1.21.5`</br> <br></br><br>**GUI:**</br><br>Updated `Inventory` • updated `Villager`</br> <br></br><br>**ITEMS:**</br><br>Updated `Disc Fragment` • updated `Eggs` • updated `Magma Cream` • updated `Music Disc` • updated `Phantom Membrane` • updated `Slime Ball` |
 | `1.21_v0.0.3` | `Jul-23th-2025` | **MISC:**<br></br><br>Added `Enchantment Glint` textures</br> <br></br><br>**GUI:**</br><br>Added `Crosshair`, `Horse`, `Hotbar`, and `Tooltip` textures</br><br>Updated `Villager`</br> <br></br><br>**ITEMS:**</br><br>Updated `Banner Patterns`</br><br>Updated `Arrow`, `Axe`, `Bamboo`, `Button`, `Fishing Rod`, `Ghast Tear`, `Ride Stick`, and `Sword` models</br> |
 | `1.21_v0.0.4` | `Jul-29th-2025` | **BLOCKS:**<br>Added `Bone Block` and `Breaking` textures</br> <br></br><br>**ITEMS:**</br><br>Updated `Bamboo` texture</br> |
+| `1.21_v0.0.5` | `TBA` | **ENTITIES:**<br>Added `Banner` and `Shield` pattern textures</br> <br></br><br>**Models:**</br><br>`Shield` pattern textures are now the same resolution as `Banner` patterns</br> |
 </details>
 
 
