@@ -95,23 +95,62 @@ Mob `death_loot_tables` been modified updates `v1.0.0+`
 <details>
 <summary> Villager Trades </summary>
 
-| Item Set | Cost | Profession/Type | Level | Chance |
-| :-: | :-: | :-: | :- | :- |
-| [![](https://i.imgur.com/q7qjWkE.png "Armorer's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Armorer](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/2PaCYqJ.png "Butcher's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Butcher](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/WCvbwTo.png "Cartographer's Monocle")](https://github.com/GenMode/Minecraft/wikiVesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Cartographer](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/wcNb1ys.png "Desert Hat (dyeable)")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Desert](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/nsAN1tv.png "Farmer's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Farmer](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/iqlaVyf.png "Fisherman's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Fisherman](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/pM7lip4.png "Fletcher's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Fletcher](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/fPQlmgO.png "Librarian's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Librarian](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/mSLNC7c.png "Savanna Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Savanna](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/IeJ7Ojr.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Shepherd](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/6IJDS2z.png "Snow Hat (dyeable)")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Snow](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/nbXGj7B.png "Swamp Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | [Swamp](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
-| [![](https://i.imgur.com/UT4w8pT.png "Wandering Trader's Hood")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x20 | [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | | 100% |
-| [![](https://i.imgur.com/OktSPWn.png "Obsidian Hand Mirror [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/sp3k9J3.png "Obsidian Jeweling Hammer [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/qnXWoG2.png "Obsidian Sewing Needle [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x50 | [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | | 1% |
-| [![](https://i.imgur.com/qtvshKT.png "Weaponsmith's Eye Patch")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | [Weaponsmith](https://minecraft.wiki/w/Villager#Professions) | 5 | 100% |
+| [Armorer](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/q7qjWkE.png "Armorer's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Butcher](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/2PaCYqJ.png "Butcher's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Cartographer](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/WCvbwTo.png "Cartographer's Monocle")](https://github.com/GenMode/Minecraft/wikiVesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Desert](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/wcNb1ys.png "Desert Hat (dyeable)")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | 1 | 5 |
+
+| [Farmer](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/nsAN1tv.png "Farmer's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Fisherman](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/iqlaVyf.png "Fisherman's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Fletcher](https://minecraft.wiki/w/Villager#Professions)| Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/pM7lip4.png "Fletcher's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Librarian](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/fPQlmgO.png "Librarian's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Savanna](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/mSLNC7c.png "Savanna Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | 1 | 5 |
+
+| [Shepherd](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/IeJ7Ojr.png "Shepherd's Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
+
+| [Snow](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/6IJDS2z.png "Snow Hat (dyeable)")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | 1 | 5 |
+
+| [Swamp](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/nbXGj7B.png "Swamp Hat")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x10 | 1 | 5 |
+
+| [Wandering Trader](https://minecraft.wiki/w/Wandering_Trader) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/UT4w8pT.png "Wandering Trader's Hood")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x20 | 1 | |
+| [![](https://i.imgur.com/OktSPWn.png "Obsidian Hand Mirror [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/sp3k9J3.png "Obsidian Jeweling Hammer [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items)[![](https://i.imgur.com/qnXWoG2.png "Obsidian Sewing Needle [v1.5.0+]")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 1% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x50 | 1 | |
+
+| [Weaponsmith](https://minecraft.wiki/w/Villager#Professions) | Chance | Cost | Stock | Level |
+| :-: | :-: | :-: | :-: | :-: |
+| [![](https://i.imgur.com/qtvshKT.png "Weaponsmith's Eye Patch")](https://github.com/GenMode/Minecraft/wiki/Vesture#items) | 100% | [![](https://i.imgur.com/QGdPDYV.png "Emerald")](https://minecraft.wiki/w/Emerald)x15 | 1 | 5 |
 </details>
 
 <br></br>
