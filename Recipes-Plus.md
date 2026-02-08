@@ -29,7 +29,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 
 | Included |
 | :-: |
-| [![](https://i.imgur.com/PJ4jTnf.png "[CLOSED] - Stonecutter Salvage")](https://github.com/GenMode/Minecraft/wiki/%5BCLOSED%5D-%E2%80%90-Stonecutter-Salvage) |
+| [![](https://i.imgur.com/QFQjJau.png "Better Elytras (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) [![](https://i.imgur.com/PJ4jTnf.png "[CLOSED] - Stonecutter Salvage")](https://github.com/GenMode/Minecraft/wiki/%5BCLOSED%5D-%E2%80%90-Stonecutter-Salvage) |
 <br>
 
 
