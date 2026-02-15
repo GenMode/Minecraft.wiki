@@ -257,7 +257,7 @@ Notes:
 | `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command:"..."`, `context:"<execute context>"`}</br> |
 | `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>on_inventory -> {`command: "..."`}</br> |
 | `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`context: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.5+` | `v1.9.8+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["<#/EXECUTE_CONTEXT>"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.5+` | `v1.10.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["<#/EXECUTE_CONTEXT>"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
 </details>
 
 <details>
@@ -378,7 +378,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye) color |
 | `1.21 to 1.21.5` | `v1.6.0 to v1.8.5` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) color |
 | `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[trim](https://minecraft.wiki/w/Smithing_Template) color |
-| `1.21.5+` | `v1.9.8+` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[text](https://minecraft.wiki/w/Formatting_codes)/[trim](https://minecraft.wiki/w/Smithing_Template) color |
+| `1.21.5+` | `v1.10.0+` | data_api:function/dye_randomly | Sets a random [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[text](https://minecraft.wiki/w/Formatting_codes)/[trim](https://minecraft.wiki/w/Smithing_Template) color |
 </details>
 
 <details>
@@ -399,7 +399,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye) colors |
 | `1.20.5 to 1.21.5` | `v1.5.0 to v1.8.5` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table) colors |
 | `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[trim](https://minecraft.wiki/w/Smithing_Template) colors |
-| `1.21.5+` | `v1.9.8+` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[text](https://minecraft.wiki/w/Formatting_codes)/[trim](https://minecraft.wiki/w/Smithing_Template) colors |
+| `1.21.5+` | `v1.10.0+` | data_api:function/set_color/`...` | Dye item based on [dye](https://minecraft.wiki/w/Dye)/[potion](https://minecraft.wiki/w/Effect_colors/Potions_table)/[text](https://minecraft.wiki/w/Formatting_codes)/[trim](https://minecraft.wiki/w/Smithing_Template) colors |
 </details>
 
 <details>
@@ -665,7 +665,7 @@ Notes:
 
 | MC Version | DP Update | Name | Path | Description | Macro Args |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.8+` | data_api:store | `color_values`[{`...`}] | Defines color values that are accessed by `data_api:command/modify_data/color/...` functions | {`dec: ...`, `hex: "..."`, `id: "..." (required)`, `rbg: <{...} \| [...]>`} |
+| `1.21.5+` | `v1.10.0+` | data_api:store | `color_values`[{`...`}] | Defines color values that are accessed by `data_api:command/modify_data/color/...` functions | {`dec: ...`, `hex: "..."`, `id: "..." (required)`, `rbg: <{...} \| [...]>`} |
 </details>
 
 <details>
@@ -681,7 +681,7 @@ Notes:
 
 | MC Version | DP Update | Name | Path | Description | Macro Args |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.8+` | data_api:store | `data_types`[{`...`}] | Sets `data` types and defines how they're handled when using the `data_api:command/modify_data/return` function | {`id: "..." (required)`, `type: "<command \| data \| function>"`, `value: <"..." \| ["..."]>`} |
+| `1.21.5+` | `v1.10.0+` | data_api:store | `data_types`[{`...`}] | Sets `data` types and defines how they're handled when using the `data_api:command/modify_data/return` function | {`id: "..." (required)`, `type: "<command \| data \| function>"`, `value: <"..." \| ["..."]>`} |
 </details>
 
 <details>
