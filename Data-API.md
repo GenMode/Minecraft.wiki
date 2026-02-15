@@ -257,7 +257,7 @@ Notes:
 | `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command:"..."`, `context:"<execute context>"`}</br> |
 | `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>on_inventory -> {`command: "..."`}</br> |
 | `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`context: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.5+` | `v1.9.8+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: [<#/EXECUTE_CONTEXT>`]}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.5+` | `v1.9.8+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["<#/EXECUTE_CONTEXT>"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
 </details>
 
 <details>
@@ -661,11 +661,27 @@ Notes:
 <br></br>
 ### Storages
 <details>
+<summary> Color </summary>
+
+| MC Version | DP Update | Name | Path | Description | Macro Args |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.21.5+` | `v1.9.8+` | data_api:store | `color_values`[{`...`}] | Defines color values that are accessed by `data_api:command/modify_data/color/...` functions | {`dec: ...`, `hex: "..."`, `id: "..." (required)`, `rbg: <{...} \| [...]>`} |
+</details>
+
+<details>
 <summary> Components </summary>
 
 | MC Version | DP Update | Name | Path | Description | Macro Args |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | global:store | components[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<#/DATA_TYPES>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`}
+| `1.21.5+` | `v1.9.0+` | global:store | `components`[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<#/DATA_TYPES>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`} |
+</details>
+
+<details>
+<summary> Data Types </summary>
+
+| MC Version | DP Update | Name | Path | Description | Macro Args |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.21.5+` | `v1.9.8+` | data_api:store | `data_types`[{`...`}] | Sets `data` types and defines how they're handled when using the `data_api:command/modify_data/return` function | {`id: "..." (required)`, `type: "<command \| data \| function>"`, `value: <"..." \| ["..."]>`} |
 </details>
 
 <details>
@@ -677,7 +693,7 @@ Notes:
 | `1.21` | `v1.6.0` | data_api:store | ENTITY.`<#ENTITY_TYPES>`[...].`function` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`dead ("minecraft:player" only)`, `level_up ("#minecraft:villagers" only)`, `loadup`, `glow_item_frame ("#minecraft:item_frames" only)`, `item_frame ("#minecraft:item_frames" only)`, `revived ("minecraft:player" only)`, `villager ("#minecraft:villagers" only)`, `wandering_trader ("#minecraft:villagers" only)` | #ENTITY_TYPES:</br><br>`"minecraft:item"`, `"#minecraft:item_frames"`, `"minecraft:player"`, `"#minecraft:villagers"`</br> |
 | `1.21 to 1.21.4` | `v1.6.1 to v1.8.4` | data_api:store | ENTITY.`<#ENTITY_TYPES>`[...].`function` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`dead (player only)`, `level_up (villager only)`, `loadup`, `revived (player only)`</br> | #ENTITY_TYPES:</br><br>`"minecraft:item"`, `"minecraft:item_frame"`, `"minecraft:glow_item_frame"`, `"minecraft:player"`, `"minecraft:villager"`, `"minecraft:wandering_trader"`</br> |
 | `1.21.5` | `v1.8.5` | data_api:store | entities.`<#ENTITY_TYPES>`[...].`function` | Sets an array of functions for an [entity](https://minecraft.wiki/w/Entity) <br></br><br>Can use the following parameters:</br><br>`dead (player only)`, `level_up (villager only)`, `revived (player only)`</br> | #ENTITY_TYPES:</br><br>`"minecraft:player"`, `"minecraft:villager"`</br> |
-| `1.21.5+` | `v1.9.0+` | data_api:store | villager_level_up[...].`function` | Sets an array of functions to be run by a [villager](https://minecraft.wiki/Villager) when it levels up |
+| `1.21.5+` | `v1.9.0+` | data_api:store | `villager_level_up`[...].`function` | Sets an array of functions to be run by a [villager](https://minecraft.wiki/Villager) when it levels up |
 </details>
 
 
