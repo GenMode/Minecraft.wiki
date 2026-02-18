@@ -238,9 +238,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root>`, `output:...`}</br> |
-| `1.21` | `v1.6.0 to 1.6.2` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`}</br> |
-| `1.21.1 to 1.21.5` | `v1.6.3 to v1.8.5` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following paramaters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`, `restricted_output: true`}</br> |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root>`, `output:...`}</br> |
+| `1.21` | `v1.6.0 to 1.6.2` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`}</br> |
+| `1.21.1 to 1.21.5` | `v1.6.3 to v1.8.5` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`, `restricted_output: true`}</br> |
 | `1.21.5+` | `v1.9.0+` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified <br></br><br>`#OPERATIONS` offers the following values:</br><br>`add`, `divide`, `mean`, `median`, `mode`, `multiply`, `range`, `square`, `square_root`, `subtract`</br> | {`inputs: [...]`, `operation: <#OPERATIONS>`, `output: ...`}</br> |
 </details>
 
@@ -261,6 +261,14 @@ Notes:
 </details>
 
 <details>
+<summary> Damage Item </summary>
+
+| MC Version | DP Update | Function | Description | Macro Args |
+| :-: | :-: | :- | :- | :- |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>`#DAMAGE_ACTIONS` uses the following parameters:</br><br>`break: <\|true\|false\|force>`, `max_damage: ...`, `value: ...` | {`damage: {<#DAMAGE_ACTIONS>}`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} |
+</details>
+
+<details>
 <summary> † Disable Feedback </summary>
 
 | MC Version | DP Update | Function | Description |
@@ -271,11 +279,11 @@ Notes:
 </details>
 
 <details>
-<summary> Damage Item </summary>
+<summary> Drop All Items </summary>
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>`#DAMAGE_ACTIONS` uses the following parameters:</br><br>`break: <\|true\|false\|force>`, `max_damage: ...`, `value: ...` | {`damage: {<#DAMAGE_ACTIONS>}`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) | {`nbt: "..."`, `type: "<block\|entity\|storage>"`, `target: "..."`} |
 </details>
 
 <details>
@@ -290,11 +298,11 @@ Notes:
 </details>
 
 <details>
-<summary> Drop All Items </summary>
+<summary> Dye Item </summary>
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) | {`nbt: "..."`, `type: "<block\|entity\|storage>"`, `target: "..."`} |
+| `1.21.5+` | `v1.9.8+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works <br></br><br>Both "base" and "inputs" can use the following parameters:</br> <br>`{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, `{slot: "...", target: "...", type: "..."}` | {`base: {...}`, `inputs: [...]`}</br> |
 </details>
 
 <details>
