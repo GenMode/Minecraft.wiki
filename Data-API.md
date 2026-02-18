@@ -302,7 +302,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.8+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works <br></br><br>Both "base" and "inputs" can use the following parameters:</br> <br>`{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, `{slot: "...", target: "...", type: "..."}` | {`base: {...}`, `inputs: [{...}]`}</br> |
+| `1.21.5+` | `v1.9.8+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works <br></br><br>Both "base" and "inputs" can use the following parameters:</br> <br>`{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, `{slot: "...", target: "...", type: "..."}` | {`base: {...}`, `inputs: [...]`}</br> |
 </details>
 
 <details>
