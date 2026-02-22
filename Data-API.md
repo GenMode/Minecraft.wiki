@@ -20,9 +20,9 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`Durability`:{`...`}} | Sets custom tool [durability](https://minecraft.wiki/w/Durability) <br></br><br>Can use the following parameters:</br> <br>`BaseDbt:... (optional)`, `Dbt:...`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomDurabilityData`:{`...`}}} | Sets custom tool [durability](https://minecraft.wiki/w/Durability) <br></br><br>Can use the following parameters:</br> <br>`base_durability:... (optional)`, `durability:...`</br> |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_damage":...` |
+| `1.17 to 1.20.2` | `v0.2` | {data: {`Durability`: {`...`}} | Sets custom tool [durability](https://minecraft.wiki/w/Durability) <br></br><br>Can use the following parameters:</br> <br>`BaseDbt: ... (optional)`, `Dbt: ...`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`CustomDurabilityData`: {`...`}}} | Sets custom tool [durability](https://minecraft.wiki/w/Durability) <br></br><br>Can use the following parameters:</br> <br>`base_durability: ... (optional)`, `durability: ...`</br> |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_damage": ...` |
 </details>
 
 <details>
@@ -30,8 +30,8 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data:{`Enchantments`:[{`...`}]}} | Copies data to [enchantments](https://minecraft.wiki/w/Enchanting) tag to fix clearing of invalid enchantments <br></br><br>Can use the following parameters:</br><br>`{id:"..."}`, `{lvl:...}`, `{Name:'{...}'}` |
-| `1.20.5 to 1.20.6` | `BROKEN` | REMOVED | `"minecraft:enchantments":{...}` no longer stores invalid data |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {data: {`Enchantments`: [{`...`}]}} | Copies data to [enchantments](https://minecraft.wiki/w/Enchanting) tag to fix clearing of invalid enchantments <br></br><br>Can use the following parameters:</br><br>`{id: "..."}`, `{lvl: ...}`, `{Name: '{...}'}` |
+| `1.20.5 to 1.20.6` | `BROKEN` | REMOVED | `"minecraft:enchantments": {...}` no longer stores invalid data |
 | `1.21+` | `VANILLA` | | Made obsolete by `custom enchantments` |
 </details>
 
@@ -40,12 +40,12 @@ With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecr
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomArmorColor`:`...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_armor_color`:`...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
-| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data":{`custom_armor_data`:{color:`...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
-| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data:{`CustomHatData`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{CustomModelData:...}` |
-| `1.20.5 to 1.21.1` | `v0.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_hat_data`:{hat_`<on\|off>`:{`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id:"..."}` & `{custom_model_data:...}`  |
-| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model":"..."` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`CustomArmorColor`: `...`}} | Copies to color [nbt tag](https://minecraft.wiki/w/Command_NBT_tags) when item enters player's inventory |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`custom_armor_color`: `...`}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`custom_armor_data`: {color: `...`}}} | Copies to `dyed_color` [component](https://minecraft.wiki/w/Data_component_format) when item enters player's inventory |
+| `1.17 to 1.20.4` | `v0.2 to 1.4.1` | {data: {`CustomHatData`: {hat_`<on\|off>`: {`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id: "..."}` & `{CustomModelData: ...}` |
+| `1.20.5 to 1.21.1` | `v0.5.0 to v1.6.3` | {"minecraft:custom_data": {`custom_hat_data`: {hat_`<on\|off>`: {`...`}}}} | Sets data for an [item](https://minecraft.wiki/w/Item) when `on/off` a player's head <br></br><br>Can use the following parameters:</br><br>`{id: "..."}` & `{custom_model_data: ...}`  |
+| `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_model": "..."` |
 </details>
 
 <details>
@@ -62,31 +62,31 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | :-: | :-: | :-: | :- |
 | `1.17 to 1.20.2` | `v0.2` | dev.GUI | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..9` swaps to designated page</br> |
 | `1.20.2+` | `v1.3.0+` | gui.Page | `-1` initializes a [gui](https://minecraft.wiki/w/Inventory) page with the items inside <br>`0` sets GUI to an "Editing..." page</br> <br>`1..` swaps to designated page</br> |
-| `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI:"button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
-| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui:"button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
+| `1.17 to 1.20.2` | `v0.2` | dev.GUIbutton | Is activated when a player interacts with a `GUI: "button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
+| `1.20.2+` | `v1.3.0+` | gui.Button | Is activated when a player interacts with a `gui: "button"` <br>The score corresponds to the slot the button [item](https://minecraft.wiki/w/Item) was in</br> |
 | `1.21.4+` | `REMOVED` | | Was too complex to keep up with |
 
 **NBT Tags:**
 | MC Version | DP Update | Item NBT Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`gui`:`...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`gui`:`...`}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
-| `1.21 to 1.21.2` | `v1.6.0 to v1.7.1` | {"minecraft:custom_data":{`gui`:{`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `run_command:"..."`, `summon:"..."` |
-| `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data":{`gui`:{`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button:true`, `entity_data:{...}`, `function:"..."`, `loot:"..."`, `on_target:true`, `particle:"..."`, `run_command:"..."`, `sound:"..."`, `summon:"..."` |
+| `1.17 to 1.20.2` | `v0.2` | {data: {`GUI`: `...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`gui`: `...`}} | Marks an item as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`gui`: `...`}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`"button"`, `true` |
+| `1.21 to 1.21.2` | `v1.6.0 to v1.7.1` | {"minecraft:custom_data": {`gui`: {`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button: true`, `entity_data: {...}`, `function: "..."`, `loot: "..."`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `run_command: "..."`, `summon: "..."` |
+| `1.21.3+` | `v1.7.2+` | {"minecraft:custom_data": {`gui`: {`...`}}} | Marks the an as a "[gui](https://minecraft.wiki/w/Inventory)" item that cannot be taken by the player <br></br><br>Can use the following parameters:</br><br>`button: true`, `entity_data: {...}`, `function: "..."`, `loot: "..."`, `on_target: true`, `particle: "..."`, `run_command: "..."`, `sound: "..."`, `summon: "..."` |
 | `1.21.4+` | `REMOVED` | | Was too complex to keep up with |
 
 | MC Version | DP Update | Marker NBT Tag | Description |
 | :-: | :-: | :-: | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`GUI`:[{`...`}]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1..9 (REQUIRED!!!)`, `ItemCount: ... (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `ConvertData:true`, `DefaultHome:true`, `KeepItems:true`, `ReturnItems:true`, `StoreItems:true` |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | {data:{`GUI`:{Pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
-| `1.21+` | `v1.6.0+` | {data:{`gui`:{pages:[{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `CustomName`, `convert_data:true`, `default_home:true (barrel exclusive)`, `keep_items:true`, `return_items:true (barrel exclusive)`, `store_items:true` |
+| `1.17 to 1.20.2` | `v0.2` | {data: {`GUI`: [{`...`}]}} | Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page: 1..9 (REQUIRED!!!)`, `ItemCount: ... (REQUIRED!!!)`, `Items: [...]`, `CustomName`, `ConvertData: true`, `DefaultHome: true`, `KeepItems: true`, `ReturnItems: true`, `StoreItems: true` |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | {data: {`GUI`: {Pages: [{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page: 1.. (REQUIRED!!!)`, `Items: [...]`, `CustomName`, `convert_data: true`, `default_home: true (barrel exclusive)`, `keep_items: true`, `return_items: true (barrel exclusive)`, `store_items: true` |
+| `1.21+` | `v1.6.0+` | {data: {`gui`: {pages: [{`...`}]}}}| Specifies data for [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page: 1.. (REQUIRED!!!)`, `Items: [...]`, `CustomName`, `convert_data: true`, `default_home: true (barrel exclusive)`, `keep_items: true`, `return_items: true (barrel exclusive)`, `store_items: true` |
 | `1.21.4+` | `REMOVED` | | Was too complex to keep up with |
 
 | MC Version | DP Update | Name | Path | Description |
 | :-: | :-: | :-: | :-: | :- |
-| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data:store | PlayerGUI[{UUID:`$(UUID)`}].Pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
-| `1.21+` | `v1.6.0+` | data_api:store | player_gui[{uuid:`$(UUID)`}].pages:[{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page:1.. (REQUIRED!!!)`, `Items:[...]`, `convert_data:true`, `keep_items:true`, `store_items:true` |
+| `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data:store | PlayerGUI[{UUID: `$(UUID)`}].Pages: [{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page: 1.. (REQUIRED!!!)`, `Items: [...]`, `convert_data: true`, `keep_items: true`, `store_items: true` |
+| `1.21+` | `v1.6.0+` | data_api:store | player_gui[{uuid: `$(UUID)`}].pages: [{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page: 1.. (REQUIRED!!!)`, `Items: [...]`, `convert_data: true`, `keep_items: true`, `store_items: true` |
 | `1.21.4+` | `REMOVED` | | | Was too complex to keep up with |
 
 **Functions: (run as/at Marker)**
@@ -101,7 +101,7 @@ Requires a [Barrel](https://minecraft.wiki/w/Barrel) and a [Marker](https://mine
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {`page: 1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {`page: 1..`} |
 | `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data_api:run/containers/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {`page: 1..`} |
-| `1.21+` | `v1.6.0+` | data_api:container/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page:`1..`} |
+| `1.21+` | `v1.6.0+` | data_api:container/commands/`remove_page` | Remove specified [gui](https://minecraft.wiki/w/Inventory) page | {page: `1..`} |
 | `1.17 to 1.20.2` | `v0.2` | dev:run/blocks/containers/gui/pages/set_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`to_convert_nbt/page_...`, `as_home/page_...`, `to_keep_items/page_...`, `to_return_items/page_...`, `as_storage/page_...`  | |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | data_api:run/blocks/containers/gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items` | {`page: 1..`} |
 | `1.20.5` | `v1.5.0 to v1.5.1` | data_api:run/blocks/containers/custom_gui/commands/toggle_`...` | Specifies a [page](https://minecraft.wiki/w/Inventory) to run a task <br></br><br>Can use the following parameters:</br> <br>`convert_data`, `default_home`, `keep_items`, `return_items`, `store_items | {`page: 1..`} |
@@ -152,10 +152,10 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 
 | MC Version | DP Update | NBT Tag | Description | Display Entity |
 | :-: | :-: | :-: | :- | :-: |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems:[{}, {}, {}, {tag:{data:{`CustomEntityData`:{`...`}}}}]} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death:[{Frame:<1-4>b, ...}]`, `hurt:{...}`, `sitting:{...}`, `standing:{...}`, `walking:{...}`</br> | armor_stand |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item:{tag:{data:{`CustomEntityData`:{animations:[{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {item:{components:{"minecraft:custom_data":{`custom_entity_data`:{animations:[{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
-| `1.21+` | `v1.6.0+` | {item:{components:{"minecraft:custom_data":{`custom_entity_data`:{animations:[{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item:{...}`, `model:"crouching"`, `model:"dead", frames:[{item:{...}, frame:<0-20>}]}`, `model:"fallback"`, `model:"flying"`, `model:"hurt"`, `model:"moving"`, `model:"sitting"`, `model:"sleeping"`, `model:"standing"` </br> | item_display |
+| `1.16 to 1.20.2` | `v0.1 to v0.2` | {ArmorItems: [{}, {}, {}, {tag: {data: {`CustomEntityData`: {`...`}}}}]} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`death: [{Frame: <1-4>b, ...}]`, `hurt: {...}`, `sitting: {...}`, `standing: {...}`, `walking: {...}`</br> | armor_stand |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {item: {tag: {data: {`CustomEntityData`: {animations: [{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item: {...}`, `model: "crouching"`, `model: "dead", frames: [{item: {...}, frame: <0-20>}]}`, `model: "fallback"`, `model: "hurt"`, `model: "moving"`, `model: "sitting"`, `model: "sleeping"`, `model: "standing"` </br> | item_display |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {item: {components: {"minecraft:custom_data": {`custom_entity_data`: {animations: [{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item: {...}`, `model: "crouching"`, `model: "dead", frames: [{item: {...}, frame: <0-20>}]}`, `model: "fallback"`, `model: "hurt"`, `model: "moving"`, `model: "sitting"`, `model: "sleeping"`, `model: "standing"` </br> | item_display |
+| `1.21+` | `v1.6.0+` | {item: {components: {"minecraft:custom_data": {`custom_entity_data`: {animations: [{`...`}]}}}}} | Designates item data for [model](https://minecraft.wiki/w/Model) states that are swapped to <br></br><br>Can use the following parameters:</br> <br>`item: {...}`, `model: "crouching"`, `model: "dead", frames: [{item: {...}, frame: <0-20>}]}`, `model: "fallback"`, `model: "flying"`, `model: "hurt"`, `model: "moving"`, `model: "sitting"`, `model: "sleeping"`, `model: "standing"` </br> | item_display |
 </details>
 </details>
 
@@ -163,12 +163,12 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.3.0` | {data:{`CustomEntityData`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `CustomBucketData:{...}` |
-| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data:{`CustomEntityData`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `CustomBucketData:{...}`, `track_color:true` |
-| `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[{...}]`, `custom_bucket_data:{...}`, `track_color:true` |
-| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.4` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations:[...]`, `bucket:{...}`, `track_color:true` |
-| `1.21.5` | `v1.8.5` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track_color:true` |
-| `1.21.5+` | `v1.9.0+` | {"minecraft:custom_data":{`custom_entity_data`:{`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket:{...}`, `track: ["color", "state", "variant", "type"]` |
+| `1.20.2+` | `v1.3.0` | {data: {`CustomEntityData`: {`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations: [{...}]`, `CustomBucketData: {...}` |
+| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data: {`CustomEntityData`: {`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations: [{...}]`, `CustomBucketData: {...}`, `track_color: true` |
+| `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data": {`custom_entity_data`: {`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations: [{...}]`, `custom_bucket_data: {...}`, `track_color: true` |
+| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.4` | {"minecraft:custom_data": {`custom_entity_data`: {`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animations: [...]`, `bucket: {...}`, `track_color: true` |
+| `1.21.5` | `v1.8.5` | {"minecraft:custom_data": {`custom_entity_data`: {`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket: {...}`, `track_color: true` |
+| `1.21.5+` | `v1.9.0+` | {"minecraft:custom_data": {`custom_entity_data`: {`...`}}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`animate: true`, `bucket: {...}`, `track: ["color", "state", "variant", "type"]` |
 </details>
 
 <details>
@@ -176,9 +176,9 @@ Due to the new `item_model` component, this system has been reworked to be simpl
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomRecordData`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`</br> |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`custom_record_data`:{`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name:'{...}'`, `play:"..."`, `stop:"..." (disc's original sound)`</br> |
-| `1.21+` | `VANILLA` | | Made obsolete by `minecraft:jukebox_playable:{...}` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`CustomRecordData`: {`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name: '{...}'`, `play: " ..."`</br> |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`custom_record_data`: {`...`}}} | Sets data for custom [music discs](https://minecraft.wiki/w/Music_Disc) <br></br><br>Can use the following parameters:</br> <br>`Name: '{...}'`, `play: "..."`, `stop: "..." (disc's original sound)`</br> |
+| `1.21+` | `VANILLA` | | Made obsolete by `minecraft:jukebox_playable: {...}` |
 </details>
 
 <details>
@@ -189,10 +189,10 @@ Merges nbt to an item's smelting output. `(Note: items won't continue smelting u
 
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
-| `N/A` | `Demo Vid` | {data:{`smelt_data`:{item:{`...`}}}} | Merges item to output when [smelted](https://minecraft.wiki/w/Smelting)   |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`CustomSmeltData`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.20.5 to 1.21.3` | `v1.5.0 to v1.7.2` | {"minecraft:custom_data":{`custom_smelt_data`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.21.4+` | `v1.8.0+` | {"minecraft:custom_data":{`smelting_output`:{`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
+| `N/A` | `Demo Vid` | {data: {`smelt_data`: {item: {`...`}}}} | Merges item to output when [smelted](https://minecraft.wiki/w/Smelting)   |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`CustomSmeltData`: {`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{id: "..."}`, `{loot: "..."}`, `{storage: "..."}`, `{nbt: "..."}`</br> |
+| `1.20.5 to 1.21.3` | `v1.5.0 to v1.7.2` | {"minecraft:custom_data": {`custom_smelt_data`: {`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{id: "..."}`, `{loot: "..."}`, `{storage: "..."}`, `{nbt: "..."}`</br> |
+| `1.21.4+` | `v1.8.0+` | {"minecraft:custom_data": {`smelting_output`: {`...`}}} | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) <br></br><br>Can use the following parameters:</br><br>`{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{id: "..."}`, `{loot: "..."}`, `{storage: "..."}`, `{nbt: "..."}`</br> |
 </details>
 
 
@@ -206,18 +206,18 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Block | Important NBT Data <br>`v1.3.0+` |
 | :-: | :-: | :-: | :-: |
-| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.wiki/w/Anvil) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.wiki/w/Campfire) | `{data:{Items:[{...}]}}` |
+| `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.wiki/w/Anvil) | `{data: {Items: [{...}]}}` |
+| `1.17+` | `v0.2+` | [#Campfires](https://minecraft.wiki/w/Campfire) | `{data: {Items: [{...}]}}` |
 | `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.wiki/w/Cauldron)  | |
 | `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) | |
-| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.wiki/w/Composter) | `{data:{output:{...}}}` |
+| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.wiki/w/Composter) | `{data: {output: {...}}}` |
 | `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.wiki/w/Crafting_Table) | |
-| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.wiki/w/Enchanting_Table) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.wiki/w/Fletching_Table) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.wiki/w/Furnace) | `{data:{RecipeUsed:{}}}` |
+| `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.wiki/w/Enchanting_Table) | `{data: {Items: [{...}]}}` |
+| `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.wiki/w/Fletching_Table) | `{data: {Items: [{...}]}}` |
+| `1.17+` | `v0.2+` | [#Furnaces](https://minecraft.wiki/w/Furnace) | `{data: {RecipeUsed: {}}}` |
 | `1.20.2+` | `v1.3.0+` | [Jukebox](https://minecraft.wiki/w/Jukebox) | |
-| `1.21+` | `v1.6.0+` | [Loom](https://minecraft.wiki/w/Loom) | `{data:{Items:[{...}]}}` |
-| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.wiki/w/Smithing_Table) | `{data:{Items:[{...}]}}` |
+| `1.21+` | `v1.6.0+` | [Loom](https://minecraft.wiki/w/Loom) | `{data: {Items: [{...}]}}` |
+| `1.17+` | `v0.2+` | [Smithing Table](https://minecraft.wiki/w/Smithing_Table) | `{data: {Items: [{...}]}}` |
 </details>
 
 
@@ -238,9 +238,9 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root>`, `output:...`}</br> |
-| `1.21` | `v1.6.0 to 1.6.2` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`}</br> |
-| `1.21.1 to 1.21.5` | `v1.6.3 to v1.8.5` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`, `restricted_output: true`}</br> |
+| `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6+` | data_api:run/commands/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{score: {name: "...", objective: "..."}}`, `{nbt: "...", storage: "..."}`, `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root>`, `output: ...`}</br> |
+| `1.21` | `v1.6.0 to 1.6.2` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{score: {name: "...", objective: "..."}}`, `{nbt: "...", storage: "..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`}</br> |
+| `1.21.1 to 1.21.5` | `v1.6.3 to v1.8.5` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified. <br></br><br>All inputs including the output can use the following parameters:</br> <br>`Integer ...`, `{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{score: {name: "...", objective: "..."}}`, `{nbt: "...", storage: "..."}`, & `{min: ..., max: ...}` | {`input: ...`, `input2: ...`, `operation: <add\|subtract\|multiply\|divide\|square\|square_root\|range\|mean\|median\|mode>`, `output: ...`, `restricted_output: true`}</br> |
 | `1.21.5+` | `v1.9.0+` | data_api:command/calculate {args: {`...`}} | Calculates a `number` from `inputs`. Arguments are assumed to be `0` if not specified <br></br><br>`#OPERATIONS` offers the following values:</br><br>`add`, `divide`, `mean`, `median`, `mode`, `multiply`, `range`, `square`, `square_root`, `subtract`</br> | {`inputs: [...]`, `operation: <#OPERATIONS>`, `output: ...`}</br> |
 </details>
 
@@ -254,10 +254,10 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command:"..."`, `context:"<execute context>"`}</br> |
-| `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`context: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.5+` | `v1.10.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command:"..."`, `slot:"..."`, `target:"..."`, `type:"<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["<#/EXECUTE_CONTEXT>"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command: "..."`, `context: "<execute context>"`}</br> |
+| `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>as_ternary -> {`context: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.5+` | `v1.10.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "<#/EXECUTE_CONTEXT>"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["<#/EXECUTE_CONTEXT>"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
 </details>
 
 <details>
@@ -294,7 +294,7 @@ Notes:
 | `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` | |
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`slot: "<armor. ...\| container. ...\|weapon. ...>"`} |
 | `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`slot: "<armor. ...\|container. ...\|weapon. ...>"`} |
-| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`pickup_delay: "<true\|false>"`, `slot:"<armor. ...\|container. ...\|weapon. ...>"`, `target: "..."`, `type: "..."`} |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`pickup_delay: "<true\|false>"`, `slot: "<armor. ...\|container. ...\|weapon. ...>"`, `target: "..."`, `type: "..."`} |
 </details>
 
 <details>
@@ -302,7 +302,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.10.0+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works <br></br><br>Both "base" and "inputs" can use the following parameters:</br> <br>`{block:"...", nbt:"..."}`, `{entity:"...", nbt:"..."}`, `{score:{name:"...", objective:"..."}}`, `{storage:"...", nbt:"..."}`, `{slot: "...", target: "...", type: "..."}` | {`base: {...}`, `inputs: [...]`}</br> |
+| `1.21.5+` | `v1.10.0+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works <br></br><br>Both "base" and "inputs" can use the following parameters:</br> <br>`{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{score: {name: "...", objective: "..."}}`, `{nbt: "...", storage: "..."}`, `{slot: "...", target: "...", type: "..."}` | {`base: {...}`, `inputs: [...]`}</br> |
 </details>
 
 <details>
@@ -332,8 +332,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.2` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` | {`cast:"..." (with_cast only)`, `command:"..."`, `distance: ...`, `entity:"..."`} <br></br><br>on_block(with_cast) -> {`cast:"..." (with_cast only)`, `command:"..."`, `distance: ...`}</br> |
-| `1.21.4+` | `v1.8.3+` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command:"..."`, `context:"..." (with_context only)`, `distance: ...`, `entity:"..."`} <br></br><br>on_block(with_context) -> {`command:"..."`, `context:"..." (with_cast only)`, `distance: ...`}</br> |
+| `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.2` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` | {`cast: "..." (with_cast only)`, `command: "..."`, `distance: ...`, `entity: "..."`} <br></br><br>on_block(with_cast) -> {`cast: "..." (with_cast only)`, `command: "..."`, `distance: ...`}</br> |
+| `1.21.4+` | `v1.8.3+` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`, `entity: "..."`} <br></br><br>on_block(with_context) -> {`command: "..."`, `context: "..." (with_cast only)`, `distance: ...`}</br> |
 </details>
 
 <details> 
@@ -439,8 +439,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`book:true`}} | Allows item to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`book:true`}} | Allows item to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`book: true`}} | Allows item to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data": {`book: true`}} | Allows item to be placed inside a [chiseled bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) |
 </details>
 
 <details>
@@ -448,8 +448,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`inv_drop:true`}} | Sets an [item](https://minecraft.wiki/w/Item) to drop from a player's inventory |
-| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data":{`drops_from_inventory:true`}} | Sets an [item](https://minecraft.wiki/w/Item) to drop from a player's inventory |
+| `1.17 to 1.20.4` | `v0.2 to v1.4.1` | {data: {`inv_drop: true`}} | Sets an [item](https://minecraft.wiki/w/Item) to drop from a player's inventory |
+| `1.20.5+` | `v0.5.0+` | {"minecraft:custom_data": {`drops_from_inventory: true`}} | Sets an [item](https://minecraft.wiki/w/Item) to drop from a player's inventory |
 </details>
 
 <details>
@@ -457,14 +457,14 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{Effects:[{`id:"dev:preset"`, `item`:`"..."`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{Effects:[{`id:"data_api:preset"`, `item`:`"..."`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
-| `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data:{Effects:[{`id:"minecraft:saturation"`, `lvl`:`<1 to 255>`}]}} | Adds [saturation](https://minecraft.wiki/w/Saturation) when consumed |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{...}` |
-| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data:{`ReturnItem`:"`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`return_item`:"`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data":{`return_item`:{`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components:{...}`, `count:...`, `id:"..."`</br> |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food":{using_converts_to:{...}}` |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data: {Effects: [{`id: "dev:preset"`, `item`: `"..."`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {Effects: [{`id: "data_api:preset"`, `item`: `"..."`}]}} | Copies the [effects](https://minecraft.wiki/w/Effect) of vanilla foods when consumed |
+| `1.16 to 1.20.4` | `v0.0 to v1.4.1` | {data: {Effects: [{`id: "minecraft:saturation"`, `lvl`: `<1 to 255>`}]}} | Adds [saturation](https://minecraft.wiki/w/Saturation) when consumed |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food": {...}` |
+| `1.16 to 1.20.2` | `v0.0 to v0.2` | {data: {`ReturnItem`: "`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`return_item`: "`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`return_item`: {`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components: {...}`, `count: ...`, `id: "..."`</br> |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food": {using_converts_to: {...}}` |
 </details>
 
 <details>
@@ -472,10 +472,10 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.0 to v0.1` | {data:{`FireCMD`:`...`}} <br>{data:{`Fireproof:true`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`fire_cmd`:`...`}} <br>{data:{`fireproof:true`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`fireproof:true`}} | Makes [item](https://minecraft.wiki/w/Item) `invulnerable` when set on fire |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:fire_resistant":{}` |
+| `1.17 to 1.20.2` | `v0.0 to v0.1` | {data: {`FireCMD`: `...`}} <br>{data: {`Fireproof: true`}}</br> | Sets `custom_model_data` of the temporary [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) <br>Turns into `netherite_scrap` when on fire; returns to normal in your inventory</br> |
+| `1.17 to 1.20.2` | `v0.2` | {data: {`fire_cmd`: `...`}} <br>{data: {`fireproof: true`}}</br> | Sets `custom_model_data` of the temporary `netherite_scrap` <br>Turns into [netherite_scrap](https://minecraft.wiki/w/Netherite_Scrap) when on fire; returns to normal in your inventory</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`fireproof: true`}} | Makes [item](https://minecraft.wiki/w/Item) `invulnerable` when set on fire |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:fire_resistant": {}` |
 </details>
 
 <details>
@@ -487,17 +487,17 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data:{`delete:true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`copy_data`:{`...`}}} | Copies from provided data to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block:"", nbt:"..."}`, `{entity:"", nbt:"..."}`, `{id:"..."}`, `{loot:"..."}`, `{storage:"..."}`, `{nbt:"..."}`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`run_command`:"`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
-| `1.16 to 1.20.2` | `v0.2` | {`summon`:"`...`"} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`summon`:{`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type:"..."}`, `{nbt:"..."}`, `{position:"..."}`</br> |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`use`:{`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete:true`, `disable_riding:true`, `hand:"<mainhand\|offhand>"`, `run_command:"..."` |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`</br> |
-| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
-| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `playsound:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
-| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage:true`, `convert_item:{...} (!consume)`, `cooldown:... (use)`, `delete:true (!consume)`, `disable_riding:true (use)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `hand:"<mainhand\|offhand> (!drop, !tick)"`, `loot:"..."`, `max_uses:...`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:... (tick)`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
-| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: "`<#TRIGGER_TYPE>`", `...`}]}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consume_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`convert_item:{...} (!consume)`, `delete:true (!consume)`, `entity_data:{...} (!consume, !use)`, `function:"..."`, `loot:"..."`, `on_ground:true (drop)`, `on_target:true`, `particle:"..."`, `predicate:"..."`, `run_command:"..."`, `slot:...`, `sound:"..."`, `summon:"..."`, `swap:[...] (!consume, !drop)`</br> |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data: {`delete: true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`copy_data`: {`...`}}} | Copies from provided data to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{block: "...", nbt: "..."}`, `{entity: "...", nbt: "..."}`, `{id: "..."}`, `{loot: "..."}`, `{storage: "..."}`, `{nbt: "..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`run_command`: "`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
+| `1.16 to 1.20.2` | `v0.2` | {`summon`: "`...`"} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`summon`: {`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type: "..."}`, `{nbt: "..."}`, `{position: "..."}`</br> |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`use`: {`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete: true`, `disable_riding: true`, `hand: "<mainhand\|offhand>"`, `run_command: "..."` |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`</br> |
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `cooldown: ... (use)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `cooldown: ... (use)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `sound: "..."`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: "`<#TRIGGER_TYPE>`", `...`}]}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consume_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`convert_item: {...} (!consume)`, `delete: true (!consume)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `loot: "..."`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ...`, `sound: "..."`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
 
 | MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
@@ -512,9 +512,9 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`compost`:`...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
-| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.4` | {"minecraft:custom_data":{`compost`:`...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
-| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_data":{`compostable`:{`...`}}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`chance: <1-100>` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`compost`: `...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.4` | {"minecraft:custom_data": {`compost`: `...`}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`<1-100>`, `false`, `true` |
+| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_data": {`compostable`: {`...`}}} | Allows item to interact with the [composter](https://minecraft.wiki/w/Composter) <br></br><br>Can use the following parameters:</br><br>`chance: <1-100>` |
 </details>
 
 <details>
@@ -522,8 +522,8 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display:{`OriginalName`:`'{"...":"..."}'`}} | If item's `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.wiki/w/Item_Frame) |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_name":"..."` |
+| `1.17 to 1.20.4` | `v0.0 to v1.4.1` | {display: {`OriginalName`: `'{...}'`}} | If item's `display` name matches this value it will not show up when placed in an [item frame](https://minecraft.wiki/w/Item_Frame) |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:item_name": "..."` |
 </details>
 
 <details>
@@ -542,9 +542,9 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item  |
-| `1.20.2+` | `v1.3.0+` | {data:{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
-| `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data":{`prevent_equip:true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
+| `1.17 to 1.20.2` | `v0.2` | {data: {`no_equip: true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item  |
+| `1.20.2+` | `v1.3.0+` | {data: {`prevent_equip: true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
+| `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {"minecraft:custom_data": {`prevent_equip: true`}} | Prevents [entities](https://minecraft.wiki/w/Entity) from wearing item |
 | `1.21.2+` | `VANILLA` | REMOVED | Made obsolete by `"!minecraft:equippable"` |
 </details>
 
@@ -553,9 +553,9 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.17 to 1.20.2` | `v0.2` | {data:{`no_burn:true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`prevent_fuel:true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
-| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data":{`prevent_fuel:true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.17 to 1.20.2` | `v0.2` | {data: {`no_burn: true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`prevent_fuel: true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
+| `1.20.5+` | `v1.5.0+` | {"minecraft:custom_data": {`prevent_fuel: true`}} | Prevents item from being used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) |
 </details>
 
 <details>
@@ -563,8 +563,8 @@ Notes:
 
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data:{`no_stack:true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items |
-| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size":...` |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`no_stack: true`}} | Prevents an [item](https://minecraft.wiki/w/Item) from stacking with other items |
+| `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:max_stack_size": ...` |
 </details>
 
 
@@ -746,9 +746,9 @@ Notes:
 | :-: | :-: | :- |
 | `1.19_v0.0` | `Jun-6th-2023` | **MISC:**<br>Launched "Developer Resources" • added `settings book`</br> <br></br><br>**FUNCTIONS:**</br><br>Added `disable_connected_hoppers` • added `feedback_null` • added `item_stop` • added `remove/...` • added `tag_thrower` • added `tellraw/clear`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Added `set_count/...` • added `set_damage/...`</br> <br></br><br>**ITEM NBT TAGS:**</br><br>Added `Duarbility` • added `Effects` • added `Enchantments` • added `Fireproof` • added `OriginalName` • added `ReturnItem`</br> <br></br><br>**OBJECTIVES:**</br><br>Added `dev.SetLight`</br> <br></br><br>**PREDICATES:**</br><br>Added `effects/...` • added `has_inventory_space` • added `is_riding` • added `is_sneaking` • added `in_void` • added `light/...` • added `random_chance/...`</br> |
 | `1.20_v0.1` | `Jun-12th-2023` | **MISC:**<br>Added `Custom Mob Support`</br> <br></br><br>**OBJECTIVES:**</br><br>Added `dev.MaxHealth`</br> <br></br><br>**PREDICATES:**</br><br>Added `is_baby` • added `is_dead` • added `is_hurt` • added `is_moving` • added `is_sitting`</br> |
-| `1.20_v0.2` | `Nov-8th-2023` | **MISC:**<br>Renamed to "Data API" • moved settings command</br> <br></br><br>**BLOCKS:**</br><br>Added customizable GUIs • converted [`#campfires`, `#cauldrons`, `crafting_table`, `composter`, `fletching_table`, `#furnaces`, `smithing_table`] into targetable entities</br> <br></br><br>**FUNCTIONS:**</br><br>Added `copy/name_to_customname` • added `copy/entity_data` • added `copy/entity_data_from_tag` • added `drop_item/...`</br> <br></br><br>**ITEMS & MODIFIERS:**</br><br>Added nbt tag `CustomHatData` • added nbt tag `delete:1b` • added nbt tag `inv_drop:1b` • added nbt tag `no_equip:1b` • added nbt tag `summon` • added modifier `dev:set_nbt/display/color/...`</br><br>Renamed nbt tag `NoBurn:1b` to `no_burn:1b`</br> <br></br><br>**OBJECTIVES:**</br><br>Added `dev.DsplLight`<br></br>Removed `dev.Effect`</br> <br></br><br>**PREDICATES:**</br><br>Added `dev:location_check/is_lit` • added `dev:entity_properties/attributes/...` • added `dev:entity_properties/flags/has_been_bred`</br> |
-| `1.20_v1.3.0` | `May-4th-2024` | **MISC:**<br>Changed namespace from `"dev"` to `"data_api"`</br> <br></br><br>**BLOCKS:**</br><br>Updated `"Block Entities"` [added: Anvil, Enchanting Table, Chiseled Bookshelf, Composter, & Jukebox] • updated `Custom GUIs` (added more `command` options & removed `page` limit)</br> <br></br><br>**ENTITIES:**</br><br>Updated `Custom Mobs` (added more `modelstates`, added `custom bucket data`, removed `death` framelimit)</br> <br></br><br>**FUNCTIONS:**</br><br>Added `run/commands/attribute` • added `run/commands/calculate`</br><br>Removed `dev:run/commands/array/...` • removed `dev:run/commands/copy/...` • removed `dev:run/commands/disable_connected_hoppers` • removed `dev:run/commands/item_stop` • removed `dev:run/commands/locate_floor` • removed `dev:run/commands/tag_thrower` • removed `dev:run/commands/tellraw/clear`</br><br>Renamed `dev:run/commands/remove/entity` to `"data_api:run/commands/remove_entity"` • renamed `dev:run/commands/remove/item` to `"data_api:run/commands/remove_item"`</br><br>Updated `run/commands/drop_item`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Added `function/dye_randomly` • added `function/set_potion_color`</br><br>Renamed `set_nbt/color/...` to `"function/set_color/..."`</br><br>Updated `set_count/...` • updated `set_damage/...`</br> <br></br><br>**NBT TAGS:**</br><br>Added `book` • added `compost` • added `copy_data` • added `craftable_on` • added `CustomArmorColor` • added `CustomRecordData` • added `CustomSmeltData` • added `no_stack` • added `use` • added `run_command`</br><br>Removed `FireCMD`</br><br>Renamed `dev:preset` to `"data_api:preset"` • renamed `Durability` to `CustomDurabilityData` • renamed `no_burn` to `"prevent_fuel"` • renamed `no_equip` to `"prevent_equip"`</br><br>Updated `preset` added `"chorus_fruit"` • updated `CustomDurabilityData` • updated `{data:{Enchantments:[...]}` (`name` now modifies based on `level`) • updated `summon` • updated `return_item` • updated `fireproof`</br> <br></br><br>**OBJECTIVES:**</br><br>Renamed `dev.AdvTrigger` to `"adv.Trigger"` • renamed `dev.DsplLight` to `"match.Brightness"` • renamed `dev.GUI` to `"gui.Page"` • renamed `dev.GUIbutton` to `"gui.Button"` • renamed `dev.SetLight` to `"set.Light"`</br> <br></br><br>**PREDICATES:**</br><br>Added `flags/is_crouching` • added `flags/is_on_fire` • added `flags/is_sleeping` • added `flags/is_sprinting` • added `flags/is_swimming`</br><br>Removed `location_check/block_is_lit` • removed `location_check/in_void`</br><br>Renamed `entity_settings/attributes/...` to `"attributes/..."` • renamed `entity_settings/effects/...` to `"effects/..."` • renamed `entity_settings/flags/...` to `"flags/..."`</br> <br></br><br>**SETTINGS:**</br><br>Added `gamerule:data_api/developer_mode`</br><br>Removed `settings:data_api`</br> |
-| `1.20_v1.3.1` | `May-8th-2024` | **MISC:**<br>Misc `bug` fixes • misc `feedback text` changes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added nbt tag `track_color:1b` to custom entities</br><br>Removed model tag `dead_suffocating` • removed model tag `hurt_suffocating` • removed model tag `suffocating`</br> |
+| `1.20_v0.2` | `Nov-8th-2023` | **MISC:**<br>Renamed to "Data API" • moved settings command</br> <br></br><br>**BLOCKS:**</br><br>Added customizable GUIs • converted [`#campfires`, `#cauldrons`, `crafting_table`, `composter`, `fletching_table`, `#furnaces`, `smithing_table`] into targetable entities</br> <br></br><br>**FUNCTIONS:**</br><br>Added `copy/name_to_customname` • added `copy/entity_data` • added `copy/entity_data_from_tag` • added `drop_item/...`</br> <br></br><br>**ITEMS & MODIFIERS:**</br><br>Added nbt tag `CustomHatData` • added nbt tag `delete: true` • added nbt tag `inv_drop: true` • added nbt tag `no_equip: true` • added nbt tag `summon` • added modifier `dev:set_nbt/display/color/...`</br><br>Renamed nbt tag `NoBurn: true` to `no_burn: true`</br> <br></br><br>**OBJECTIVES:**</br><br>Added `dev.DsplLight`<br></br>Removed `dev.Effect`</br> <br></br><br>**PREDICATES:**</br><br>Added `dev:location_check/is_lit` • added `dev:entity_properties/attributes/...` • added `dev:entity_properties/flags/has_been_bred`</br> |
+| `1.20_v1.3.0` | `May-4th-2024` | **MISC:**<br>Changed namespace from `"dev"` to `"data_api"`</br> <br></br><br>**BLOCKS:**</br><br>Updated `"Block Entities"` [added: Anvil, Enchanting Table, Chiseled Bookshelf, Composter, & Jukebox] • updated `Custom GUIs` (added more `command` options & removed `page` limit)</br> <br></br><br>**ENTITIES:**</br><br>Updated `Custom Mobs` (added more `modelstates`, added `custom bucket data`, removed `death` framelimit)</br> <br></br><br>**FUNCTIONS:**</br><br>Added `run/commands/attribute` • added `run/commands/calculate`</br><br>Removed `dev:run/commands/array/...` • removed `dev:run/commands/copy/...` • removed `dev:run/commands/disable_connected_hoppers` • removed `dev:run/commands/item_stop` • removed `dev:run/commands/locate_floor` • removed `dev:run/commands/tag_thrower` • removed `dev:run/commands/tellraw/clear`</br><br>Renamed `dev:run/commands/remove/entity` to `"data_api:run/commands/remove_entity"` • renamed `dev:run/commands/remove/item` to `"data_api:run/commands/remove_item"`</br><br>Updated `run/commands/drop_item`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Added `function/dye_randomly` • added `function/set_potion_color`</br><br>Renamed `set_nbt/color/...` to `"function/set_color/..."`</br><br>Updated `set_count/...` • updated `set_damage/...`</br> <br></br><br>**NBT TAGS:**</br><br>Added `book` • added `compost` • added `copy_data` • added `craftable_on` • added `CustomArmorColor` • added `CustomRecordData` • added `CustomSmeltData` • added `no_stack` • added `use` • added `run_command`</br><br>Removed `FireCMD`</br><br>Renamed `dev:preset` to `"data_api:preset"` • renamed `Durability` to `CustomDurabilityData` • renamed `no_burn` to `"prevent_fuel"` • renamed `no_equip` to `"prevent_equip"`</br><br>Updated `preset` added `"chorus_fruit"` • updated `CustomDurabilityData` • updated `{data: {Enchantments: [...]}` (`name` now modifies based on `level`) • updated `summon` • updated `return_item` • updated `fireproof`</br> <br></br><br>**OBJECTIVES:**</br><br>Renamed `dev.AdvTrigger` to `"adv.Trigger"` • renamed `dev.DsplLight` to `"match.Brightness"` • renamed `dev.GUI` to `"gui.Page"` • renamed `dev.GUIbutton` to `"gui.Button"` • renamed `dev.SetLight` to `"set.Light"`</br> <br></br><br>**PREDICATES:**</br><br>Added `flags/is_crouching` • added `flags/is_on_fire` • added `flags/is_sleeping` • added `flags/is_sprinting` • added `flags/is_swimming`</br><br>Removed `location_check/block_is_lit` • removed `location_check/in_void`</br><br>Renamed `entity_settings/attributes/...` to `"attributes/..."` • renamed `entity_settings/effects/...` to `"effects/..."` • renamed `entity_settings/flags/...` to `"flags/..."`</br> <br></br><br>**SETTINGS:**</br><br>Added `gamerule:data_api/developer_mode`</br><br>Removed `settings:data_api`</br> |
+| `1.20_v1.3.1` | `May-8th-2024` | **MISC:**<br>Misc `bug` fixes • misc `feedback text` changes • transfered `assets`</br> <br></br><br>**ENTITIES:**</br><br>Added nbt tag `track_color: true` to custom entities</br><br>Removed model tag `dead_suffocating` • removed model tag `hurt_suffocating` • removed model tag `suffocating`</br> |
 | `1.20_v1.4.0` | `May-25th-2024` | **MISC:**<br>Updated to Minecraft `1.20.3`</br> <br></br><br>**BLOCKS:**</br><br>Updated `Block Entities`: taking items now uses `left-click` instead of `right-click` • updated `Block Entities`: taking items now uses `entity.item.pickup` sound effect instead of `block.wood.break`</br> <br></br><br>**FUNCTIONS:**</br><br>Removed `feedback_null`</br> <br></br><br>**NBT TAGS:**</br><br>Fixed bug with `CustomSmeltData` having failed `hopper outputs`</br> <br></br><br>**STORAGES:**</br><br>Added `ENTITY."minecraft:item"` • added `ENTITY."#minecraft:item_frames"` • added `ENTITY."minecraft:player"` • added `ENTITY."#minecraft:villagers"`</br> |
 | `1.20_v1.4.1` | `May-28th-2024` | Updated to Minecraft `1.20.4`|
 | `1.20_v1.5.0` | `Jun-12-2024` | **MISC:**<br>Fixed `Block Entities` bug with `#minecraft:pistons` • updated to Minecraft `1.20.5`</br> <br></br><br>**BLOCKS:**</br><br>Updated `Custom GUIs`</br> <br></br><br>**ENTITIES:**</br><br>Updated `Custom Mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Removed `run/commands/remove_item`</br><br>Updated `run/commands/remove_entity`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Added `minecraft:food_preset/...`</br><br>Removed `data_api:function/set_potion_color/...` • removed `data_api:set_damage/...`</br><br>Updated `data_api:function/set_color/...` • updated `data_api:set_count/...`</br> <br></br><br>**NBT TAGS:**</br><br>Added `attack` • added `consume` • added `tick`</br><br>Updated `book` • updated `compost` • updated `craftable_on` • updated `CustomArmorColor` • updated `CustomHatData` • updated `CustomRecordData` • updated `CustomSmeltData` • updated `inv_drop` • updated `prevent_fuel` • updated `use` • updated `return_item`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `set.Light`</br> <br></br><br></br><br>**PREDICATES:**</br><br>Added `flags/is_scared`</br><br>Updated `flags/has_been_bred` • updated `flags/is_on_fire` • updated `random_chance/...`</br> |
@@ -758,7 +758,7 @@ Notes:
 | `1.20_v1.5.4` | `Jul-1st-2024` | Fixed bug where `Campfires` disable `Hoppers` when not smelting |
 | `1.20_v1.5.5` | `Jul-4th-2024` | Updated to Minecraft `1.20.6`|
 | `1.20_v1.5.6` | `Jul-8th-2024` | Miscellaneous `bug` fixes |
-| `1.21_v1.6.0` | `Jul-22th-2024` | **MISC:**<br>Renamed path `data_api:run/...` to `data_api:...` • optimized code</br> <br></br><br>**BLOCKS:**</br><br>Fixed bug: `composter` custom output breaks with `hoppers`</br><br>Added `minecraft:loom` to `block_entities` list</br> <br></br><br>**CONTAINERS:**</br><br>Updated `gui` nbt tag • updated `data.GUI` to `data.gui` • updated `PlayerGUI` to `player_gui`</br> <br></br><br>**ENTITIES:**</br><br>Fixed bug: `custom_bucket_data` breaks in `creative mode`</br><br>Updated `custom_mob` (added `"flying"` model type)</br> <br></br><br>**FUNCTIONS:**</br><br>Removed `attribute`</br><br>Updated `calculate`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Updated `data_api:functions/dye_randomly` • updated `data_api:functions/set_color/...`</br> <br></br><br>**NBT TAGS:**</br><br>Removed `custom_record_data` • removed `return_item`</br><br>Renamed custom_armor_color to custom_armor_data</br> <br></br><br>**PREDICATES:**</br><br>Added `data_api:flags/can_see_sky` • added `data_api:flags/is_flying` • added `data_api:flags/on_ground`</br><br>Updated `data_api:attributes/...` • updated `data_api:effects/...`</br> <br></br><br>**STORAGES:**</br><br>Updated `data:store` to `data_api:store`</br> |
+| `1.21_v1.6.0` | `Jul-22th-2024` | **MISC:**<br>Renamed path `data_api:run/...` to `data_api: ...` • optimized code</br> <br></br><br>**BLOCKS:**</br><br>Fixed bug: `composter` custom output breaks with `hoppers`</br><br>Added `minecraft:loom` to `block_entities` list</br> <br></br><br>**CONTAINERS:**</br><br>Updated `gui` nbt tag • updated `data.GUI` to `data.gui` • updated `PlayerGUI` to `player_gui`</br> <br></br><br>**ENTITIES:**</br><br>Fixed bug: `custom_bucket_data` breaks in `creative mode`</br><br>Updated `custom_mob` (added `"flying"` model type)</br> <br></br><br>**FUNCTIONS:**</br><br>Removed `attribute`</br><br>Updated `calculate`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Updated `data_api:functions/dye_randomly` • updated `data_api:functions/set_color/...`</br> <br></br><br>**NBT TAGS:**</br><br>Removed `custom_record_data` • removed `return_item`</br><br>Renamed custom_armor_color to custom_armor_data</br> <br></br><br>**PREDICATES:**</br><br>Added `data_api:flags/can_see_sky` • added `data_api:flags/is_flying` • added `data_api:flags/on_ground`</br><br>Updated `data_api:attributes/...` • updated `data_api:effects/...`</br> <br></br><br>**STORAGES:**</br><br>Updated `data:store` to `data_api:store`</br> |
 | `1.21_v1.6.1` | `Jul-31st-2024` | **CONTAINERS:**<br>Fixed `custom_gui` remove_page command • fixed bug with `custom_gui` buttons running when pages were swapped to</br> <br></br><br>**NBT TAGS:**</br><br>Fixed bug with `custom_armor_data` (no longer overides tooltip display)</br> <br></br><br>**STORAGES:**</br><br>Updated `ENTITY`</br> |
 | `1.21_v1.6.2` | `Aug-6th-2024` | Fixed bug with detecting if this `datapack` is loaded |
 | `1.21_v1.6.3` | `Aug-16th-2024` | **MISC:**<br>Updated to Minecraft `1.21.1`</br> <br></br><br>**COMMANDS:**</br><br>Fixed bug where `calculate` would return a number other than `0` for a false nbt check</br><br>Updated `calculate` (added parameter "restricted_output") • updated calculate ("mode" operation can now output multiple values)</br> <br></br><br>**CONTAINERS:**</br><br>Updated `minecart_gui` to also work on `minecraft:chest_boat`</br> <br></br><br>**SETTINGS:**</br><br>Added `load_text` toggle option</br> |
