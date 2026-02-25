@@ -372,7 +372,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.10.0+` | global:`summon` | Summons an entity | {`entity: "..."`} <br>{entity: {`count: ...`, `id: "..."`}}</br> |
+| `1.21.5+` | `v1.10.0+` | global:`summon` | Summons an entity | {`entity: "..."`} <br>{entity: {`convert_user: true (optional)`, `count: ... (optional)`, `id: "..."`, `position: <"..." \| [...]> (optional)`, `nbt: {...} (optional)`}}</br> |
 </details>
 
 <details>
