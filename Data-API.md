@@ -316,7 +316,7 @@ Notes:
 <details>
 <summary> Modify Data </summary>
 
-- *Main Article: [(Data API) Modify Data](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Modify-Data)*
+- *Main article: [(Data API) Modify Data](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Modify-Data)*
 </details>
 
 <details>
