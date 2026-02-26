@@ -282,7 +282,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) | {`#DATA_SELECTORS`} <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | Summons [items](https://minecraft.wiki/w/Item) on ground and removes them from an array | {`#DATA_SELECTORS`} <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
 </details>
 
 <details>
