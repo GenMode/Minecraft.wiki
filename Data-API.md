@@ -283,7 +283,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) | {`nbt: "..."`, `type: "<block\|entity\|storage>"`, `target: "..."`} |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`drop_items` | Removes data in an array and drops them as [items](https://minecraft.wiki/w/Item) | {<`#TARGET_SELECTORS`>} <br></br><br>Inputs:</br><br>- [TARGET_SECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
 </details>
 
 <details>
