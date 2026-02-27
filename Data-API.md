@@ -205,7 +205,7 @@ Merges nbt to an [item's](https://minecraft.wiki/w/Item) smelting output. `(Note
 The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using markers with associated nbt data
 
 | MC Version | DP Update | Block | Important NBT Data <br>`v1.3.0+` |
-| :-: | :-: | :-: | :-: |
+| :-: | :-: | :-: | :- |
 | `1.20.2+` | `v1.3.0+` | [#Anvil](https://minecraft.wiki/w/Anvil) | {data: {`Items: [{...}]`}} |
 | `1.17+` | `v0.2+` | [#Campfires](https://minecraft.wiki/w/Campfire) | {data: {`Items: [{...}]`}} |
 | `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.wiki/w/Cauldron)  | |
