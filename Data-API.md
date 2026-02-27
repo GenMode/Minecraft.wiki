@@ -210,7 +210,7 @@ The following [blocks](https://minecraft.wiki/w/Block) can now be targeted using
 | `1.17+` | `v0.2+` | [#Campfires](https://minecraft.wiki/w/Campfire) | {data: {`Items: [{...}]`}} |
 | `1.17+` | `v0.2+` | [Cauldrons](https://minecraft.wiki/w/Cauldron)  | |
 | `1.20.2+` | `v1.3.0+` | [Chiseled Bookshelf](https://minecraft.wiki/w/Chiseled_Bookshelf) | |
-| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.wiki/w/Composter) | {data: {`output: #ITEM_SELECTORS}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> |
+| `1.20.2+` | `v1.3.0+` | [Composter](https://minecraft.wiki/w/Composter) | {data: {`output: #ITEM_SELECTORS`}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> |
 | `1.17+` | `v0.2+` | [Crafting Table](https://minecraft.wiki/w/Crafting_Table) | |
 | `1.20.2+` | `v1.3.0+` | [Enchanting Table](https://minecraft.wiki/w/Enchanting_Table) | {data: {`Items: [{...}]`}} |
 | `1.17+` | `v0.2+` | [Fletching Table](https://minecraft.wiki/w/Fletching_Table) | {data: {`Items: [{...}]`}} |
