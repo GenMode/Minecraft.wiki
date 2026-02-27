@@ -190,9 +190,9 @@ Merges nbt to an [item's](https://minecraft.wiki/w/Item) smelting output. `(Note
 | MC Version | DP Update | NBT Tag | Description | 
 | :-: | :-: | :- | :- |
 | `N/A` | `Demo Vid` | {data: {`smelt_data`: {item: {`...`}}}} | Merges [item](https://minecraft.wiki/w/Item) to output when [smelted](https://minecraft.wiki/w/Smelting)   |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`CustomSmeltData`: {`<id: "..." \| #IMPORT_SELECTORS>`}}} <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) |
-| `1.20.5 to 1.21.3` | `v1.5.0 to v1.7.2` | {"minecraft:custom_data": {`custom_smelt_data`: {`<id: "..." \| #IMPORT_SELECTORS>`}}} <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) |
-| `1.21.4+` | `v1.8.0+` | {"minecraft:custom_data": {`smelting_output`: {`<id: "..." \| #IMPORT_SELECTORS>`}}} <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`CustomSmeltData: #ITEM_SELECTORS`}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) |
+| `1.20.5 to 1.21.3` | `v1.5.0 to v1.7.2` | {"minecraft:custom_data": {`custom_smelt_data: #ITEM_SELECTORS`}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) |
+| `1.21.4+` | `v1.8.0+` | {"minecraft:custom_data": {`smelting_output: #ITEM_SELECTORS`}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Merges data to output when [smelted](https://minecraft.wiki/w/Smelting) |
 </details>
 
 
