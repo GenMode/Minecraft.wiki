@@ -309,7 +309,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | global:`give` | Summons an [item](https://minecraft.wiki/w/Item) | {`item: "..."`} <br>{item: {`components: {...}`, `count: ...`, `id: "..."`}}</br> |
+| `1.21.5+` | `v1.9.0+` | global:`give` | Summons an [item](https://minecraft.wiki/w/Item) | {`item: "..."`} <br>{item: {`#ITEM_PARAMETERS`, `modifiers [...]`}}</br> <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> |
 </details>
 
 <details>
