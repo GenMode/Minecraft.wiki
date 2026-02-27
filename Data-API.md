@@ -464,7 +464,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food": {...}` |
 | `1.16 to 1.20.2` | `v0.0 to v0.2` | {data: {`ReturnItem`: "`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br> |
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`return_item`: "`...`"}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed <br></br><br>Can use the following values:</br><br>`minecraft:bowl`, `minecraft:bucket`, `minecraft:glass_bottle`, `minecraft:stick`</br>  |
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`return_item`: {`...`}}} | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> <br></br><br>Can use the following parameters:</br><br>`components: {...}`, `count: ...`, `id: "..."`</br> |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`return_item`: {`#ITEM_PARAMETERS`}}} <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> | Returns a specified [item](https://minecraft.wiki/w/Item) when consumed</br> |
 | `1.20.5+` | `VANILLA` | REMOVED | Made obsolete by `"minecraft:food": {using_converts_to: {...}}` |
 </details>
 
