@@ -253,10 +253,10 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command: "..."`, `context: "<execute context>"`}</br> |
-| `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>as_ternary -> {`context: "#/EXECUTE_CONTEXT"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
-| `1.21.5+` | `v1.10.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} <br></br><br>as_ternary -> {`condition: "#/EXECUTE_CONTEXT"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["#/EXECUTE_CONTEXT"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> |
+| `1.21.4` | `v1.8.0 to v1.8.4` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`at_world_floor`, `on_container`, `on_item`, `on_inventory`, `while`</br>| {`command: "..."`, `#SLOT_SELECTORS`} <br></br><br>at_world_floor -> {`command: "..."`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>while -> {`command: "..."`, `context: "<execute context>"`}</br> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
+| `1.21.5` | `v1.8.5` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `#SLOT_SELECTORS`} <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
+| `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `#SLOT_SELECTORS`} <br></br><br>as_ternary -> {`context: "#/EXECUTE_CONTEXT"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
+| `1.21.5+` | `v1.10.0+` | data_api:command/run_command/`...` | Runs specified [command](https://minecraft.wiki/w/Commands) <br></br><br>Offers the following options:</br><br>`as_ternary`, `from_array`, `from_pool`, `if_array`, `on_container`, `on_item`, `on_inventory`</br>| {`command: "..."`, `#SLOT_SELECTORS`} <br></br><br>as_ternary -> {`condition: "#/EXECUTE_CONTEXT"`, `if: "..."`, `unless: "..."`}</br> <br></br><br>from_array -> {`commands: [<"..."\|{run_command: "..."}>]`}</br> <br></br><br>from_pool -> {`pool: ["..."]`}</br> <br></br><br>if_array -> {`command: "..."`, `conditions: ["#/EXECUTE_CONTEXT"]`}</br> <br></br><br>on_inventory -> {`command: "..."`}</br> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
 </details>
 
 <details>
@@ -264,7 +264,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item <br></br><br>`#DAMAGE_ACTIONS` uses the following parameters:</br><br>`break: <true \| false \|force>`, `max_damage: ...`, `value: ...` | {`damage: {<#DAMAGE_ACTIONS>}`, `slot: "..."`, `target: "..."`, `type: "<block\|entity>"`} |
+| `1.21.4+` | `v1.8.0+` | data_api:command/`damage_item` | Applies specified [damage](https://minecraft.wiki/w/Durability) to an item | {damage: {`#DAMAGE_PARAMETERS`}, `#SLOT_SELECTORS`} <br></br><br>Inputs:</br><br>- [DAMAGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#damage)</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
 </details>
 
 <details>
@@ -293,7 +293,7 @@ Notes:
 | `1.17 to 1.20.2` | `v0.2` | dev:run/commands/drop_item/`...` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot <br></br><br>Can use the following parameters:</br><br>`armor. ...`, `container. ...`, `weapon. ...` | |
 | `1.20.2 to 1.20.6` | `v1.3.0 to v1.5.6` | data_api:run/commands/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`slot: "<armor. ...\| container. ...\|weapon. ...>"`} |
 | `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`slot: "<armor. ...\|container. ...\|weapon. ...>"`} |
-| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`pickup_delay: "<true\|false>"`, `slot: "<armor. ...\|container. ...\|weapon. ...>"`, `target: "..."`, `type: "..."`} |
+| `1.21 to 1.21.4` | `v1.6.0 to v1.8.4` | data_api:command/`drop_item` | Drops an [item](https://minecraft.wiki/w/Item) from a specified slot | {`pickup_delay: "<true\|false>"`, `#SLOT_SELECTORS`} <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
 </details>
 
 <details>
@@ -349,7 +349,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | data_api:command/`set_<count\|damage>` | Modifies the <count\|damage> of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `slot: "..."`, `target: "..."`, `type: "..."`, `value: ...`} |
+| `1.21.5+` | `v1.9.0+` | data_api:command/`set_<count\|damage>` | Modifies the <count\|damage> of an [item](https://minecraft.wiki/w/Item) | {`add: <false\|true>`, `value: ...`, `#SLOT_SELECTORS`} <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
 </details>
 
 <details>
