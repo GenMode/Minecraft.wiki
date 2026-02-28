@@ -3,7 +3,7 @@
 
 | Recipes Plus |
 | :-: |
-| [![](https://i.imgur.com/eYlsOmh.png "Title card for Recipes Plus")](https://i.imgur.com/FpjfTrk.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jun 12 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.7.1](https://modrinth.com/project/RWf9UJdD/version/1.7.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gens-recipes-plus)</br><br>• [Modrinth](https://modrinth.com/project/RWf9UJdD)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/)</br><br>• [Smithed](https://smithed.net/packs/recipes_plus)</br> |
+| [![](https://i.imgur.com/eYlsOmh.png "Title card for Recipes Plus")](https://i.imgur.com/FpjfTrk.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jun 12 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.7.2](https://modrinth.com/project/RWf9UJdD/version/1.7.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br><br>[1.15](https://minecraft.wiki/w/Java_Edition_1.15) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gens-recipes-plus)</br><br>• [Modrinth](https://modrinth.com/project/RWf9UJdD)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-crafting-overhaul-datapack/)</br><br>• [Smithed](https://smithed.net/packs/recipes_plus)</br> |
 
 This datapack intends to add common sense additions like dye mixing or slabs to blocks. Minecraft recipes could use a reboot and this is perfect for that.
 
@@ -242,9 +242,9 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.5.2` | `Aug-9th-2025` | Updated to Minecraft `1.21.8` |
 | `1.21_v1.6.0` | `Nov-8th-2025` | **MISC:**<br>Updated to Minecraft `1.21.9`</br> <br></br><br>**RECIPES:**</br><br>updated `data_variants`, `elytra_fortifying`, `environmental_crafting`, `expanded_stonecutting`, `material_consistency`, and `smelting`</br> |
 | `1.21_v1.6.1` | `Dec-13th-2025` | Updated to Minecraft `1.21.10` |
-| `1.21_1.7.0` | `Jan-3rd-2025` | Incorporated salvaging mechanic from [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
-| `1.21_v1.7.1` | `Jan-7th-2025` | Added `Slime Ball` to salvaging<br>Updated `Blaze Powder`, `Carved Pumpkin`, and `Torch` salvaging</br> |
-| `1.21_v1.7.2` | `TBA` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**RECIPES:**</br><br>Updated `misc` and `salvaging` recipes</br> |
+| `1.21_1.7.0` | `Jan-3rd-2026` | Incorporated salvaging mechanic from [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
+| `1.21_v1.7.1` | `Jan-7th-2026` | Added `Slime Ball` to salvaging<br>Updated `Blaze Powder`, `Carved Pumpkin`, and `Torch` salvaging</br> |
+| `1.21_v1.7.2` | `Feb-28th-2026` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**RECIPES:**</br><br>Updated `misc` and `salvaging` recipes</br> |
 | `1.21_v1.7.3` | `TBA` | **RECIPES:**<br>Updated `Environmental Crafting`, `Material Consistency`, `Material Reverting`, `Misc`, and `Salvaging` |
 </details>
 
