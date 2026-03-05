@@ -757,6 +757,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.21_v1.9.5` | `Nov-30th-2025` | Updated to Minecraft `1.21.10` |
 | `1.21_v1.9.6` | `Jan-10th-2026` | **MISC:**<br>Optimized code</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `set.light`</br> <br></br><br>**PREDICATES:**</br><br>Updated `trigger` predicates</br> |
 | `1.21_v1.9.7` | `Jan-31st-2026` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**PREDICATES:**</br><br>Moved `data_api:effects/...` to `minecraft:effects/...`</br><br>Updated `flags/...`</br> |
+| `1.21_v1.10.0` | `TBA` | **FUNCTIONS:**<br>Added `dye_item` and `global:summon`</br><br>Updated `modify_data/...` and `run_command/...`</br> <br></br><br>**ITEM MODELS:**</br><br>Updated `dye_randomly` and `set_color`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_commands`</br> <br></br><br>**STORAGES:**</br><br>Added `color_values` and `data_types`</br> |
 </details>
 
 
