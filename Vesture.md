@@ -48,7 +48,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 </details>
 
 <details>
-<summary> Fancy Mobs </summary>
+<summary> Fancy Mob Pool </summary>
 
 | MC Version | DP Update | Storage | Path | Description |
 | :-: | :-: | :-: | :- | :- |
