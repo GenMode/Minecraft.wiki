@@ -56,10 +56,11 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 <summary> Options </summary>
 
 | Pack Update | Command | Description | Macro Arguments |
-| :-: | :- | :-: | :- |
-| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
-| `v1.3.10 to v1.3.11` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {`set`:`"..."`} <br></br><br>Uses the following inputs:</br> <br>`"always" (mode)`, `"#COLORNAME" (color)`, `"#HEXCODE" (color)`, `"item" (mode)`</br> |
-| `v2.0.0+` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`format`, `mode`, `trigger`</br>  | {`...`} <br></br><br>Uses the following inputs:</br> <br>`set:"{#JSONTEXT}" (format)`,`set:"..." (format)`, `set:"<always\|item>" (trigger)`, `set:"<blocks\|blocks_and_entities\|entities>" (mode)`, `type:"<block\|entity>" (format)`</br> |
+| :-: | :- | :- | :- |
+| `v1.2.0 to v1.3.9` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`display_color`, `display_mode`</br>  | {set: "`...`"} <br></br><br>Uses the following inputs:</br> <br>`<always \| item> (mode)`, `<#COLORNAME \| #HEXCODE>" (color)`</br> |
+| `v1.3.10 to v1.3.11` | /function gamerule:block_reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`color`, `mode`</br>  | {set: "`...`"} <br></br><br>Uses the following inputs:</br> <br>`<always \| item> (mode)`, `<#COLORNAME \| #HEXCODE>" (color)`</br> |
+| `v2.0.0 to v2.0.15` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`format`, `mode`, `trigger`</br>  | format -> {`set: "<"..." \| {#JSONTEXT}>"`, `type: "<block\|entity>"`} <br></br><br>mode -> {`set: "<blocks\|blocks_and_entities\|entities>"`}</br> <br></br><br> trigger -> {`set: "<always\|item>"`} |
+| `v2.1.0+` | /function gamerule:reader/`...` | Changes how the `text` is displayed <br></br><br>Can use the following parameters:</br> <br>`channel`, `format`, `mode`, `trigger`</br>  | channel -> {`set: "<actionbar \| subtitle \| title>"`} <br></br><br>format -> {`set: "<"..." \| {#JSONTEXT}>"`, `type: "<block\|entity>"`}</br> <br></br><br>mode -> {`set: "<blocks\|blocks_and_entities\|entities>"`}</br> <br></br><br> trigger -> {`set: "<always\|item>"`} |
 </details>
 
 <details open>
@@ -125,6 +126,7 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v2.0.13` | `Dec-27th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.5` |
 | `1.21_v2.0.14` | `Jan-24th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.6` |
 | `1.21_v2.0.15` | `Feb-14th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.7` |
+| `1.21_v2.1.0`` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.0`</br> <br></br><br>**SETTINGS:**</br><br>Added `"channel"` setting to change display channel</br> |
 </details>
 
 
