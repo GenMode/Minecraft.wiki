@@ -190,7 +190,7 @@ Notes:
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.10.0+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works | {base: {`#IMPORT_SELECTORS`}, inputs: [`#IMPORT_SELECTORS`]}</br> <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> |
+| `1.21.5+` | `v1.10.0+` | data_api:command/dye_item | Calculates a dye value by averaging colors the same way vanilla dye crafting works | {base: {`#IMPORT_SELECTORS`}, inputs: [`#IMPORT_SELECTORS (color)`]}</br> <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> |
 </details>
 
 <details>
@@ -230,11 +230,16 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.21.4+` | `v1.8.0+` | data_api:entity/`remove` | Kills an entity without [drops](https://minecraft.wiki/w/Loot_Table)/[particle effects](https://minecraft.wiki/w/Particles) |
 </details>
 
+<details>
+<summary> Set Color </summary>
+
+| MC Version | DP Update | Function | Description | Macro Args |
+| :-: | :-: | :- | :- | :- |
+| `1.21.5+` | `v1.10.0+` | data_api:command/`set_color` | Modifies the color of an [item](https://minecraft.wiki/w/Item) | {`value: #IMPORT_SELECTORS (color)`, `#SLOT_SELECTORS`} <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
+</details>
 
 <details>
 <summary> Set Count & Damage </summary>
-
-Runs a command either on the block or as the entity you're looking at. The following temporary tags are also applied to help targeting: `raycast.block`, `raycast.entity`, `raycast.user`
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
@@ -646,7 +651,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `1.21_v1.9.5` | `Nov-30th-2025` | Updated to Minecraft `1.21.10` |
 | `1.21_v1.9.6` | `Jan-10th-2026` | **MISC:**<br>Optimized code</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_command_data`</br> <br></br><br>**OBJECTIVES:**</br><br>Updated `set.light`</br> <br></br><br>**PREDICATES:**</br><br>Updated `trigger` predicates</br> |
 | `1.21_v1.9.7` | `Jan-31st-2026` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**PREDICATES:**</br><br>Moved `data_api:effects/...` to `minecraft:effects/...`</br><br>Updated `flags/...`</br> |
-| `1.21_v1.10.0` | `TBA` | **FUNCTIONS:**<br>Added `dye_item` and `global:summon`</br><br>Updated `modify_data/...` and `run_command/...`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Updated `dye_randomly` and `set_color`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_commands`</br> <br></br><br>**STORAGES:**</br><br>Added `color_values` and `data_types`</br> |
+| `1.21_v1.10.0` | `TBA` | **FUNCTIONS:**<br>Added `dye_item`, `set_color`, and `global:summon`</br><br>Updated `modify_data/...` and `run_command/...`</br> <br></br><br>**ITEM MODIFIERS:**</br><br>Updated `dye_randomly` and `set_color`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_commands`</br> <br></br><br>**STORAGES:**</br><br>Added `color_values` and `data_types`</br> |
 </details>
 
 
