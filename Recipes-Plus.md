@@ -245,7 +245,8 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_1.7.0` | `Jan-3rd-2026` | Incorporated salvaging mechanic from [Stonecutter Salvage](https://github.com/GenMode/Minecraft/wiki/Stonecutter-Salvage) |
 | `1.21_v1.7.1` | `Jan-7th-2026` | Added `Slime Ball` to salvaging<br>Updated `Blaze Powder`, `Carved Pumpkin`, and `Torch` salvaging</br> |
 | `1.21_v1.7.2` | `Feb-28th-2026` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**RECIPES:**</br><br>Updated `misc` and `salvaging` recipes</br> |
-| `1.21_v1.7.3` | `Mar-14th-2026` | Updated `Environmental Crafting`, `Material Consistency`, `Material Reverting`, `Misc`, and `Salvaging` |
+| `1.21_v1.7.3` | `Mar-14th-2026` | Updated `Environmental Crafting`, `Material Consistency`, `Material Reverting`, `Misc`, and `Salvaging` recipes |
+| `1.21_v1.7.4` | `TBA` | Updated `material_consistency`, `more_stonecutting`, `salvaging`, `misc` recipes |
 </details>
 
 
