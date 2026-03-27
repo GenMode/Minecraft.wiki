@@ -19,6 +19,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `Cobblemon` | [![](https://i.imgur.com/1G2gW9H.png "Cobbledex: Recrafted [Modrinth]")](https://modrinth.com/mod/cobbledex)[![](https://i.imgur.com/agPr5uI.png "Cobblemon [Website]")](https://cobblemon.com/en)[![](https://i.imgur.com/9A6RuC3.png "Cobblemon Unimplemented Items [Modrinth]")](https://modrinth.com/mod/cobblemon-unimplemented-items) |
 | `Create` | [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) |
 | `Farmer's Delight` | [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) |
+| `Let's Do` | `TBA` |
 
 *Projects with added compatibility*
 </details>
