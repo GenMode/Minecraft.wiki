@@ -20,7 +20,6 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `Create` | [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) |
 | `Farmer's Delight` | [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) |
 | `Let's Do` | `TBA` |
-| `McCaw's` | `TBA` |
 
 *Projects with added compatibility*
 </details>
