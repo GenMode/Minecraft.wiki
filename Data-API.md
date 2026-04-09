@@ -259,7 +259,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.10.0+` | global:`summon` | Summons an entity | {`entity: "..."`} <br>{entity: {`convert_user: true (optional)`, `count: <1-640> (optional)`, `id: "..."`, `position: <"..." \| [...]> (optional)`, `nbt: {...} (optional)`}}</br> |
+| `1.21.5+` | `v1.10` | global:`summon` | Summons an entity | {`entity: "..."`} <br>{entity: {`convert_user: true (optional)`, `count: <1-640> (optional)`, `id: "..."`, `position: <"..." \| [...]> (optional)`, `nbt: {...} (optional)`}}</br> |
+| `1.21.5+` | `v1.10.1+` | global:`summon` | Summons an entity | {`entity: "..."`} <br>{entity: {`convert_user: true (optional)`, `count: <1-640> (optional)`, `id: "..."`, `model: <"..." \| {...}> (optional)`, `position: <"..." \| [...]> (optional)`, `nbt: {...} (optional)`}}</br> |
 </details>
 
 <details>
