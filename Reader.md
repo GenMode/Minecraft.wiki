@@ -127,6 +127,9 @@ If you hover over a [block](https://minecraft.wiki/w/Block) or [entity](https://
 | `1.21_v2.0.14` | `Jan-24th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.6` |
 | `1.21_v2.0.15` | `Feb-14th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.7` |
 | `1.21_v2.1.0` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.0`</br> <br></br><br>**SETTINGS:**</br><br>Added `"channel"` setting to change display channel</br> |
+| `26.1_v2.1.1` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.1` and `Ipla` |
+| `26.1_v2.1.2` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.2` |
+| `26.1_v2.1.3` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.3` |
 </details>
 
 
