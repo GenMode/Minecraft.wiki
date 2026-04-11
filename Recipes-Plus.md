@@ -20,6 +20,7 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `Create` | [![](https://i.imgur.com/EP4Qjk0.png "Create")](https://github.com/Creators-of-Create/Create/wiki) |
 | `Farmer's Delight` | [![](https://i.imgur.com/xAayCFu.png "Farmer's Delight")](https://github.com/vectorwing/FarmersDelight/wiki) |
 | `Let's Do` | [![](https://i.imgur.com/8gWQUp2.png "[Let's Do] Beachparty")](https://lets-do.ch/wiki/beachparty/)[![](https://i.imgur.com/8IxIsL3.png "[Let's Do] Brewery")](https://github.com/Let-s-Do-Collection/Brewery/wiki)[![](https://i.imgur.com/CFdixt6.png "[Let's Do] Candlelight")](https://github.com/Let-s-Do-Collection/Candlelight/wiki)[![](https://i.imgur.com/VXyZU7b.png "[Let's Do] Farm & Charm")](https://lets-do.ch/wiki/farm-and-charm/)[![](https://i.imgur.com/i6NY66L.png "[Let's Do] HerbalBrews")](https://lets-do.ch/wiki/herbalbrews/)[![](https://i.imgur.com/TBXZvCH.png "[Let's Do] Vinery")](https://lets-do.ch/wiki/vinery/)[![](https://i.imgur.com/vwnJmTu.png "[Let's Do] WilderNature")](https://lets-do.ch/wiki/wildernature/) |
+| `Valkyrien Skies` | |
 
 *Projects with added compatibility*
 </details>
