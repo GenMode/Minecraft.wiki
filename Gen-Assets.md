@@ -94,7 +94,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `1.21_v0.3.9` | `Feb-21st-2026` | Added resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.21_v0.4.0` | `Mar-21st-2026` | Added resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `1.21_v0.4.1` | `Mar-31st-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
-| `1.21_v0.5.0` | `Mar-31st-2026` | Added resources for [Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
+| `1.21_v0.5.0` | `Apr-18th-2026` | Added resources for [Reader](https://github.com/GenMode/Minecraft/wiki/Reader) |
 </details>
 
 
