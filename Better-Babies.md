@@ -3,7 +3,7 @@
 
 | Better Babies |
 | :-: |
-| [![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jul 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.8.7](https://modrinth.com/project/W9qgAZfz/version/0.8.7)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.20](https://minecraft.wiki/w/Java_Edition_1.20) - [26.1](https://minecraft.wiki/w/Java_Edition_26.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/better-babies)</br><br>• [Modrinth](https://modrinth.com/project/W9qgAZfz)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br><br>• [Smithed](https://smithed.net/packs/better_babies)</br> |
+| [![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jul 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.8.8](https://modrinth.com/project/W9qgAZfz/version/0.8.8)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.20](https://minecraft.wiki/w/Java_Edition_1.20) - [26.1](https://minecraft.wiki/w/Java_Edition_26.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/better-babies)</br><br>• [Modrinth](https://modrinth.com/project/W9qgAZfz)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br><br>• [Smithed](https://smithed.net/packs/better_babies)</br> |
 
 I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Mojang](https://minecraft.wiki/w/Mojang_Studios) hasn't done it yet and needs to.
 
@@ -116,11 +116,11 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `1.21_v0.8.1` | `Oct-11th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.3` |
 | `1.21_v0.8.2` | `Nov-1st-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.4` |
 | `1.21_v0.8.3` | `Dec-6th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.5` |
-| `1.21_v0.8.4` | `Jan-17th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.6` |
-| `1.21_v0.8.5` | `Feb-7th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.7` |
-| `1.21_v0.8.6` | `Apr-11th-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.0` |
-| `26.1_v0.8.7` | `Apr-26-2025` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.1` |
-| `26.1_v0.8.8` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.2` |
+| `1.21_v0.8.4` | `Jan-17th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.6` |
+| `1.21_v0.8.5` | `Feb-7th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.9.7` |
+| `1.21_v0.8.6` | `Apr-11th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.0` |
+| `26.1_v0.8.7` | `Apr-26th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.1` |
+| `26.1_v0.8.8` | `Apr-30th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.2` |
 | `26.1_v0.8.9` | `TBA` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.3` |
 </details>
 
