@@ -251,8 +251,8 @@ The following is a list of previously uncraftable items that now have been given
 | `1.21_v1.7.2` | `Feb-28th-2026` | **MISC:**<br>Updated to Minecraft `1.21.11`</br> <br></br><br>**RECIPES:**</br><br>Updated `misc` and `salvaging` recipes</br> |
 | `1.21_v1.7.3` | `Mar-14th-2026` | Updated `Environmental Crafting`, `Material Consistency`, `Material Reverting`, `Misc`, and `Salvaging` recipes |
 | `1.21_v1.7.4` | `May-14th-2026` | Updated `material_consistency`, `more_stonecutting`, `salvaging`, and `misc` recipes |
-| `1.21_v1.7.5` | `TBA` | Made compatible with `[Let's Do] Beachparty`, `[Let's Do] Brewery`, `[Let's Do] Candlelight`, `[Let's Do] Farm and Charm`, `[Let's Do] HerbalBrews`, `[Let's Do] Vinery`, and `[Let's Do] Wildernature` |
-| `1.21_v1.7.6` | `May-16th-2026` | Made compatible with `Aquaculture Delight`, `End's Delight`, `Nature's Delight`, `Nether's Delight`, and `Ocean's Delight` |
+| `1.21_v1.7.5` | `May-16th-2026` | Made compatible with `[Let's Do] Beachparty`, `[Let's Do] Brewery`, `[Let's Do] Candlelight`, `[Let's Do] Farm and Charm`, `[Let's Do] HerbalBrews`, `[Let's Do] Vinery`, and `[Let's Do] Wildernature` |
+| `1.21_v1.7.6` | `TBA` | Made compatible with `Aquaculture Delight`, `End's Delight`, `Nature's Delight`, `Nether's Delight`, and `Ocean's Delight` |
 | `1.21_v1.7.7` | `TBA` | **MISC:**<br>Updated to Minecraft `26.1`</br> <br></br><br>**RECIPES:**</br><br>Updated `material_reverting` and `salvaging`</br> |
 | `26.1_v1.7.8` | `TBA` | Updated to Minecraft `26.1.1` |
 | `26.1_v1.7.9` | `TBA` | Updated to Minecraft `26.1.2` |
