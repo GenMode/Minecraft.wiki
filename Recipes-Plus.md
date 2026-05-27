@@ -261,6 +261,7 @@ The following is a list of previously uncraftable items that now have been given
 | `26.1_v1.8.0` | `TBA` | Added `Woodcutting` recipes <br></br><br>Updated `Block Converting`, `Environmental Crafting`, `Salvaging`, `Stonecutting`, and `Misc` recipes |
 | `26.1_v1.8.1` | `TBA` | Made compatible with `Alloyed`, `Clockwork`, `Create: Tweaked Controllers`, `Drive-By-Wire`, `Eureka! Ships! for Valkyrien Skies`, `Trackwork`, and `Valkyrien Skies: Tournament` |
 | `26.1_v1.8.2` | `TBA` | Made compatible with `Advanced Netherite`, `AlcoCraft+`, `Amendments`, `Animal Feeding Trough`, `Aquaculture 2`, `Blåhaj`, `Camerapture`, `CC: Tweaked`, `Comforts`, and `Construction Wand` |
+| `26.1_v1.8.3` | `TBA` | Updated `Beacon`, `Enchanting Table`, and `Ender Chest` recipes</br><br>Updated `block_consistency`, `material_reverting`, `salvaging`, and `misc` recipes |
 </details>
 
 
