@@ -5,7 +5,7 @@
 | :-: |
 | [![](https://i.imgur.com/B81BBQ9.png "Title card for Better Babies datapack")](https://i.imgur.com/2vL5e8x.png)<br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jul 6, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.8.9](https://modrinth.com/project/W9qgAZfz/version/0.8.9)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.20](https://minecraft.wiki/w/Java_Edition_1.20) - [26.1](https://minecraft.wiki/w/Java_Edition_26.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>[![](https://i.imgur.com/uIbgx5p.png "Gen Assets")](https://github.com/GenMode/Minecraft/wiki/Gen-Assets) [![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://curseforge.com/minecraft/mc-mods/better-babies)</br><br>• [Modrinth](https://modrinth.com/project/W9qgAZfz)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-better-babies-datapack/)</br><br>• [Smithed](https://smithed.net/packs/better_babies)</br> |
 
-I made [Minecraft](https://minecraft.wiki/w/Minecraft) babies cuter because [Mojang](https://minecraft.wiki/w/Mojang_Studios) hasn't done it yet and needs to.
+Alternative baby mobs for [Minecraft](https://minecraft.wiki/w/Minecraft)
 
 <details>
 <summary> Special Thanks </summary>
