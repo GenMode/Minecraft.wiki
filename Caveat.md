@@ -16,6 +16,20 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 <br></br>
 # Features
 
+### Developer Support
+
+<details>
+<summary> Commands </summary>
+
+Stores commands that can be accessed by the `command_book`. Note: `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(0)" -> "hello")`
+
+| MC Version | DP Update | Storage | Path | Description |
+| :-: | :-: | :-: | :- | :- |
+| `1.20.2` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` <br></br><br>Can use the following parameters:</br><br>`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`|
+</details>
+
+
+<br></br>
 ### Entities
 
 <details>
