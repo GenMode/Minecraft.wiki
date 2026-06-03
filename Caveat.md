@@ -21,7 +21,7 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 <details>
 <summary> Commands </summary>
 
-Stores commands that can be accessed by the `command_book`. Note: `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(0)" -> "hello")` as well as player UUID `(ex. "/tell` -> "$say $(UUID)" -> "UUID")`
+Stores commands that can be accessed by the `command_book`. Note: `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(0)" -> "hello")` as well as player UUID `(ex. "/tell" -> "$say $(UUID)" -> "UUID")`
 
 | MC Version | DP Update | Storage | Path | Description |
 | :-: | :-: | :-: | :- | :- |
