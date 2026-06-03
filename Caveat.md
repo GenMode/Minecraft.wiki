@@ -25,7 +25,7 @@ Stores commands that can be accessed by the `command_book`. Note: `function` par
 
 | MC Version | DP Update | Storage | Path | Description |
 | :-: | :-: | :-: | :- | :- |
-| `1.20.2` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` <br></br><br>Can use the following parameters:</br><br>`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`|
+| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` <br></br><br>Can use the following parameters:</br><br>`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`|
 </details>
 
 
