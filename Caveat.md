@@ -16,34 +16,19 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 <br></br>
 # Features
 
-### Developer Support
-
-<details>
-<summary> Commands </summary>
-
-Stores commands that can be accessed by the `command_book`
-
-Notes:
-- `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(1)" -> "hello")` as well as player UUID `(ex. "/tell" -> "$say $(UUID)" -> "UUID")`
-- if `max_inputs` value is set, empty values are passed through as `"*null"`
-
-| MC Version | DP Update | Storage | Path | Description |
-| :-: | :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` <br></br><br>Can use the following parameters:</br><br>`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`|
-</details>
-
-
 <br></br>
 ### Entities
 
 <details>
-<summary> Mob AI </summary>
+<summary> Mob Changes </summary>
 
 **Interactions:**
 
 | MC Version | DP Update | Entity | Description |
 | :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.0.0+` | Any | Can be renamed "Silent" to give it the `Silent: true` tag |
+| `1.20.2+` | `v1.0.0+` | Any | Can be named `"Silent"` to give it the `Silent: true` tag |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/VcoeLek.png "Glow Squid")](https://www.minecraft.wiki/w/Glow_Squid) | Now emits [light](https://minecraft.wiki/w/Light_(block)) when not hurt |
+| `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/qEL7YHP.png "Sheep")](https://www.minecraft.wiki/w/Sheep) | Can be named `"Paint"` to convert dyeable blocks beneath it to match the color it was dyed to <br></br><br>Note:</br><br>- Only works if `mob_griefing` gamerule is set to `true`</br> |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/ZeZSpS4.png "Shulker")](https://www.minecraft.wiki/w/Shulker) | Can be [dyed](https://minecraft.wiki/w/Dye) in a similar fashion to [Sheep](https://minecraft.wiki/w/Sheep) and can be reverted using a [Water Bucket](https://minecraft.wiki/w/Water_Bucket) or [Water Potion](https://minecraft.wiki/w/Water_Bottle) |
 </details>
 
@@ -82,12 +67,65 @@ Notes:
 | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | [![](https://i.imgur.com/FDOtLr5.png "Chorus Flower [v1.0.0+](count: 0 - 1)")](https://minecraft.wiki/w/Chorus_Flower)[![](https://i.imgur.com/h5wBFFQ.png "Chorus Fruit [v1.0.0+](count: 0 - 1, weight: 5)")](https://minecraft.wiki/w/Chorus_Fruit)[![](https://i.imgur.com/f9a6oF3.png "Ender Pearl [v1.0.0+](count: 0 - 1, weight: 10)")](https://minecraft.wiki/w/Ender_Pearl) |
 </details>
 
+<details>
+<summary> Pet Changes </summary>
+
+| MC Version | DP Update | Feature | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.1.0+` | petting | `Right-Click` a pet with an empty `mainhand` while `sneaking` to pet it |
+</details>
+
+<details>
+<summary> Player Changes </summary>
+
+| MC Version | DP Update | Feature | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.1.0+` | player backup | Backs up player data every 5min storing up to 3 saves at a time. If player data is missing will reboot to most recent save. <br></br><br>Note:</br><br>- You can use the command `/function caveat:command/reclaim_data {index: ...}` to manually revert to a save</br> |
+| `1.20.2+` | `v1.1.0+` | perfect spawn | Player spawns at the exact `worldspawn` if bed is not obstructed |
+| `1.20.2+` | `v1.1.0+` | stater kit | Any item data set in the `caveat:store kits[{id: "starter"}].items[{...}]` storage path will be given to the player upon first loadup `(empty by deafault)` |
+| `1.20.2+` | `v1.1.0+` | visible | A number value representing a player's health is displayed `below_name` |
+</details>
+
+
 
 <br></br>
 ### Items
 
 <details>
-<summary> Item AI </summary>
+<summary> Command Book </summary>
+
+Players spawn in with a writable book called a "Command Book". This book provides several commands for the player to run. If you ever lose it just `sneak` while looking directly up and a new one will be provided to you
+
+Note:
+- This feature is set to `false` by default. To enable it run the command `/function gamerule:caveat/command_book {set: true}`
+
+**Commands:**
+
+| MC Version | DP Update | Id | Description | Syntax | Perm Lvl | Aliases |
+| :-: | :-: | :- | :- | :- | :-: | :- |
+| `1.20.2+` | `v1.1.0+` | backpoint | Teleports the player to their last location | `/backpoint` | 0 | `/back` |
+| `1.20.2+` | `v1.1.0+` | delhome | Deletes a home specified by the player | `/delhome [<home>]` | 0 | `/dh` |
+| `1.20.2+` | `v1.1.0+` | delwarp | Deletes a warp specified by the player | `/delwarp <warp>` | 2 | `/dw` |
+| `1.20.2+` | `v1.1.0+` | feed | Sets a player's hunger bar to full | 2 | `/feed` | |
+| `1.20.2+` | `v1.1.0+` | heal | Sets a player to full health | 2 | `/heal` | |
+| `1.20.2+` | `v1.1.0+` | help | Lists available commands | `/help [<command>]` | 0 | `/?` |
+| `1.20.2+` | `v1.1.0+` | home | Teleports a player to their home | `/home [<home>]` | 0 | `/h` |
+| `1.20.2+` | `v1.1.0+` | invisible | Toggles a player's visibility | `/invisible` | 2 | `/i`, `/invis` |
+| `1.20.2+` | `v1.1.0+` | kit | Gives player items from a kit set in the [caveat:store kits[...]](https://github.com/GenMode/Minecraft/wiki/Caveat#storages) storage `(has cooldown)` | `/kit <kit>` | 0 | `/k` |
+| `1.20.2+` | `v1.1.0+` | list | Lists info for the player to see | `/list [(homes \| kits \| lists \| players \| warps)]` | 0 | `/l` |
+| `1.20.2+` | `v1.1.0+` | randomteleport | Teleports a player to a random location far away `(has cooldown)` | `/randomteleport` | 0 | `/rtp` |
+| `1.20.2+` | `v1.1.0+` | sethome | Sets a player's home to teleport to | `/sethome [<home>]` | 0 | `/sh` |
+| `1.20.2+` | `v1.1.0+` | setwarp | Sets a warp for players to teleport to | `/setwarp <warp>` | 2 | `/sw` |
+| `1.20.2+` | `v1.1.0+` | spawn | Teleports a player to the worldspawn | `/spawn` | 0 | `/hub` |
+| `1.20.2+` | `v1.1.0+` | tpa | Sends a teleport request to a player | `/tpa <player>` | 0 | |
+| `1.20.2+` | `v1.1.0+` | tpaccept | Accepts an incoming teleport request | `/tpaccept [<player>]` | 0 | |
+| `1.20.2+` | `v1.1.0+` | tpdeny | Rejects an incoming teleport request | `/tpdeny [<player>]` | 0 | `/tpreject` |
+| `1.20.2+` | `v1.1.0+` | tpahere | Sends a request for a player to teleport to your location | `/tpahere <player>` | 0 | |
+| `1.20.2+` | `v1.1.0+` | warp | Teleports a player to a warp | `/warp <warp>` | 0 | `/w` |
+</details>
+
+<details>
+<summary> Item Changes </summary>
 
 | MC Version | DP Update | Item | Description |
 | :-: | :-: | :-: | :- |
@@ -107,16 +145,65 @@ Notes:
 
 
 <br></br>
+### Objectives
+
+<details>
+<summary> Perm Lvl </summary>
+
+| MC Versions | DP Update | Objective | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.1.0+` | caveat.perm_lvl | Sets permissions to be used with [command_book](https://github.com/GenMode/Minecraft/wiki/Caveat#items) commands. <br></br><br>Note:</br><br>- Running a `commang_book` command while in creative mode automatically sets your `perm_lvl` score to `2`</br> |
+</details>
+
+
+
+<br></br>
+### Storages
+
+<details>
+<summary> Commands </summary>
+
+Stores commands that can be accessed by the `command_book`
+
+Notes:
+- `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(1)" -> "hello")` as well as player UUID `(ex. "/tell" -> "$say $(UUID)" -> "UUID")`
+- if `max_inputs` value is set, empty values are passed through as `"*null"`
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book`| {`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`} |
+</details>
+
+<details>
+<summary> Kits </summary>
+
+| MC Version | DP Update | Name | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.2+` | `v1.1.0+` | caveat:store | kits[{`...`}] | Stores kits that can be claimed with the `/kit` [command_book](https://github.com/GenMode/Minecraft/wiki/Caveat#items) command. <br></br><br>Note:</br><br>- Any data stored in `id: "starter"` will also be given to the player upon first loadup</br> | {`id: "..."`, `items: [{...}]`} |
+</details>
+
+<details>
+<summary> Lists </summary>
+
+| MC Version | DP Update | Name | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.2+` | `v1.1.0+` | caveat:store | lists[{`...`}] | Stores lists that can be viewed with the `/list` [command_book](https://github.com/GenMode/Minecraft/wiki/Caveat#items) command | {`color: "..."`, `id: "..."`, `name: "..."`, `selector: "..." (optional)`, `translate: "..." (optional)`, `#DATA_SELECTORS (optional)`} <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
+</details>
+
+
+
+<br></br>
 <br></br>
 # Settings & Commands
 
 <details>
 <summary> Options </summary>
 
-| Pack Version | Command | Description | Macro Arguments |
-| :-: | :- | :- | :-: |
+| Pack Version | Command | Description | Parameters (default: on) | Parameters (default: false) | Macro Arguments |
+| :-: | :- | :- | :- | :- | :-: |
 | `v0.0 to v0.9` | /function mob:settings | Toggles settings |
-| `v1.0.0+` | function gamerule:caveat/`...` | Toggles settings <br></br><br>Uses the following parameters:</br><br>`item_effects`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning`, `potion_ai`</br> | {`set`: "`<true\|false>`"} |
+| `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `item_effects`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning`, `potion_ai` | | {`set`: "`<true\|false>`"} |
+| `v1.1.0+` | function gamerule:caveat/`...` | Toggles settings | `item_ai`, `item_effects`, `mob_ai`, `mob_converting`, `mob_drops`, `mob_lighting`, `mob_spawning`, `player_ai` | `command_book` | {`set`: "`<true\|false>`"} |
 </details>
 
 <details open>
