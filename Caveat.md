@@ -16,7 +16,6 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 <br></br>
 # Features
 
-<br></br>
 ### Entities
 
 <details>
