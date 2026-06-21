@@ -16,6 +16,22 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 <br></br>
 # Features
 
+### Blocks
+
+<details>
+<summary> Block Changes </summary>
+
+**Interactions:**
+
+| MC Version | DP Update | Block | Description |
+| :-: | :-: | :-: | :- |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/wO04Wjy.png "Water Cauldron")](https://minecraft.wiki/w/Cauldron) | Can now damage [Endermen](https://minecraft.wiki/w/Enderman) |
+
+</details>
+
+
+
+<br></br>
 ### Entities
 
 <details>
@@ -83,6 +99,21 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | `1.20.2+` | `v1.1.0+` | perfect spawn | Player spawns at the exact `worldspawn` if bed is not obstructed |
 | `1.20.2+` | `v1.1.0+` | stater kit | Any item data set in the `caveat:store kits[{id: "starter"}].items[{...}]` storage path will be given to the player upon first loadup `(empty by deafault)` |
 | `1.20.2+` | `v1.1.0+` | visible | A number value representing a player's health is displayed `below_name` |
+</details>
+
+
+
+<br></br>
+### Gameplay
+
+<details>
+<summary> Soft Hardcore </summary>
+
+Optional setting `(off by default)`
+
+| MC Version | DP Update | Command | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.2.0+` | /function gamerule:caveat/soft_hardcore {`set: true`} | Sets the player in spectator mode when they die |
 </details>
 
 
@@ -202,7 +233,8 @@ Notes:
 | :-: | :- | :- | :- | :- | :-: |
 | `v0.0 to v0.9` | /function mob:settings | Toggles settings |
 | `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `item_effects`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning`, `potion_ai` | | {`set`: "`<true\|false>`"} |
-| `v1.1.0+` | function gamerule:caveat/`...` | Toggles settings | `item_ai`, `item_effects`, `mob_ai`, `mob_converting`, `mob_drops`, `mob_lighting`, `mob_spawning`, `player_ai` | `command_book` | {`set`: "`<true\|false>`"} |
+| `v1.1.0` | function gamerule:caveat/`...` | Toggles settings | `item_ai`, `item_effects`, `mob_ai`, `mob_converting`, `mob_drops`, `mob_lighting`, `mob_spawning`, `player_ai` | `command_book` | {`set`: "`<true\|false>`"} |
+| `v1.2.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `misc`, `mob_ai`, `mob_drops`, `mob_lighting`, `mob_spawning`, `player_ai` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
 </details>
 
 <details open>
