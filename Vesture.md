@@ -37,6 +37,7 @@ An overhaul of the severely lacking cosmetic system in Minecraft. Adds new equip
 | MC Version | DP Update | Nbt Tag | Description |
 | :-: | :-: | :-: | :- |
 | `1.21.2+` | `v1.5.0+` | {"minecraft:custom_data": {`cosmetic_type`: "`...`"}} | Specifies the item group that can copy `equippable` and `item_model` data present on the item when applying using the [cosmetics](https://github.com/GenMode/Minecraft/wiki/Vesture#recipes) system <br></br><br>Can use the following parameters:</br><br>`#vesture:accepts_chest_cosmetic`, `#vesture:accepts_feet_cosmetic`, `#vesture:accepts_head_cosmetic`, `#vesture:accepts_horse_cosmetic`, `#vesture:accepts_legs_cosmetic`, `#vesture:accepts_shield_cosmetic`, `#vesture:accepts_wings_cosmetic`, `#vesture:accepts_wolf_cosmetic`, `...`</br> |
+| `1.21.2+` | `v1.6.0+` | {"minecraft:custom_data": {`cosmetic_type`: "`...`"}} | Specifies the item group that can copy `equippable` and `item_model` data present on the item when applying using the [cosmetics](https://github.com/GenMode/Minecraft/wiki/Vesture#recipes) system <br></br><br>Can use the following parameters:</br><br>`#vesture:accepts_chest_cosmetics`, `#vesture:accepts_feet_cosmetics`, `#vesture:accepts_head_cosmetics`, `#vesture:accepts_horse_cosmetics`, `#vesture:accepts_legs_cosmetics`, `#vesture:accepts_nautilus_cosmetics`, `#vesture:accepts_shield_cosmetics`, `#vesture:accepts_wings_cosmetics`, `#vesture:accepts_wolf_cosmetics`, `...`</br> |
 </details>
 
 <details>
