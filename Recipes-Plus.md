@@ -22,6 +22,19 @@ If you would like a compatibility added please request it on my [issue tracker](
 | `Let's Do` | [![](https://i.imgur.com/8gWQUp2.png "[Let's Do] Beachparty")](https://lets-do.ch/wiki/beachparty/)[![](https://i.imgur.com/8IxIsL3.png "[Let's Do] Brewery")](https://github.com/Let-s-Do-Collection/Brewery/wiki)[![](https://i.imgur.com/CFdixt6.png "[Let's Do] Candlelight")](https://github.com/Let-s-Do-Collection/Candlelight/wiki)[![](https://i.imgur.com/VXyZU7b.png "[Let's Do] Farm & Charm")](https://lets-do.ch/wiki/farm-and-charm/)[![](https://i.imgur.com/i6NY66L.png "[Let's Do] HerbalBrews")](https://lets-do.ch/wiki/herbalbrews/)[![](https://i.imgur.com/TBXZvCH.png "[Let's Do] Vinery")](https://lets-do.ch/wiki/vinery/)[![](https://i.imgur.com/vwnJmTu.png "[Let's Do] WilderNature")](https://lets-do.ch/wiki/wildernature/) |
 | `Valkyrien Skies` | [![](https://i.imgur.com/nNAN3LM.png "Clockwork [Modrinth]")](https://modrinth.com/mod/create-clockwork)[![](https://i.imgur.com/AxKXEMH.png "Drive-By-Wire [Modrinth]")](https://modrinth.com/mod/drive-by-wire)[![](https://i.imgur.com/Bz8OA1O.png "Eureka! Ships! for Valkyrien Skies [Modrinth]")](https://modrinth.com/mod/eureka)[![](https://i.imgur.com/JE6CUaI.png "Trackwork [Modrinth]")](https://modrinth.com/mod/trackwork)[![](https://i.imgur.com/RztiPVl.png "Valkyrien Skies: Tournament [Modrinth]")](https://github.com/alex-s168/VS-Tournament/tree/main/doc) |
 
+
+[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()[![]( "")]()
+
+
+
+
+
+
+
+
+
+
+
 *Projects with added compatibility*
 </details>
 <details>
