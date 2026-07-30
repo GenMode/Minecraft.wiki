@@ -44,20 +44,6 @@ If you would like a compatibility added please request it on my [issue tracker](
 ### Recipes
 
 <details>
-<summary> Block Consistency </summary>
-
-Material blocks are normally a storage item as they can be crafted between their block form and their material form. Now recipes have been added to blocks that should function like this as well
-
-| Blocks That Now Can Return Their Materials |
-| :-: |
-| [![](https://i.imgur.com/ztvfohe.png "Block of Amethyst")](https://minecraft.wiki/w/Block_of_Amethyst) [![](https://i.imgur.com/mTwE2j3.png "Block of Quartz")](https://minecraft.wiki/w/Block_of_Quartz) [![](https://i.imgur.com/dRLRPrz.png "Bricks")](https://minecraft.wiki/w/Bricks) [![](https://i.imgur.com/rtiAd5z.png "Clay")](https://minecraft.wiki/w/Clay) [![](https://i.imgur.com/l7NWeZs.png "Glowstone")](https://minecraft.wiki/w/Glowstone) [![](https://i.imgur.com/oG9C1eQ.png "Honeycomb Block")](https://minecraft.wiki/w/Honeycomb_Block) [![](https://i.imgur.com/rr9o8ji.png "Nether Bricks")](https://minecraft.wiki/w/Nether_Bricks) [![](https://i.imgur.com/jjnghBo.png "Snow Block")](https://minecraft.wiki/w/Snow_Block) |
-
-| Sample |
-| :-: |
-| [![](https://i.imgur.com/oEAk0XY.png "Clay")](https://i.imgur.com/Z55BwKy.png) |
-</details>
-
-<details>
 <summary> Block Converting </summary>
 
 All stairs can be converted to slabs and all carpets, panes, and slabs can be converted to blocks
@@ -75,16 +61,6 @@ The following is a list of items that can be modified in the [stonecutter](https
 | Recipes Available |
 | :-: |
 | [![](https://i.imgur.com/GgjMHXI.png "Armor Stand")](https://minecraft.wiki/w/Armor_Stand) [![](https://i.imgur.com/Rh3h7T1.png "Campfires")](https://minecraft.wiki/w/Campfires) [![](https://i.imgur.com/MmbEzWd.png "Daylight Detector")](https://minecraft.wiki/w/Daylight_Detector) [![](https://i.imgur.com/Plui22p.png "Painting")](https://minecraft.wiki/w/Painting) [![](https://i.imgur.com/BHsSmTl.png "Shelf")](https://minecraft.wiki/w/Shelf) |
-</details>
-
-<details>
-<summary> Dyes </summary>
-
-Many recipes have now been added to dyes so that you can mix more together as well as 1.20's universal dyeing being backported so it can be used in earlier versions.
-
-| Sample |
-| :-: | 
-| [![](https://i.imgur.com/GFcq8os.png "Green Dye mixing")](https://i.imgur.com/TNjdaZf.png) [![](https://i.imgur.com/qNCwlJm.png "Brown Dye mixing")](https://i.imgur.com/SBGS7yN.png) [![](https://i.imgur.com/8YhqcMQ.png "Light Gray Dye mixing")](https://i.imgur.com/HfJ23a8.png) |
 </details>
 
 <details>
@@ -122,7 +98,11 @@ Things like Cobblestone Stairs can now be smelted, Granite Walls can now be poli
 
 | Sample |
 | :-: |
-| [![](https://i.imgur.com/5FEOfRR.png "Slab smelting")](https://i.imgur.com/codG4MZ.png) [![](https://i.imgur.com/NOJFSGj.png "Mossy Wall")](https://i.imgur.com/n1EBmNN.png) [![](https://i.imgur.com/sdpUR7u.png "Slabs being turned into Bricks")](https://i.imgur.com/pBEMEJi.png) |
+| [![](https://i.imgur.com/5FEOfRR.png "Slab smelting")](https://i.imgur.com/codG4MZ.png) [![](https://i.imgur.com/NOJFSGj.png "Mossy Wall")](https://i.imgur.com/n1EBmNN.png) [![](https://i.imgur.com/sdpUR7u.png "Slabs being turned into Bricks")](https://i.imgur.com/pBEMEJi.png) [![](https://i.imgur.com/GFcq8os.png "Green Dye mixing")](https://i.imgur.com/TNjdaZf.png) [![](https://i.imgur.com/qNCwlJm.png "Brown Dye mixing")](https://i.imgur.com/SBGS7yN.png) |
+
+| Blocks That Now Return Their Materials |
+| :-: |
+| [![](https://i.imgur.com/ztvfohe.png "amethyst_block")](https://minecraft.wiki/w/Block_of_Amethyst)[![](https://i.imgur.com/dRLRPrz.png "bricks")](https://minecraft.wiki/w/Bricks)[![](https://i.imgur.com/rtiAd5z.png "clay")](https://minecraft.wiki/w/Clay)[![](https://i.imgur.com/l7NWeZs.png "glowstone")](https://minecraft.wiki/w/Glowstone)[![](https://i.imgur.com/oG9C1eQ.png "honeycomb_block")](https://minecraft.wiki/w/Honeycomb_Block)[![](https://i.imgur.com/rr9o8ji.png "nether_bricks")](https://minecraft.wiki/w/Nether_Bricks)[![](https://i.imgur.com/xZJunxt.png "prismarine_bricks")](https://minecraft.wiki/w/Prismarine_Bricks)[![](https://i.imgur.com/mTwE2j3.png "quartz_block")](https://minecraft.wiki/w/Block_of_Quartz)[![](https://i.imgur.com/jjnghBo.png "snow_block")](https://minecraft.wiki/w/Snow_Block) |
 </details>
 
 <details>
@@ -151,17 +131,6 @@ Notes:
 | [![](https://i.imgur.com/bTkNA3m.png "minecraft:elytra")](https://minecraft.wiki/w/Elytra) [![](https://i.imgur.com/CPYuiUp.png "Stone Axe")](https://minecraft.wiki/w/Stone_Axe) [![](https://i.imgur.com/GjWzroS.png "Stone Hoe")](https://minecraft.wiki/w/Stone_Hoe) [![](https://i.imgur.com/DnX3Bkk.png "Stone Pickaxe")](https://minecraft.wiki/w/Stone_Pickaxe) [![](https://i.imgur.com/krDkJFA.png "Stone Shovel")](https://minecraft.wiki/w/Stone_Shovel) [![](https://i.imgur.com/Dh7ksCX.png "Stone Sword")](https://minecraft.wiki/w/Stone_Sword) [![](https://i.imgur.com/9JEoMlD.png "Wooden Axe")](https://minecraft.wiki/w/Wooden_Axe) [![](https://i.imgur.com/sQrJcTR.png "Wooden Hoe")](https://minecraft.wiki/w/Wooden_Hoe) [![](https://i.imgur.com/CjF0aNV.png "Wooden Pickaxe")](https://minecraft.wiki/w/Wooden_Pickaxe) [![](https://i.imgur.com/Zazw4I7.png "Wooden Shovel")](https://minecraft.wiki/w/Wooden_Shovel) [![](https://i.imgur.com/qKuYijR.png "Wooden Sword")](https://minecraft.wiki/w/Wooden_Sword) |
 </details>
 
-
-<details>
-<summary> More Stonecutting </summary>
-
-There are now 100+ stonecutting recipes aimed at filling out gaps left by vanilla recipes
-
-| Sample |
-| :-: |
-| [![](https://i.imgur.com/QeoOhid.png "Smooth Stone stonecutting")](https://i.imgur.com/YfFhn60.png) [![](https://i.imgur.com/wvRR6UN.png "Granite Stairs stonecutting")](https://i.imgur.com/SedXPLl.png) [![](https://i.imgur.com/8jDBATX.png "Blackstone Wall stonecutting")](https://i.imgur.com/DvIPsEx.png) [![](https://i.imgur.com/NDqy2Ui.png "Deepslate Slab stonecutting")](https://i.imgur.com/9vjBwzK.png)  |
-</details>
-
 <details>
 <summary> Pottery Sherd Copying </summary>
 
@@ -186,11 +155,11 @@ Notes:
 <details>
 <summary> Woodcutting </summary>
 
-Putting wood blocks in the stonecutter can now cut wood just like stone. 
+Putting wood blocks in the stonecutter can now cut wood just like stone
 
-| Sample |
+| Items crafted through woodcutting |
 | :-: |
-| [![](https://i.imgur.com/3ndQ9ph.png "Oak Wood woodcutting")](https://i.imgur.com/Ec9GpDC.png) [![](https://i.imgur.com/g6L9zBN.png "Crimson Planks woodcutting")](https://i.imgur.com/Qg6YVN7.png) [![](https://i.imgur.com/G0mdq2g.png "Bamboo Block woodcutting")](https://i.imgur.com/sWt2xWg.png) |
+| [![](https://i.imgur.com/JndoyXe.png "#boats")](https://minecraft.wiki/w/Boat)[![](https://i.imgur.com/KK3hVWg.png "bowl")](https://minecraft.wiki/w/Bowl)[![](https://i.imgur.com/0GAt5Wr.png "crafting_table")](https://minecraft.wiki/w/Crafting_Table)[![](https://i.imgur.com/lBFDCgk.png "#fence_gates")](https://minecraft.wiki/w/Fence_Gate)[![](https://i.imgur.com/dojY22S.png "ladder")](https://minecraft.wiki/w/Ladder)[![](https://i.imgur.com/c09tZsy.png "#logs")](https://minecraft.wiki/w/Log)[![](https://i.imgur.com/bC3R3Kg.png "#planks")](https://minecraft.wiki/w/Planks)[![](https://i.imgur.com/aK0DcHu.png "#signs")](https://minecraft.wiki/w/Sign)[![](https://i.imgur.com/F6Qo88W.png "#stripped_logs")](https://minecraft.wiki/w/Stripped_Log)[![](https://i.imgur.com/wihO3pt.png "#stripped_wood")](https://minecraft.wiki/w/Stripped_Wood)[![](https://i.imgur.com/JMstL8G.png "#wooden_buttons")](https://minecraft.wiki/w/Wooden_Button)[![](https://i.imgur.com/oDUliKm.png "#wooden_doors")](https://minecraft.wiki/w/Wooden_Door)[![](https://i.imgur.com/PPuVdEJ.png "#wooden_fences")](https://minecraft.wiki/w/Wooden_Fence)[![](https://i.imgur.com/ZHOFeZt.png "#wooden_pressure_plates")](https://minecraft.wiki/w/Wooden_Pressure_Plate)[![](https://i.imgur.com/VpN3KTf.png "#wooden_slabs")](https://minecraft.wiki/w/Wooden_Slab)[![](https://i.imgur.com/AxQvyUc.png "#wooden_stairs")](https://minecraft.wiki/w/Wooden_Stairs)[![](https://i.imgur.com/pAJYZI6.png "#wooden_trapdoors")](https://minecraft.wiki/w/Wooden_Trapdoor) |
 </details>
 
 <details>
@@ -200,8 +169,10 @@ The following is a list of previously uncraftable items that now have been given
 
 | Type | Recipes Available |
 | :-: | :-:
-| `Crafting` | [![](https://i.imgur.com/CWV1oMf.png "crying_obsidian")](https://minecraft.wiki/w/Crying_Obsidian)[![](https://i.imgur.com/32GtV9x.png "flow_banner_pattern")](https://minecraft.wiki/w/Flow_Banner_Pattern)[![](https://i.imgur.com/2hmjkT4.png "cobweb")](https://minecraft.wiki/w/Cobweb)[![](https://i.imgur.com/YOERukg.png "#coral_blocks")](https://minecraft.wiki/w/Coral_Block)[![](https://i.imgur.com/mMf4r5a.png "#chainmail_armor")](https://minecraft.wiki/w/Armor)[![](https:/h/i.imgur.com/vnaChbz.png "flint")](https://minecraft.wiki/w/Flint)[![](https://i.imgur.com/6SWcfda.png "#flower_carpets")](https://minecraft.wiki/w/Wildflowers)[![](https://i.imgur.com/iKUeLmS.png "gravel")](https://minecraft.wiki/w/Gravel)[![](https://i.imgur.com/ec5jDtZ.png "honey_bottle")](https://minecraft.wiki/w/Honey_Bottle)[![](https://i.imgur.com/qBrjfMf.png "#horse_armor")](https://minecraft.wiki/w/Horse_Armor)[![](https://i.imgur.com/rQeXpWX.png "#mushroom_blocks")](https://minecraft.wiki/w/Mushroom_Block)[![](https://i.imgur.com/mW2szIx.png "#nautilus_armor")](https://minecraft.wiki/w/Nautilus_Armor)[![](https://i.imgur.com/H5joJZ2.png "powder_snow_bucket")](https://minecraft.wiki/w/Powder_Snow_Bucket) |
-| `Smelting` | [![](https://i.imgur.com/vU4EzPS.png "bucket")](https://minecraft.wiki/w/Bucket)[![](https://i.imgur.com/tIpPxkc.png "copper_block")](https://minecraft.wiki/w/Block_of_Copper)[![](https://i.imgur.com/GPV8eqa.png "dirt")](https://minecraft.wiki/w/Dirt)[![](https://i.imgur.com/Z1a9gUY.png "gold_block")](https://minecraft.wiki/w/Block_of_Gold)[![](https://i.imgur.com/krAGnd8.png "iron_block")](https://minecraft.wiki/w/Block_of_Iron)[![](https://i.imgur.com/HALBpYg.png "water_bucket")](https://minecraft.wiki/w/Water_Bucket) |
+| `Campfire Cooking` | [![](https://i.imgur.com/vU4EzPS.png "bucket")](https://minecraft.wiki/w/Bucket)[![](https://i.imgur.com/xOyDXGI.png "charcoal")](https://minecraft.wiki/w/Charcoal)[![](https://i.imgur.com/y74qMwZ.png "dead_bush")](https://minecraft.wiki/w/Dead_Bush)[![](https://i.imgur.com/lYIMpxQ.png "#dead_corals")](https://minecraft.wiki/w/Dead_Coral)[![](https://i.imgur.com/79dcig2.png "dirt")](https://minecraft.wiki/w/Dirt)[![](https://i.imgur.com/VxHw2ne.png "#dry_grasses")](https://minecraft.wiki/w/Dry_Grass)[![](https://i.imgur.com/ZRgfHCr.png "#dyes")](https://minecraft.wiki/w/Dye)[![](https://i.imgur.com/lqhgcvH.png "leaf_litter")](https://minecraft.wiki/w/Leaf_Litter)[![](https://i.imgur.com/zEMYG7l.png "pitcher_pod")](https://minecraft.wiki/w/Pitcher_Pod)[![](https://i.imgur.com/orq2l5k.png "popped_chorus_fruit")](https://minecraft.wiki/w/Popped_Chorus_Fruit)[![](https://i.imgur.com/VdLKApG.png "sponge")](https://minecraft.wiki/w/Sponge)[![](https://i.imgur.com/HCGoEMS.png "torchflower_seeds")](https://minecraft.wiki/w/Torchflower_Seeds)[![](https://i.imgur.com/HALBpYg.png "water_bucket")](https://minecraft.wiki/w/Water_Bucket)  |
+| `Crafting` | [![](https://i.imgur.com/CWV1oMf.png "crying_obsidian")](https://minecraft.wiki/w/Crying_Obsidian)[![](https://i.imgur.com/2hmjkT4.png "cobweb")](https://minecraft.wiki/w/Cobweb)[![](https://i.imgur.com/YOERukg.png "#coral_blocks")](https://minecraft.wiki/w/Coral_Block)[![](https://i.imgur.com/mMf4r5a.png "#chainmail_armor")](https://minecraft.wiki/w/Armor)[![](https:/h/i.imgur.com/vnaChbz.png "flint")](https://minecraft.wiki/w/Flint)[![](https://i.imgur.com/32GtV9x.png "flow_banner_pattern")](https://minecraft.wiki/w/Flow_Banner_Pattern)[![](https://i.imgur.com/6SWcfda.png "#flower_carpets")](https://minecraft.wiki/w/Wildflowers)[![](https://i.imgur.com/iKUeLmS.png "gravel")](https://minecraft.wiki/w/Gravel)[![](https://i.imgur.com/bSyJsYk.png "gunpowder")](https://minecraft.wiki/w/Gunpowder)[![](https://i.imgur.com/ec5jDtZ.png "honey_bottle")](https://minecraft.wiki/w/Honey_Bottle)[![](https://i.imgur.com/qBrjfMf.png "#horse_armor")](https://minecraft.wiki/w/Horse_Armor)[![](https://i.imgur.com/rQeXpWX.png "#mushroom_blocks")](https://minecraft.wiki/w/Mushroom_Block)[![](https://i.imgur.com/mW2szIx.png "#nautilus_armor")](https://minecraft.wiki/w/Nautilus_Armor)[![](https://i.imgur.com/H5joJZ2.png "powder_snow_bucket")](https://minecraft.wiki/w/Powder_Snow_Bucket)[![](https://i.imgur.com/6UlJ3SG.png "rooted_dirt")](https://minecraft.wiki/w/Rooted_Dirt) |
+| `Smelting` | [![](https://i.imgur.com/vU4EzPS.png "bucket")](https://minecraft.wiki/w/Bucket)[![](https://i.imgur.com/xOyDXGI.png "charcoal")](https://minecraft.wiki/w/Charcoal)[![](https://i.imgur.com/y74qMwZ.png "dead_bush")](https://minecraft.wiki/w/Dead_Bush)[![](https://i.imgur.com/lYIMpxQ.png "#dead_corals")](https://minecraft.wiki/w/Dead_Coral)[![](https://i.imgur.com/GPV8eqa.png "dirt")](https://minecraft.wiki/w/Dirt)[![](https://i.imgur.com/VxHw2ne.png "#dry_grasses")](https://minecraft.wiki/w/Dry_Grass)[![](https://i.imgur.com/ZRgfHCr.png "#dyes")](https://minecraft.wiki/w/Dye)[![](https://i.imgur.com/lqhgcvH.png "leaf_litter")](https://minecraft.wiki/w/Leaf_Litter)[![](https://i.imgur.com/tIpPxkc.png "#metal_blocks")](https://minecraft.wiki/w/Block_of_Copper)[![](https://i.imgur.com/zEMYG7l.png "pitcher_pod")](https://minecraft.wiki/w/Pitcher_Pod)[![](https://i.imgur.com/orq2l5k.png "popped_chorus_fruit")](https://minecraft.wiki/w/Popped_Chorus_Fruit)[![](https://i.imgur.com/VdLKApG.png "sponge")](https://minecraft.wiki/w/Sponge)[![](https://i.imgur.com/HCGoEMS.png "torchflower_seeds")](https://minecraft.wiki/w/Torchflower_Seeds)[![](https://i.imgur.com/HALBpYg.png "water_bucket")](https://minecraft.wiki/w/Water_Bucket) |
+| `Stonecutting` | There are now 100+ stonecutting recipes aimed at filling out gaps left by vanilla recipes <br>[![](https://i.imgur.com/QeoOhid.png "Smooth Stone stonecutting")](https://i.imgur.com/YfFhn60.png) [![](https://i.imgur.com/wvRR6UN.png "Granite Stairs stonecutting")](https://i.imgur.com/SedXPLl.png) [![](https://i.imgur.com/8jDBATX.png "Blackstone Wall stonecutting")](https://i.imgur.com/DvIPsEx.png) [![](https://i.imgur.com/NDqy2Ui.png "Deepslate Slab stonecutting")](https://i.imgur.com/9vjBwzK.png)</br> |
 </details>
 
 
@@ -263,6 +234,9 @@ The following is a list of previously uncraftable items that now have been given
 | `26.1_v1.8.2` | `Jul-14th-2026` | Made compatible with `Advanced Netherite`, `AlcoCraft+`, `Amendments`, `Animal Feeding Trough`, `Aquaculture 2`, `Blåhaj`, `Camerapture`, `CC: Tweaked`, `Comforts`, and `Construction Wand` |
 | `26.1_v1.8.3` | `Jul-18th-2026` | Updated `Beacon`, `Enchanting Table`, and `Ender Chest` recipes</br><br>Updated `block_consistency`, `material_reverting`, `salvaging`, and `misc` recipes |
 | `26.1_v1.8.4` | `Jul-25th-2026` | Made compatible with `Beautify!`, `Deeper and Darker`, `Eldritch End`, `Friends&Foes`, `Fumo`, `Gliders`, `Go Fish`, `IngotCraft`, `Just Outdoor Stuffs`, `MmmMmmMmmMmm`, `Nifty Carts`, `Obsidian Equipment`, and `Things` |
+| `26.1_v1.8.5` | `TBA` | Added `Mushroom Stem` recipe <br>Updated `Andesite`, `Cake`, `Coarse Dirt`, `Concrete Powder`, `Diorite`, `Map`, `Pumpkin Pie`, `Stained Glass`, `Stained Glass Pane`, and `Stone` recipes</br> <br>Updated `Material Consistency`, `Material Reverting`, `Salvaging`, `Woodcutting`, and `Misc` recipes</br> |
+| `26.1_v1.8.6` | `TBA` | Made compatible with `Ribbits`, `Sawmill`, `Simple Copper Pipes`, `Sooty Chimneys`, `Storage Labels`, `Tom's Simple Storage`, `Trash Cans`, `Via Romana: Infrastructure-Driven Fast Travel`, `Wearable Lanterns`, and `Wireless Redstone` |
+| `26.1_v1.8.7` | `TBA` | **MISC:**<br>Updated to Minecraft `26.2`</br> <br></br><br>**RECIPES:**</br><br>Updated `Block Conversion`, `Material Consistency`, `Salvaging`, and `Misc`</br> |
 </details>
 
 
