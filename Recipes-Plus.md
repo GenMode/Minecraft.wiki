@@ -236,7 +236,7 @@ The following is a list of previously uncraftable items that now have been given
 | `26.1_v1.8.4` | `Jul-25th-2026` | Made compatible with `Beautify!`, `Deeper and Darker`, `Eldritch End`, `Friends&Foes`, `Fumo`, `Gliders`, `Go Fish`, `IngotCraft`, `Just Outdoor Stuffs`, `MmmMmmMmmMmm`, `Nifty Carts`, `Obsidian Equipment`, and `Things` |
 | `26.1_v1.8.5` | `TBA` | Added `Mushroom Stem` recipe <br>Updated `Andesite`, `Cake`, `Coarse Dirt`, `Concrete Powder`, `Diorite`, `Map`, `Pumpkin Pie`, `Stained Glass`, `Stained Glass Pane`, and `Stone` recipes</br> <br>Updated `Material Consistency`, `Material Reverting`, `Salvaging`, `Woodcutting`, and `Misc` recipes</br> |
 | `26.1_v1.8.6` | `TBA` | Made compatible with `Ribbits`, `Sawmill`, `Simple Copper Pipes`, `Sooty Chimneys`, `Storage Labels`, `Tom's Simple Storage`, `Trash Cans`, `Via Romana: Infrastructure-Driven Fast Travel`, `Wearable Lanterns`, and `Wireless Redstone` |
-| `26.1_v1.8.7` | `TBA` | **MISC:**<br>Updated to Minecraft `26.2`</br> <br></br><br>**RECIPES:**</br><br>Updated `Block Conversion`, `Material Consistency`, `Salvaging`, and `Misc`</br> |
+| `26.1_v1.8.7` | `TBA` | **MISC:**<br>Updated to Minecraft `26.2`</br> <br></br><br>**RECIPES:**</br><br>Updated `Block Conversion`, `Material Consistency`, `Salvaging`, and `Misc` recipes</br> |
 </details>
 
 
