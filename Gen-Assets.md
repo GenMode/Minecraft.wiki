@@ -14,9 +14,10 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 # Features
 ### Compatability
 
-| Datapacks |
-| :-: |
-| [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded [WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/UXD2smM.png "Inventory Blocks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) [![](https://i.imgur.com/e0tO55I.png "Recipes Plus")](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) [![](https://i.imgur.com/09gybor.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) [![](https://i.imgur.com/o78n1Rj.png "Vesture")](https://github.com/GenMode/Minecraft/wiki/Vesture) |
+| | Datapacks |
+| :-: | :-: |
+| Active | [![](https://i.imgur.com/6vVo9Gr.png "Agriculture Expanded [WIP]")](https://github.com/GenMode/Minecraft/wiki/Agriculture-Expanded) [![](https://i.imgur.com/r2v2UQI.png "Better Babies")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/UXD2smM.png "Inventory Blocks (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-personal-beacons-datapack/) [![](https://i.imgur.com/e0tO55I.png "Recipes Plus")](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) [![](https://i.imgur.com/o78n1Rj.png "Vesture")](https://github.com/GenMode/Minecraft/wiki/Vesture) |
+| Inactive | [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/09gybor.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
 
 
 
