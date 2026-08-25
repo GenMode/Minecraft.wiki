@@ -232,7 +232,7 @@ Notes:
 | Pack Version | Command | Description | Parameters (default: on) | Parameters (default: false) | Macro Arguments |
 | :-: | :- | :- | :- | :- | :-: |
 | `v0.0 to v0.9` | /function mob:settings | Toggles settings |
-| `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning`, `potion_ai` | | {`set`: "`<true\|false>`"} |
+| `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning` | | {`set`: "`<true\|false>`"} |
 | `v1.1.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_converting`, `mob_drops`, `mob_lighting`, `mob_spawning`, `player_ai` | `command_book` | {`set`: "`<true\|false>`"} |
 | `v1.2.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `misc`, `mob_ai`, `mob_drops`, `mob_lighting`, `mob_spawning`, `player_ai` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
 </details>
