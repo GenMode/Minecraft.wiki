@@ -8,7 +8,7 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 
 | Included |
 | :-: |
-| [![](https://i.imgur.com/09gybor.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) [![](https://i.imgur.com/gwtniY6.png "Sheep Painter (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-sheep-painter-datapack/)  |
+| [![](https://i.imgur.com/1nO8jZ8.png "Reader")](https://github.com/GenMode/Minecraft/wiki/%5BCLOSED%5D-%E2%80%90-Reader) [![](https://i.imgur.com/PdLTvlF.png "Self Placing Objects (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-not-just-objects-datapack/) [![](https://i.imgur.com/09gybor.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) [![](https://i.imgur.com/gwtniY6.png "Sheep Painter (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-sheep-painter-datapack/)  |
 
 
 
