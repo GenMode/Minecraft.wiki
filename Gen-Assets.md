@@ -99,7 +99,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `26.1_v0.5.1` | `Apr-26th-2026` | Updated resources for [Better Babies](https://github.com/GenMode/Minecraft/wiki/Better-Babies) |
 | `26.1_v0.5.2` | `Aug-22nd-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `26.1_v0.5.3` | `Aug-28th-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
-| `26.1_v0.6.0` | `Sep-9th-2026` | Added resources for [Caveat](https://github.com/GenMode/Minecraft/wiki/Caveat) |
+| `26.2_v0.6.0` | `Sep-9th-2026` | Added resources for [Caveat](https://github.com/GenMode/Minecraft/wiki/Caveat) |
 </details>
 
 
