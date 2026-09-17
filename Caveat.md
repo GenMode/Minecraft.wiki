@@ -42,23 +42,13 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | MC Version | DP Update | Entity | Description |
 | :-: | :-: | :-: | :- |
 | `1.20.2+` | `v1.0.0+` | Any | Can be named `"Silent"` to give it the `Silent: true` tag |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CdqJoiz.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/FmFwrRJ.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/cCyEs2E.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/83KxYCq.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/SuhGpnU.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/AXlngI0.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) | Becomes a [Zombie (disambiguation)](https://minecraft.wiki/w/Zombie_(disambiguation)) when struck by [Lightning](https://minecraft.wiki/w/Lightning) |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/8aaTfgV.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/UhzcKyM.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/2aUzoCl.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) | Can be cured using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Becomes a [Shulker](https://www.minecraft.wiki/w/Shulker) when burrowing into [Purpur Blocks](https://minecraft.wiki/w/Purpur_Block) |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/VcoeLek.png "Glow Squid")](https://www.minecraft.wiki/w/Glow_Squid) | Now emits [light](https://minecraft.wiki/w/Light_(block)) when not hurt |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Can be converted into an [Elder Guardian](https://minecraft.wiki/w/Elder_Guardian) using a [Heart of the Sea](https://minecraft.wiki/w/Heart_of_the_Sea) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
 | `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/qEL7YHP.png "Sheep")](https://www.minecraft.wiki/w/Sheep) | Can be named `"Paint"` to convert dyeable blocks beneath it to match the color it was dyed to <br></br><br>Note:</br><br>- Only works if `mob_griefing` gamerule is set to `true`</br> |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/ZeZSpS4.png "Shulker")](https://www.minecraft.wiki/w/Shulker) | Can be [dyed](https://minecraft.wiki/w/Dye) in a similar fashion to [Sheep](https://minecraft.wiki/w/Sheep) and can be reverted using a [Water Bucket](https://minecraft.wiki/w/Water_Bucket) or [Water Potion](https://minecraft.wiki/w/Water_Bottle) |
-</details>
-
-<details>
-<summary> Mob Converting </summary>
-
-| MC Version | DP Update | Entity | Description |
-| :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/cCyEs2E.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/SuhGpnU.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/AXlngI0.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) | Becomes a [Zombie](https://minecraft.wiki/w/Zombie) when struck by [Lightning](https://minecraft.wiki/w/Lightning) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Becomes a [Shulker](https://www.minecraft.wiki/w/Shulker) when burrowing into [Purpur Blocks](https://minecraft.wiki/w/Purpur_Block) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Can be converted into an [Elder Guardian](https://minecraft.wiki/w/Elder_Guardian) using a [Heart of the Sea](https://minecraft.wiki/w/Heart_of_the_Sea) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/83KxYCq.png "Skeleton Horse")](https://minecraft.wiki/w/Skeleton_Horse) | Becomes a [Zombie Horse](https://minecraft.wiki/w/Zombie_Horse) when struck by [Lightning](https://minecraft.wiki/w/Lightning) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/8aaTfgV.png "Zoglin")](https://www.minecraft.wiki/w/Zoglin) | Can be cured into a normal [Hoglin](https://minecraft.wiki/w/Hoglin) using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/UhzcKyM.png "Zombie Horse")](https://www.minecraft.wiki/w/Zombie_Horse) | Can be cured into a normal [Horse](https://minecraft.wiki/w/Horse) using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/2aUzoCl.png "Zombified Piglin")](https://www.minecraft.wiki/w/Zombified_Piglin) | Can be cured into a normal [Piglin](https://minecraft.wiki/w/Piglin) or [Piglin](https://minecraft.wiki/w/Piglin_Brute) using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
 </details>
 
 <details>
@@ -159,7 +149,7 @@ Note:
 
 | MC Version | DP Update | Item | Description |
 | :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/zA5zlh7.png "#Water_Potions")](https://www.minecraft.wiki/w/Water_Bottle)[![](https://i.imgur.com/4qO4xMe.png "#Water_Potions")](https://www.minecraft.wiki/w/Water_Bottle) | Fills [Cauldrons](https://minecraft.wiki/w/Cauldron), hardens [Concrete](https://minecraft.wiki/w/Concrete), cools [Lava](https://minecraft.wiki/w/Lava), and wets [Dirt](https://minecraft.wiki/w/Dirt) |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/zA5zlh7.png "#Water_Potions")](https://www.minecraft.wiki/w/Water_Bottle)[![](https://i.imgur.com/4qO4xMe.png "#Water_Potions")](https://www.minecraft.wiki/w/Water_Bottle) | Fills [Cauldrons](https://minecraft.wiki/w/Cauldron), hardens [Concrete](https://minecraft.wiki/w/Concrete) and [Powder Snow](https://minecraft.wiki/w/Powder_Snow) (into [Ice](https://minecraft.wiki/w/Ice)), cools [Lava](https://minecraft.wiki/w/Lava), and wets [Dirt](https://minecraft.wiki/w/Dirt) |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/0mpv93O.png "Glass Bottle")](https://www.minecraft.wiki/w/Glass_Bottle) | Can be used on an [Area Effect Cloud](https://minecraft.wiki/w/Lingering_Potion#Creating_area_effect_clouds) to reclaim it as a [Potion](https://minecraft.wiki/w/Potion) |
 </details>
 
@@ -170,6 +160,27 @@ Note:
 | :-: | :-: | :-: | :- |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/fyyZMba.png "Golden Carrot")](https://www.minecraft.wiki/w/Golden_Carrot) | Gives [Night Vision](https://minecraft.wiki/w/Night_Vision) for 5 seconds when consumed |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/JXR42ub.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/nUaWEWZ.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/5qZpIJ1.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/g2d0KE2.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor) | Gives [Fire Resistance](https://minecraft.wiki/w/Fire_Resistance) for 10 seconds when standing on a burning block while wearing a full set of [fireproof](https://minecraft.wiki/w/Data_component_format#damage_resistant) armor |
+</details>
+
+
+
+<br></br>
+### NBT Tags
+
+<details>
+<summary> Auto Planting </summary>
+
+| MC Version | DP Update | Custom Data Tags | Description |
+| :-: | :-: | :- | :- |
+| `1.20.5+` | `v1.5.0+` | auto_planting: `<"..." \| {function: "..." (optional), run_command: "..." (optional)}>` | Runs a command when the [Item](https://minecraft.wiki/w/Item_(entity)) reaches `Age: 5000s` |
+</details>
+
+<details>
+<summary> Fox Useable </summary>
+
+| MC Version | DP Update | Custom Data Tags | Description |
+| :-: | :-: | :- | :- |
+| `1.20.5+` | `v1.5.0+` | fox_useable: `<"#COMMAND" \| {#/FOX_USE_ACTIONS} \| [<"#COMMAND" \| {#/FOX_USE_ACTIONS}>]>` | Defines how [foxes](https://minecraft.wiki/w/Fox) use items <br></br><br>`#FOX_USE_ACTIONS}` uses the following parameters:</br><br>`chance: ... (optional)`, `command: "..." (optional)`, `consume: <false \| true> (optional)`, `function: "..." (optional)`, `interval: ... (optional)` |
 </details>
 
 
@@ -188,7 +199,28 @@ Note:
 
 
 <br></br>
+### Predicates
+
+<details>
+<summary> Trigger </summary>
+
+| MC Version | DP Update | Predicate | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2+` | `v1.1.0+` | caveat:trigger/`...` | Meant to be referenced in ["minecraft:tick"](https://minecraft.wiki/w/Advancement_definition) advancements <br></br><br>Can use the following parameters:</br><br>`pet_mob`</br> |
+</details>
+
+
+
+<br></br>
 ### Storages
+
+<details>
+<summary> Auto Planting </summary>
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.5+` | `v1.5.0+` | caveat:store | auto_planting[{`...`}] | Runs a command when the [Item](https://minecraft.wiki/w/Item_(entity)) reaches `Age: 5000s`  | {`function: "..." (optional)`, `id: "..."`, `run_command: "..." (optional)`} |
+</details>
 
 <details>
 <summary> Commands </summary>
@@ -201,11 +233,32 @@ Notes:
 
 | MC Version | DP Update | Storage | Path | Description | NBT Data |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book`| {`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`} |
+| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` | {`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`} |
+</details>
+
+<details>
+<summary> Fox Use Items </summary>
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.5+` | `v1.5.0+` | caveat:store | fox_use_items[{`...`}] | Defines how [foxes](https://minecraft.wiki/w/Fox) use items | {action: `<"#COMMAND" \| {#/FOX_USE_ACTIONS} \| [<"#COMMAND" \| {#/FOX_USE_ACTIONS}>]>`, id: `"..."`} <br></br><br>`#FOX_USE_ACTIONS}` uses the following parameters:</br><br>`chance: ... (optional)`, `command: "..." (optional)`, `consume: <false \| true> (optional)`, `function: "..." (optional)`, `interval: ... (optional)` | Defines how [foxes](https://minecraft.wiki/w/Fox) use this item  |
+</details>
+
+<details>
+<summary> Gravestone </summary>
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.5+` | `v1.5.0+` | caveat:store | gravestone`{...}` | Sets the display values of gravestones  | {base: `"..."`, head: `<"..." \| {...}>`} |
 </details>
 
 <details>
 <summary> Kits </summary>
+
+Stores kits that can be accessed by the `command_book`.
+
+Note:
+- `kits[{id: "starter"}]` is given to players on load-up
 
 | MC Version | DP Update | Name | Path | Description | NBT Data |
 | :-: | :-: | :-: | :- | :- | :- |
@@ -214,6 +267,8 @@ Notes:
 
 <details>
 <summary> Lists </summary>
+
+Stores lists that can be accessed by the `command_book`
 
 | MC Version | DP Update | Name | Path | Description | NBT Data |
 | :-: | :-: | :-: | :- | :- | :- |
@@ -230,11 +285,19 @@ Notes:
 <summary> Options </summary>
 
 | Pack Version | Command | Description | Parameters (default: true) | Parameters (default: false) | Macro Arguments |
-| :-: | :- | :- | :- | :- | :-: |
+| :-: | :- | :- | :- | :- | :- |
 | `v0.0 to v0.9` | /function mob:settings | Toggles settings |
 | `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning` | | {`set`: "`<true\|false>`"} |
 | `v1.1.0` | function gamerule:caveat/`...` | Toggles settings | `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai` `toggle_all` | `command_book` | {`set`: "`<true\|false>`"} |
-| `v1.2.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `soft_hardcore`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+| `v1.2.0 to v1.4.1` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `soft_hardcore`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+| `v1.5.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `gravestones`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `soft_hardcore`, `toggle_all` | `command_book`, `reader`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+
+**Other Options:**
+| Pack Version | Command |Macro Arguments |
+| :-: | :- | :- |
+| `v1.5.0+` | function gamerule:caveat/reader_channel | {`set: "<actionbar \| subtitle \| title>"`} |
+| `v1.5.0+` | function gamerule:caveat/reader_format | {`set: <"..." \| {#JSONTEXT}>`, `type: "<block\|entity>"`} |
+| `v1.5.0+` | function gamerule:caveat/reader_mode | {`set: "<blocks\|blocks_and_entities\|entities>"`} |
 </details>
 
 <details open>
