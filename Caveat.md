@@ -41,14 +41,16 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 
 | MC Version | DP Update | Entity | Description |
 | :-: | :-: | :-: | :- |
+| `1.20.2+` | `v1.2.0+` | Any | Can be named `"Clear"` to remove its`CustomName` data |
 | `1.20.2+` | `v1.0.0+` | Any | Can be named `"Silent"` to give it the `Silent: true` tag |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CdqJoiz.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/FmFwrRJ.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/cCyEs2E.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/83KxYCq.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/SuhGpnU.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/AXlngI0.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) | Becomes a [Zombie (disambiguation)](https://minecraft.wiki/w/Zombie_(disambiguation)) when struck by [Lightning](https://minecraft.wiki/w/Lightning) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/8aaTfgV.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/UhzcKyM.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/2aUzoCl.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) | Can be cured using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Becomes a [Shulker](https://www.minecraft.wiki/w/Shulker) when burrowing into [Purpur Blocks](https://minecraft.wiki/w/Purpur_Block) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/VcoeLek.png "Glow Squid")](https://www.minecraft.wiki/w/Glow_Squid) | Now emits [light](https://minecraft.wiki/w/Light_(block)) when not hurt |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Can be converted into an [Elder Guardian](https://minecraft.wiki/w/Elder_Guardian) using a [Heart of the Sea](https://minecraft.wiki/w/Heart_of_the_Sea) while it is under the effect of [Weakness](https://minecraft.wiki/w/Weakness) |
+| `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/cv2skga.png "#Pets")](https://minecraft.wiki/w/Taming)[![](https://i.imgur.com/aoitcWF.png "#Pets")](https://minecraft.wiki/w/Taming)[![](https://i.imgur.com/ZJ6J5fe.png "#Pets")](https://minecraft.wiki/w/Taming) | `Right-Click`+`Sneak` with an empty `mainhand` to pet it |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CdqJoiz.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/FmFwrRJ.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/cCyEs2E.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/83KxYCq.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/SuhGpnU.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/AXlngI0.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) | [Zombifies](https://minecraft.wiki/w/Zombie_(disambiguation)) when struck by [Lightning](https://minecraft.wiki/w/Lightning) |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/8aaTfgV.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/UhzcKyM.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/2aUzoCl.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) | Can be cured using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while under the [Weakness](https://minecraft.wiki/w/Weakness) effect |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Becomes a [Shulker](https://www.minecraft.wiki/w/Shulker) when burrowing into [Purpur Blocks](https://minecraft.wiki/w/Purpur_Block) <br></br><br>Note:</br><br>- Only works if `mob_griefing` gamerule is set to `true`</br> |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/VcoeLek.png "Glow Squid")](https://www.minecraft.wiki/w/Glow_Squid) | Emits [light](https://minecraft.wiki/w/Light_(block)) when not hurt |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Can convert into an [Elder Guardian](https://minecraft.wiki/w/Elder_Guardian) using a [Heart of the Sea](https://minecraft.wiki/w/Heart_of_the_Sea) while under the [Weakness](https://minecraft.wiki/w/Weakness) effect |
 | `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/qEL7YHP.png "Sheep")](https://www.minecraft.wiki/w/Sheep) | Can be named `"Paint"` to convert dyeable blocks beneath it to match the color it was dyed to <br></br><br>Note:</br><br>- Only works if `mob_griefing` gamerule is set to `true`</br> |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/ZeZSpS4.png "Shulker")](https://www.minecraft.wiki/w/Shulker) | Can be [dyed](https://minecraft.wiki/w/Dye) in a similar fashion to [Sheep](https://minecraft.wiki/w/Sheep) and can be reverted using a [Water Bucket](https://minecraft.wiki/w/Water_Bucket) or [Water Potion](https://minecraft.wiki/w/Water_Bottle) |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/ZeZSpS4.png "Shulker")](https://www.minecraft.wiki/w/Shulker) | Can be [dyed](https://minecraft.wiki/w/Dye). Dye can be reverted using a [Water Bucket](https://minecraft.wiki/w/Water_Bucket) or [Water Potion](https://minecraft.wiki/w/Water_Bottle) |
 </details>
 
 <details>
@@ -73,40 +75,16 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 </details>
 
 <details>
-<summary> Pet Changes </summary>
-
-| MC Version | DP Update | Entity | Description |
-| :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/cv2skga.png "#Pets")](https://minecraft.wiki/w/Taming)[![](https://i.imgur.com/aoitcWF.png "#Pets")](https://minecraft.wiki/w/Taming)[![](https://i.imgur.com/ZJ6J5fe.png "#Pets")](https://minecraft.wiki/w/Taming) | `Right-Click`+`Sneak` with an empty `mainhand` to pet it |
-</details>
-
-<details>
 <summary> Player Changes </summary>
 
-| MC Version | DP Update | Feature | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.1.0+` | player backup | Backs up player data every 5min storing up to 3 saves at a time. If player data is missing will reboot to most recent save. <br></br><br>Note:</br><br>- You can use the command `/function caveat:command/reclaim_data {index: ...}` to manually revert to a save</br> |
-| `1.20.2+` | `v1.1.0+` | perfect spawn | Player spawns at the exact `worldspawn` if bed is not obstructed |
-| `1.20.2+` | `v1.1.0+` | stater kit | Any item data set in the `caveat:store kits[{id: "starter"}].items[{...}]` storage path will be given to the player upon first loadup `(empty by deafault)` |
-| `1.20.2+` | `v1.1.0+` | visible | A number value representing a player's health is displayed `below_name` |
+| MC Version | DP Update | Feature | Description | Off By Default? |
+| :-: | :-: | :- | :- | :- |
+| `1.20.2+` | `v1.1.0+` | player backup | Backs up player data every 5min storing up to 3 saves at a time. If player data is missing will reboot to most recent save. <br></br><br>Note:</br><br>- You can use the command `/function caveat:command/reclaim_data {index: ...}` to manually revert to a save</br> | No |
+| `1.20.2+` | `v1.1.0+` | perfect spawn | Player spawns at the exact `worldspawn` if bed is not obstructed | No |
+| `1.20.2+` | `v1.2.0+` | soft_hardcore | Sets the player in spectator mode when they die `(off by default)` | Yes |
+| `1.20.2+` | `v1.1.0+` | stater kit | Any item data set in the `caveat:store kits[{id: "starter"}].items[{...}]` storage path will be given to the player upon first loadup | Yes (empty) |
+| `1.20.2+` | `v1.1.0+` | visible_health | A number value representing a player's health is displayed `below_name` | No |
 </details>
-
-
-
-<br></br>
-### Gameplay
-
-<details>
-<summary> Soft Hardcore </summary>
-
-Optional setting `(off by default)`
-
-| MC Version | DP Update | Command | Description |
-| :-: | :-: | :- | :- |
-| `1.20.2+` | `v1.2.0+` | /function gamerule:caveat/soft_hardcore {`set: true`} | Sets the player in spectator mode when they die |
-</details>
-
-
 
 <br></br>
 ### Items
@@ -149,17 +127,10 @@ Note:
 
 | MC Version | DP Update | Item | Description |
 | :-: | :-: | :-: | :- |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/JXR42ub.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/nUaWEWZ.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/5qZpIJ1.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/tjaYv73.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Horse_Armor)[![](https://i.imgur.com/g2d0KE2.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/ZOiVBEj.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Nautilus_Armor) | Gives [Fire Resistance](https://minecraft.wiki/w/Fire_Resistance) for 10 seconds when standing on a burning block while wearing a full set of [fireproof](https://minecraft.wiki/w/Data_component_format#damage_resistant) armor |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/zA5zlh7.png "#Water_Potions")](https://www.minecraft.wiki/w/Water_Bottle)[![](https://i.imgur.com/4qO4xMe.png "#Water_Potions")](https://www.minecraft.wiki/w/Water_Bottle) | Fills [Cauldrons](https://minecraft.wiki/w/Cauldron), hardens [Concrete](https://minecraft.wiki/w/Concrete) and [Powder Snow](https://minecraft.wiki/w/Powder_Snow) (into [Ice](https://minecraft.wiki/w/Ice)), cools [Lava](https://minecraft.wiki/w/Lava), and wets [Dirt](https://minecraft.wiki/w/Dirt) |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/0mpv93O.png "Glass Bottle")](https://www.minecraft.wiki/w/Glass_Bottle) | Can be used on an [Area Effect Cloud](https://minecraft.wiki/w/Lingering_Potion#Creating_area_effect_clouds) to reclaim it as a [Potion](https://minecraft.wiki/w/Potion) |
-</details>
-
-<details>
-<summary> Item Effects </summary>
-
-| MC Version | DP Update | Item | Description |
-| :-: | :-: | :-: | :- |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/fyyZMba.png "Golden Carrot")](https://www.minecraft.wiki/w/Golden_Carrot) | Gives [Night Vision](https://minecraft.wiki/w/Night_Vision) for 5 seconds when consumed |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/JXR42ub.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/nUaWEWZ.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/5qZpIJ1.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor)[![](https://i.imgur.com/g2d0KE2.png "Fireproof Armor")](https://www.minecraft.wiki/w/Netherite_Armor) | Gives [Fire Resistance](https://minecraft.wiki/w/Fire_Resistance) for 10 seconds when standing on a burning block while wearing a full set of [fireproof](https://minecraft.wiki/w/Data_component_format#damage_resistant) armor |
 </details>
 
 
