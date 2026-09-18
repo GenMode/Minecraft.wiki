@@ -80,7 +80,7 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Has a 7% chance to spawn when an [Enderman](https://minecraft.wiki/w/Enderman) is killed |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Has a 1% chance to spawn in [Ocean](https://minecraft.wiki/w/Ocean) biomes |
 | `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/WGQ3nbd.png "Rabbit")](https://minecraft.wiki/w/Rabbit) | Has a 0.1% chance of spawning as a [Killer Bunny](https://minecraft.wiki/w/Rabbit#The_Killer_Bunny) |
-| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/mXrJXlZ.png "Snow Golem")](https://minecraft.wiki/w/Snow_Golem) | Has a 1% chance of spawning in [snowy](https://minecraft.wiki/w/Snowy_Plains) biomes |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/mXrJXlZ.png "Snow Golem")](https://minecraft.wiki/w/Snow_Golem) | Has a 1% chance of spawning in [Snowy](https://minecraft.wiki/w/Snowy_Plains) biomes |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/AXlngI0.png "Wither Skeleton")](https://minecraft.wiki/w/Wither_Skeleton) | Has a 10% chance to spawn in [The Nether](https://minecraft.wiki/w/The_Nether) |
 </details>
 
