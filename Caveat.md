@@ -25,8 +25,9 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 
 | MC Version | DP Update | Block | Description |
 | :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/wO04Wjy.png "Water Cauldron")](https://minecraft.wiki/w/Cauldron) | Can now damage [Endermen](https://minecraft.wiki/w/Enderman) |
-
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/3D62YRt.png "#Path_Blocks")](https://minecraft.wiki/w/Brick_(disambiguation)) [![](https://i.imgur.com/UgRZiKR.png "#Path_Blocks")](https://minecraft.wiki/w/Concrete_(disambiguation)) [![](https://i.imgur.com/bOdZl9k.png "#Path_Blocks")](https://minecraft.wiki/w/Dirt_Path) [![](https://i.imgur.com/Vf6Ct48.png "#Path_Blocks")](https://minecraft.wiki/w/Prismarine_(disambiguation)) [![](https://i.imgur.com/P7gRXdt.png "#Path_Blocks")](https://minecraft.wiki/w/Polished) [![](https://i.imgur.com/6dF7Gxw.png "#Path_Blocks")](https://minecraft.wiki/w/Smooth_Stone) [![](https://i.imgur.com/xHvILVg.png "#Path_Blocks")](https://minecraft.wiki/w/Deepslate_Tiles) | Provides a speed buff when walked on by [Players](https://minecraft.wiki/w/Player) or [Mounts](https://minecraft.wiki/w/Riding#Mounts) |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/wO04Wjy.png "Water Cauldron")](https://minecraft.wiki/w/Cauldron) | Now deals damage [Endermen](https://minecraft.wiki/w/Enderman) |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/zeNUEx7.png "Stonecutter")](https://minecraft.wiki/w/Stonecutter) | Now deals damage to [mobs](https://minecraft.wiki/w/Mob) |
 </details>
 
 
@@ -35,17 +36,31 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 ### Entities
 
 <details>
-<summary> Mob Changes </summary>
-
-**Interactions:**
+<summary> Misc Changes </summary>
 
 | MC Version | DP Update | Entity | Description |
 | :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.2.0+` | Any | Can be named `"Clear"` to remove its`CustomName` data |
+| `1.20.2+` | `v1.2.0+` | Any | Can be named `"Clear"` to remove its `CustomName` data |
 | `1.20.2+` | `v1.0.0+` | Any | Can be named `"Silent"` to give it the `Silent: true` tag |
-| `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/cv2skga.png "#Pets")](https://minecraft.wiki/w/Taming)[![](https://i.imgur.com/aoitcWF.png "#Pets")](https://minecraft.wiki/w/Taming)[![](https://i.imgur.com/ZJ6J5fe.png "#Pets")](https://minecraft.wiki/w/Taming) | `Right-Click`+`Sneak` with an empty `mainhand` to pet it |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/F9gbzG0.png "#Displays_Name")](https://minecraft.wiki/w/Armor_Stand) [![](https://i.imgur.com/fO3w1RX.png "#Displays_Name")](https://minecraft.wiki/w/Item_(entity)) | Displays `CustomName` when spawned in |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/rCXplFt.png "#Vehicles")](https://minecraft.wiki/w/Boat) [![](https://i.imgur.com/Wi0Uwhh.png "#Vehicles")](https://minecraft.wiki/w/Minecart) | Can be silenced when moving over [wool](https://minecraft.wiki/w/Wool) blocks |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/F9gbzG0.png "Armor Stand")](https://minecraft.wiki/w/Armor_Stand) | Now shows arms by default |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/P68QWYH.png "Experience Orb")](https://minecraft.wiki/w/Experience_Orb) | Now combine when spawned next to each other |
+</details>
+
+<details>
+<summary> Mob Changes </summary>
+
+| MC Version | DP Update | Entity | Description |
+| :-: | :-: | :-: | :- |
+| `1.20.2+` | `v1.2.0+` | Any | Can be named `"Clear"` to remove its `CustomName` data |
+| `1.20.2+` | `v1.0.0+` | Any | Can be named `"Silent"` to give it the `Silent: true` tag |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/nLq9iyZ.png "#Aquatic")](https://minecraft.wiki/w/Aquatic_(disambiguation)) [![](https://i.imgur.com/TOTJXLD.png "#Aquatic")](https://minecraft.wiki/w/Aquatic_(disambiguation)) [![](https://i.imgur.com/JkR25LS.png "#Aquatic")](https://minecraft.wiki/w/Aquatic_(disambiguation)) [![](https://i.imgur.com/dsEkauA.png "#Aquatic")](https://minecraft.wiki/w/Aquatic_(disambiguation)) [![](https://i.imgur.com/cTZ4Y69.png "#Aquatic")](https://minecraft.wiki/w/Aquatic_(disambiguation)) | Can breathe air when given [Water Breathing](https://minecraft.wiki/w/Water_Breathing) effects |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/3U4mQNL.png "#Can_Be_Saddled")](https://minecraft.wiki/w/Riding#Mounts) [![](https://i.imgur.com/A17QRny.png "#Can_Be_Saddled")](https://minecraft.wiki/w/Riding#Mounts) [![](https://i.imgur.com/cTZ4Y69.png "#Can_Be_Saddled")](https://minecraft.wiki/w/Riding#Mounts) [![](https://i.imgur.com/LN9yPIJ.png "#Can_Be_Saddled")](https://minecraft.wiki/w/Riding#Mounts) [![](https://i.imgur.com/aWP4t1t.png "#Can_Be_Saddled")](https://minecraft.wiki/w/Riding#Mounts) | Stops moving without a passenger |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/cv2skga.png "#Can_Fish")](https://minecraft.wiki/w/Cat_(disambiguation)) [![](https://i.imgur.com/m14unL5.png "#Can_Fish")](https://minecraft.wiki/w/Polar_Bear) | Can [fish](https://minecraft.wiki/w/Fishing) when standing in water |
+| `1.20.2+` | `v1.1.0+` | [![](https://i.imgur.com/cv2skga.png "#Pets")](https://minecraft.wiki/w/Taming) [![](https://i.imgur.com/aoitcWF.png "#Pets")](https://minecraft.wiki/w/Taming) [![](https://i.imgur.com/ZJ6J5fe.png "#Pets")](https://minecraft.wiki/w/Taming) | `Right-Click`+`Sneak` with an empty `mainhand` to pet it |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CdqJoiz.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/FmFwrRJ.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/cCyEs2E.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/83KxYCq.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/SuhGpnU.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) [![](https://i.imgur.com/AXlngI0.png "#Skeletons")](https://minecraft.wiki/w/Skeleton_(disambiguation)) | [Zombifies](https://minecraft.wiki/w/Zombie_(disambiguation)) when struck by [Lightning](https://minecraft.wiki/w/Lightning) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/8aaTfgV.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/UhzcKyM.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/2aUzoCl.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) | Can be cured using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while under the [Weakness](https://minecraft.wiki/w/Weakness) effect |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/gdlXGyo.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/8aaTfgV.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/UhzcKyM.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) [![](https://i.imgur.com/R0EAhtC.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation))  [![](https://i.imgur.com/2aUzoCl.png "#Zombies")](https://minecraft.wiki/w/Zombie_(disambiguation)) | Can be cured using a [Golden Apple](https://minecraft.wiki/w/Golden_Apple) while under the [Weakness](https://minecraft.wiki/w/Weakness) effect |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Becomes a [Shulker](https://www.minecraft.wiki/w/Shulker) when burrowing into [Purpur Blocks](https://minecraft.wiki/w/Purpur_Block) <br></br><br>Note:</br><br>- Only works if `mob_griefing` gamerule is set to `true`</br> |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/VcoeLek.png "Glow Squid")](https://www.minecraft.wiki/w/Glow_Squid) | Emits [light](https://minecraft.wiki/w/Light_(block)) when not hurt |
 | `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Can convert into an [Elder Guardian](https://minecraft.wiki/w/Elder_Guardian) using a [Heart of the Sea](https://minecraft.wiki/w/Heart_of_the_Sea) while under the [Weakness](https://minecraft.wiki/w/Weakness) effect |
@@ -58,10 +73,15 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 
 | MC Version | DP Update | Entity | Description |
 | :-: | :-: | :-: | :- |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/QOMtI4m.png "Blaze")](https://minecraft.wiki/w/Blaze) | Have a 2% chance to spawn in [The Nether](https://minecraft.wiki/w/The_Nether) |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Have a 7% chance to spawn when an [Enderman](https://minecraft.wiki/w/Enderman) is killed |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Have a 1% chance to spawn in [Ocean](https://minecraft.wiki/w/Ocean) biomes |
-| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/AXlngI0.png "Wither Skeleton")](https://minecraft.wiki/w/Wither_Skeleton) | Have a 10% chance to spawn in [The Nether](https://minecraft.wiki/w/The_Nether) |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/qVzhyzp.png "#Hoglin Jockey")](https://minecraft.wiki/w/Hoglin_Jockey) | Can now spawn as an adult |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/QOMtI4m.png "Blaze")](https://minecraft.wiki/w/Blaze) | Has a 2% chance to spawn in [The Nether](https://minecraft.wiki/w/The_Nether) |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/fJ2dvu5.png "Cave Spider")](https://minecraft.wiki/w/Cave_Spider) | Has a 20% chance to spawn in between `y=0` and `y=50`, and a 50% chance to spawn in below `y=0` in place of regular [Spiders](https://minecraft.wiki/w/Spider) |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/fcIHdq0.png "Creeper")](https://minecraft.wiki/w/Creeper) | Has a 1% chance of spawning [charged](https://minecraft.wiki/w/Creeper#Charged) |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/CXkO7ar.png "Endermite")](https://www.minecraft.wiki/w/Endermite) | Has a 7% chance to spawn when an [Enderman](https://minecraft.wiki/w/Enderman) is killed |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/RVbZZHm.png "Guardian")](https://www.minecraft.wiki/w/Guardian) | Has a 1% chance to spawn in [Ocean](https://minecraft.wiki/w/Ocean) biomes |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/WGQ3nbd.png "Rabbit")](https://minecraft.wiki/w/Rabbit) | Has a 0.1% chance of spawning as a [Killer Bunny](https://minecraft.wiki/w/Rabbit#The_Killer_Bunny) |
+| `1.20.2+` | `v1.2.0+` | [![](https://i.imgur.com/mXrJXlZ.png "Snow Golem")](https://minecraft.wiki/w/Snow_Golem) | Has a 1% chance of spawning in [snowy](https://minecraft.wiki/w/Snowy_Plains) biomes |
+| `1.20.2+` | `v1.0.0+` | [![](https://i.imgur.com/AXlngI0.png "Wither Skeleton")](https://minecraft.wiki/w/Wither_Skeleton) | Has a 10% chance to spawn in [The Nether](https://minecraft.wiki/w/The_Nether) |
 </details>
 
 <details>
