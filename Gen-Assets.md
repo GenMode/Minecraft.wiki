@@ -3,7 +3,7 @@
 
 | Gen Assets |
 | :-: |
-| [![](https://i.imgur.com/rUnplkt.png "Title card for Gen Assets")](https://i.imgur.com/hWpxU2i.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 18th, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.6.0](https://modrinth.com/project/ZRGZa67i/version/0.6.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [1.21](https://minecraft.wiki/w/Java_Edition_1.21)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/project/ZRGZa67i)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-datapack-resources/)</br> |
+| [![](https://i.imgur.com/rUnplkt.png "Title card for Gen Assets")](https://i.imgur.com/hWpxU2i.png) <br></br> <br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Resourcepack](https://minecraft.wiki/w/Resource_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 18th, 2020`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v0.6.0](https://modrinth.com/project/ZRGZa67i/version/0.6.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [26.2](https://minecraft.wiki/w/Java_Edition_26.2)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [Modrinth](https://modrinth.com/project/ZRGZa67i)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/texture-pack/gen-s-datapack-resources/)</br> |
 
 This is just a resourcepack that contains needed assets for some [datapacks](https://minecraft.wiki/w/Data_Pack) to work. Nobody wants to download a resourcepack per datapack so having it all centralized makes it easier on the people using it.
 
@@ -100,6 +100,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `26.1_v0.5.2` | `Aug-22nd-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `26.1_v0.5.3` | `Aug-28th-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 | `26.2_v0.6.0` | `Sep-9th-2026` | Added resources for [Caveat](https://github.com/GenMode/Minecraft/wiki/Caveat) |
+| `26.2_v0.6.1` | `Sep-19th-2026` | Updated resources for [Caveat](https://github.com/GenMode/Minecraft/wiki/Caveat) |
 </details>
 
 
