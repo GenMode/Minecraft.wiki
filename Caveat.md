@@ -4,7 +4,7 @@
 | :-: |
 | [![](https://i.imgur.com/vZCjV6U.png "Title card for Caveat")](https://i.imgur.com/xLJJvWr.png) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `Jan 9th 2021`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.2.0](https://modrinth.com/datapack/FMLlwNZj/version/1.2.0)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.17](https://minecraft.wiki/w/Java_Edition_1.17) - [26.1](https://minecraft.wiki/w/Java_Edition_26.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br> <br>[![](https://i.imgur.com/3Fb8NMv.png "Data API")](https://github.com/GenMode/Minecraft/wiki/Data-API)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br><br>• [Curseforge](https://www.curseforge.com/minecraft/mc-mods/caveat)</br><br>• [Modrinth](https://modrinth.com/project/FMLlwNZj)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-mob-tweaks/)</br><br>• [Smithed](https://smithed.net/packs/caveat)</br> |
 
-There are a lot of things that don't make sense in minecraft. So this adds options for better mob mechanics to the game.
+This adds options for better mob mechanics to the game
 
 | Included |
 | :-: |
