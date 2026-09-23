@@ -126,6 +126,24 @@ There are a lot of things that don't make sense in minecraft. So this adds some 
 | `1.20.2+` | `v1.1.0+` | visible_health | A number value representing a player's health is displayed `below_name` | Yes |
 </details>
 
+<details>
+<summary> Safe Explosions </summary>
+
+Explosions will do damage to players but won't break blocks
+
+Notes:
+- Added in Caveat `1.3.0+`
+- Set to `1/true` by default
+
+| Level | Affected Blocks/Entities |
+| :- | :-: |
+| 0 | |
+| 1 | [![](https://i.imgur.com/fcIHdq0.png "Creeper")](https://minecraft.wiki/w/Creeper) [![](https://i.imgur.com/huKFZKn.png "Fireball")](https://minecraft.wiki/w/Fireball) |
+| 2 | [![](https://i.imgur.com/fcIHdq0.png "Creeper")](https://minecraft.wiki/w/Creeper) [![](https://i.imgur.com/bh2QKeI.png "TnT")](https://minecraft.wiki/w/TNT) [![](https://i.imgur.com/huKFZKn.png "Fireball")](https://minecraft.wiki/w/Fireball)  |
+</details>
+
+
+
 <br></br>
 ### Items
 
@@ -301,8 +319,9 @@ Stores lists that can be accessed by the `command_book`
 | `v0.0 to v0.9` | /function mob:settings | Toggles settings |
 | `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning` | | {`set`: "`<true\|false>`"} |
 | `v1.1.0` | function gamerule:caveat/`...` | Toggles settings | `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai` `toggle_all` | `command_book` | {`set`: "`<true\|false>`"} |
-| `v1.2.0 to v1.4.1` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `soft_hardcore`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
-| `v1.5.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `gravestones`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `soft_hardcore`, `toggle_all` | `command_book`, `reader`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+| `v1.2.0`| function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+| `v1.3.0 to v1.4.1` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+| `v1.5.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `gravestones`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `toggle_all` | `command_book`, `reader`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
 
 **Other Options:**
 | Pack Version | Command |Macro Arguments |
