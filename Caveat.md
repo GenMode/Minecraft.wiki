@@ -132,6 +132,7 @@ This adds options for better mob mechanics to the game
 | `1.20.2+` | `v1.2.0+` | low_health_indicator | Plays a heartbeat sound when the player reaches `6.0f` health or below | Yes |
 | `1.20.2+` | `v1.1.0+` | player backup | Backs up player data every 5min storing up to 3 saves at a time. If player data is missing will reboot to most recent save. <br></br><br>Note:</br><br>- You can use the command `/function caveat:command/reclaim_data {index: ...}` to manually revert to a save</br> | Yes |
 | `1.20.2+` | `v1.1.0+` | perfect_spawn | Player spawns at the exact `worldspawn` if bed is not obstructed | Yes |
+| `1.20.2+` | `v1.5.0+` | reader | Displays blocks and entities you're facing. (see: [[CLOSED] - Reader]()) | No |
 | `1.20.2+` | `v1.2.0+` | soft_hardcore | Sets the player in spectator mode when they die | No |
 | `1.20.2+` | `v1.1.0+` | stater kit | Any item data set in the `caveat:store kits[{id: "starter"}].items[{...}]` storage path will be given to the player upon first loadup | No (empty) |
 | `1.20.2+` | `v1.2.0+` | universal_sit | Players can enter the sitting animation anywhere by sneaking twice in quick succession | Yes |
