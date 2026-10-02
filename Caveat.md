@@ -463,13 +463,17 @@ Stores lists that can be accessed by the `command_book`
 <br></br>
 # Gallery
 
-| Legacy (Entity Tweaks) |
-| :-: |
-| [![](https://i.imgur.com/bsmFHR6.png "Shulker dyed red")](https://i.imgur.com/VKNwOTy.png) [![](https://i.imgur.com/dRvAjsR.png "Chicken dropping a feather")](https://i.imgur.com/SXwdfGu.png) [![](https://i.imgur.com/tSlLzXx.png "Netherite armor set boost")](https://i.imgur.com/IV1q42X.png) [![](https://i.imgur.com/x0PDJHm.png "A potion being captured")](https://i.imgur.com/nZOQ9U4.png) |
+| | Legacy Images |
+| :-: | :-: |
+| Entity Tweaks | [![](https://i.imgur.com/bsmFHR6.png "Shulker dyed red")](https://i.imgur.com/VKNwOTy.png) [![](https://i.imgur.com/dRvAjsR.png "Chicken dropping a feather")](https://i.imgur.com/SXwdfGu.png) [![](https://i.imgur.com/tSlLzXx.png "Netherite armor set boost")](https://i.imgur.com/IV1q42X.png) [![](https://i.imgur.com/x0PDJHm.png "A potion being captured")](https://i.imgur.com/nZOQ9U4.png) |
+| Reader | [![](https://i.imgur.com/9S9PRcT.png "An older prototype version of the pack")](https://i.imgur.com/GUEX1dA.png) [![](https://i.imgur.com/kvrT8Ha.png "Ice Block")](https://i.imgur.com/r5Y9WAm.png) [![](https://i.imgur.com/7iElYjb.png "Spruce Planks")](https://i.imgur.com/LDDwD65.png) [![](https://i.imgur.com/EfTOvHf.png "Azalea Leaves")](https://i.imgur.com/xwME8qP.png) [![](https://i.imgur.com/yG2z0Fa.png "Mushrooms")](https://i.imgur.com/JSI2J6H.png) [![](https://i.imgur.com/FzD2kfG.png "Chicken")](https://i.imgur.com/7lTN2F2.png) [![](https://i.imgur.com/uMZ7wLe.png "Plants")](https://i.imgur.com/QcecHao.png) [![](https://i.imgur.com/EjAlOgx.png "End Portal Frame")](https://i.imgur.com/Tvm45TH.png) [![](https://i.imgur.com/XDTSraN.png "Pond")](https://i.imgur.com/MW8ktEo.png) |
+| Self Placing Objects | [![](https://i.imgur.com/5IM8KIO.png "A sapling on the ground")](https://i.imgur.com/712VoxS.png) [![](https://i.imgur.com/68moCCZ.png "A placed sapling")](https://i.imgur.com/J1i5EzO.png) [![](https://i.imgur.com/k7Yjwrb.png "A placed chorus flower")](https://i.imgur.com/CJIvgBF.png) |
+| Server Utilities | [![](https://i.imgur.com/bcWLUMi.png "A command being written in a command book")](https://i.imgur.com/amvBnM3.png) [![](https://i.imgur.com/JA60pJF.png "Help screen listing available commands")](https://i.imgur.com/AbrxOrd.png) [![](https://i.imgur.com/VWjE5QW.png "Starter kit feedback text")](https://i.imgur.com/5VFnJP9.png) [![](https://i.imgur.com/ofS4n8F.png "List of warps")](https://i.imgur.com/LYP4bwQ.png) |
+| Sheep Painter | |
 
 | Screenshots |
 | :-: |
-| |
+| [![](https://i.imgur.com/Vy7mZKD.png "A sitting mannequin")](https://i.imgur.com/pKOaEdc.png) [![](https://i.imgur.com/ehpINvI.png "A fox riding a horse")](https://i.imgur.com/58XDJe9.png) [![](https://i.imgur.com/1GUXdna.png "A glow squid emitting light")](https://i.imgur.com/1699P70.png) [![](https://i.imgur.com/3cnZ9Bk.png "Player gravestone")](https://i.imgur.com/9KnaWqq.png) [![](https://i.imgur.com/988g1Cv.png "Invisible item frame")](https://i.imgur.com/v64Sds5.png) [![](https://i.imgur.com/WtovOgV.png "Riding a llama")](https://i.imgur.com/GAcYQs4.png) [![](https://i.imgur.com/65BbrHU.png "Petting a wolf")](https://i.imgur.com/T4QaWFL.png) [![](https://i.imgur.com/VVMp8j3.png "Dyeing a shulker")](https://i.imgur.com/y2qQ7iW.png) [![](https://i.imgur.com/H2g7hzQ.png "Trader spawn message")](https://i.imgur.com/nUD8iJX.png) [![](https://i.imgur.com/5sthOMZ.png "Villager being transported by a nautilus")](https://i.imgur.com/WdD8Jel.png) |
 
 
 
