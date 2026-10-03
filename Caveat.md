@@ -371,14 +371,14 @@ Stores lists that can be accessed by the `command_book`
 | Pack Version | Command | Description | Parameters (default: true) | Parameters (default: false) | Macro Arguments |
 | :-: | :- | :- | :- | :- | :- |
 | `v0.0 to v0.9` | /function mob:settings | Toggles settings |
-| `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning` | | {`set`: "`<true\|false>`"} |
-| `v1.1.0` | function gamerule:caveat/`...` | Toggles settings | `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai` `toggle_all` | `command_book` | {`set`: "`<true\|false>`"} |
-| `v1.2.0`| function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
-| `v1.3.0 to v1.4.1` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
-| `v1.5.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `gravestones`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `toggle_all` | `command_book`, `reader`, `soft_hardcore` | {`set`: "`<true\|false>`"} |
+| `v1.0.0` | function gamerule:caveat/`...` | Toggles settings | `misc`, `mob_ai`, `mob_conversion`, `mob_drops`, `mob_spawning` | | {`set`: "`<true\|false\|default>`"} |
+| `v1.1.0` | function gamerule:caveat/`...` | Toggles settings | `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai` `toggle_all` | `command_book` | {`set`: "`<true\|false\|default>`"} |
+| `v1.2.0`| function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false\|default>`"} |
+| `v1.3.0 to v1.4.1` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `toggle_all` | `command_book`, `soft_hardcore` | {`set`: "`<true\|false\|default>`"} |
+| `v1.5.0+` | function gamerule:caveat/`...` | Toggles settings | `block_ai`, `gravestones`, `light_emitting`, `misc`, `mob_ai`, `mob_drops`, `mob_spawning`, `player_ai`, `safe_explosions`, `toggle_all` | `command_book`, `reader`, `soft_hardcore` | {`set`: "`<true\|false\|default>`"} |
 
 **Other Options:**
-| Pack Version | Command |Macro Arguments |
+| Pack Version | Command | Macro Arguments |
 | :-: | :- | :- |
 | `v1.5.0+` | function gamerule:caveat/reader_channel | {`set: "<actionbar \| subtitle \| title>"`} |
 | `v1.5.0+` | function gamerule:caveat/reader_format | {`set: <"..." \| {#JSONTEXT}>`, `type: "<block\|entity>"`} |
