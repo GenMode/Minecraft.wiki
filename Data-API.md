@@ -555,7 +555,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 
 | MC Version | DP Update | Name | Path | Description | Macro Args |
 | :-: | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | global:store | `components`[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<#/DATA_TYPES>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`} |
+| `1.21.5 to 26.1.2` | `v1.9.0 to 1.10.3` | global:store | `components`[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` | {`id: "..." (required)`, `mode: "<dynamic \| function \| modifier>"`, `range: {max: ..., min: ...} (int only)`, `type: "<#/DATA_TYPES>"`, `<value: "..."\|values: [{key: "...", value: "..."}]>`} |
+| `1.21.5+` | `v1.10.4+` | global:store | `components`[{`...`}] | Sets components that can now be used in multiple commands such as `/function global:give` and others | {`id: "..." (required)`, `enums: [{name: "...", #TYPE_ACTIONS}] (optional)`, `range: {max: ..., min: ...} (int only)`, `#TYPE_ACTIONS (optional)` <br></br><br>`#TYPE_ACTIONS` can use the following parameters:</br><br>`run_command: "..."`, `dynamic: "..." (optional)`, `function: "..." (optional)`, `merge: {...} (optional)`, `modifier: "..." (optional)` |
 </details>
 
 <details>
