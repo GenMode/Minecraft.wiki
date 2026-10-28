@@ -238,6 +238,7 @@ The following is a list of previously uncraftable items that now have been given
 | `26.1_v1.8.6` | `Aug-9th-2026` | Made compatible with `Ribbits`, `Sawmill`, `Simple Copper Pipes`, `Sooty Chimneys`, `Storage Labels`, `Tom's Simple Storage`, `Trash Cans`, `Via Romana: Infrastructure-Driven Fast Travel`, `Wearable Lanterns`, and `Wireless Redstone` |
 | `26.2_v1.8.7` | `Aug-16th-2026` | **MISC:**<br>Updated to Minecraft `26.2`</br> <br></br><br>**RECIPES:**</br><br>Updated `Block Conversion`, `Material Consistency`, `Material Reverting`, `Salvaging`, and `Misc` recipes</br> |
 | `26.3_v1.8.8` | `Oct-24th-2026` | **MISC:**<br>Updated to `26.3` • removed several `compatibilities` so as to not crash the game</br> <br></br><br>**RECIPES:**</br><br>Updated `Dyeing` recipes • updated `Environmental Crafting` recipes • updated `Material Reverting` recipes • updated `Salvaging` recipes • updated `Stonecutting` recipes • updated `Woodcutting` recipes |
+| `26.3_v1.8.9` | `TBA` | Updated `Writable Book` recipe<br></br><br>Updated `Dyeing` recipes • updated `Woodcutting` recipes |
 </details>
 
 
