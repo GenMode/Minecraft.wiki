@@ -16,6 +16,49 @@ This adds options for better mob mechanics to the game
 <br></br>
 # Features
 
+### Developer Support
+
+<details>
+<summary> Auto Planting </summary>
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.5+` | `v1.5.0+` | caveat:store | auto_planting[{`...`}] | Runs a command when the [Item](https://minecraft.wiki/w/Item_(entity)) reaches `Age: 5000s`  | {`function: "..." (optional)`, `id: "..."`, `run_command: "..." (optional)`} |
+</details>
+
+<details>
+<summary> CommandBook Commands </summary>
+
+Stores commands that can be accessed by the `command_book`
+
+Notes:
+- `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(1)" -> "hello")` as well as player UUID `(ex. "/tell" -> "$say $(UUID)" -> "UUID")`
+- if `max_inputs` value is set, empty values are passed through as `"*null"`
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` | {`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`} |
+</details>
+
+<details>
+<summary> Fox Use Items </summary>
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.5+` | `v1.5.0+` | caveat:store | fox_use_items[{`...`}] | Defines how [foxes](https://minecraft.wiki/w/Fox) use items | {action: `<"#COMMAND" \| {#/FOX_USE_ACTIONS} \| [<"#COMMAND" \| {#/FOX_USE_ACTIONS}>]>`, id: `"..."`} <br></br><br>`#FOX_USE_ACTIONS}` uses the following parameters:</br><br>`chance: ... (optional)`, `command: "..." (optional)`, `consume: <false \| true> (optional)`, `function: "..." (optional)`, `interval: ... (optional)` | Defines how [foxes](https://minecraft.wiki/w/Fox) use this item  |
+</details>
+
+<details>
+<summary> Gravestone </summary>
+
+| MC Version | DP Update | Storage | Path | Description | NBT Data |
+| :-: | :-: | :-: | :- | :- | :- |
+| `1.20.5+` | `v1.5.0+` | caveat:store | gravestone`{...}` | Sets the display values of gravestones  | {base: `"..."`, head: `<"..." \| {...}>`} |
+</details>
+
+
+
+<br></br>
 ### Blocks
 
 <details>
@@ -308,44 +351,6 @@ Notes:
 
 <br></br>
 ### Storages
-
-<details>
-<summary> Auto Planting </summary>
-
-| MC Version | DP Update | Storage | Path | Description | NBT Data |
-| :-: | :-: | :-: | :- | :- | :- |
-| `1.20.5+` | `v1.5.0+` | caveat:store | auto_planting[{`...`}] | Runs a command when the [Item](https://minecraft.wiki/w/Item_(entity)) reaches `Age: 5000s`  | {`function: "..." (optional)`, `id: "..."`, `run_command: "..." (optional)`} |
-</details>
-
-<details>
-<summary> Commands </summary>
-
-Stores commands that can be accessed by the `command_book`
-
-Notes:
-- `function` parameter is run with player inputs numbered in sequence order `(ex. "/tell hello" -> "$say $(1)" -> "hello")` as well as player UUID `(ex. "/tell" -> "$say $(UUID)" -> "UUID")`
-- if `max_inputs` value is set, empty values are passed through as `"*null"`
-
-| MC Version | DP Update | Storage | Path | Description | NBT Data |
-| :-: | :-: | :-: | :- | :- | :- |
-| `1.20.2+` | `v1.1.0+` | caveat:store | commands[{`...`}] | Sets command that can be accessed by the `command_book` | {`function: "..." (optional)`, `id: "..."`, `max_inputs: ... (optional)`, `perm_lvl: ... (optional)`, `run_command: "..." (optional)`} |
-</details>
-
-<details>
-<summary> Fox Use Items </summary>
-
-| MC Version | DP Update | Storage | Path | Description | NBT Data |
-| :-: | :-: | :-: | :- | :- | :- |
-| `1.20.5+` | `v1.5.0+` | caveat:store | fox_use_items[{`...`}] | Defines how [foxes](https://minecraft.wiki/w/Fox) use items | {action: `<"#COMMAND" \| {#/FOX_USE_ACTIONS} \| [<"#COMMAND" \| {#/FOX_USE_ACTIONS}>]>`, id: `"..."`} <br></br><br>`#FOX_USE_ACTIONS}` uses the following parameters:</br><br>`chance: ... (optional)`, `command: "..." (optional)`, `consume: <false \| true> (optional)`, `function: "..." (optional)`, `interval: ... (optional)` | Defines how [foxes](https://minecraft.wiki/w/Fox) use this item  |
-</details>
-
-<details>
-<summary> Gravestone </summary>
-
-| MC Version | DP Update | Storage | Path | Description | NBT Data |
-| :-: | :-: | :-: | :- | :- | :- |
-| `1.20.5+` | `v1.5.0+` | caveat:store | gravestone`{...}` | Sets the display values of gravestones  | {base: `"..."`, head: `<"..." \| {...}>`} |
-</details>
 
 <details>
 <summary> Kits </summary>
