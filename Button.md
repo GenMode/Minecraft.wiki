@@ -14,11 +14,30 @@ Tools that have actions when used
 
 ### Items
 
+<details open>
+<summary> List </summary>
+
 | MC Version | DP Update | Item | `Right-Click` | `Sneak` + `Right-Click` | `Hold Right-Click` | `Sneak` + `Hold Right-Click` |
 | :-: | :-: | :-: | :- | :- | :- | :- |
 | `1.16` | `v0.0+` | [![](https://i.imgur.com/NBhbWwA.png)](https://i.imgur.com/RrRRA0j.png)<br>[Toy Beacon](https://github.com/GenMode/Minecraft/wiki/Button#items)</br> | Takes a [#beacon_payment_items](https://minecraft.wiki/w/Beacon#Powers) in exchange for `6min` of a selected effect <br></br><br>Takes `offhand` [#beacon_base_blocks](https://minecraft.wiki/w/Beacon#Activation) to increase its [tier level](https://minecraft.wiki/w/Beacon#Pyramids)</br> | Cycles through [beacon effects](https://minecraft.wiki/w/Beacon#Powers) | Toggles `active`; Every `6min` takes a [#beacon_payment_item](https://minecraft.wiki/w/Beacon#Powers) in exchange for a selected effect<br> | |
 | `1.17` | `v0.2+` | [![](https://i.imgur.com/LgZQWHh.png)](https://i.imgur.com/TB0QdUj.png)<br>[Toy Jukebox](https://github.com/GenMode/Minecraft/wiki/Button#items) | Plays stored [music disc](https://minecraft.wiki/w/Music_Disc) <br></br><br>Takes `offhand` [#music_discs](https://minecraft.wiki/w/Music_Disc) and stores it</br> | Cycles between [#music_discs](https://minecraft.wiki/w/Music_Disc) | Toggles `active`; Plays stored [#music_discs](https://minecraft.wiki/w/Music_Disc) in stored order | Returns stored [#music_discs](https://minecraft.wiki/w/Music_Disc) |
 | `1.18` | `v0.3+` | [![](https://i.imgur.com/1LWY63e.png)](https://i.imgur.com/O4xxqiq.png)<br>[Toy Note Block](https://github.com/GenMode/Minecraft/wiki/Button#items) | Plays selected [note sound](https://minecraft.wiki/w/Note_Block#Playing_music) <br></br><br>Takes `offhand` [instrument](https://minecraft.wiki/w/Note_Block#Instruments) item and stores it</br> | Cycles [pitch](https://minecraft.wiki/w/Note_Block#Notes) | Cycles between `active`, `1p/20t`, `4p/20t`, `20p/20t` and `off`; Plays selected [note sound](https://minecraft.wiki/w/Note_Block#Playing_music) at specified interval | Returns stored [instrument](https://minecraft.wiki/w/Note_Block#Instruments) item |
+</details>
+
+
+
+<br></br>
+### Recipes
+
+<details open>
+<summary> Crafting </summary>
+
+Add a block with a button and it'll convert into a toy version of itself
+
+| Recipe | Valid Inputs |
+| :-: | :-: |
+| [![](https://i.imgur.com/b64X1qX.png "Toy Block Recipe")](https://i.imgur.com/8RksKMG.png) | [![](https://i.imgur.com/y8MsYzT.png "Beacon")](https://minecraft.wiki/w/Beacon) [![](https://i.imgur.com/Y4KAk2g.png "Jukebox [v0.2+]")](https://minecraft.wiki/w/Jukebox) [![](https://i.imgur.com/0q5NERe.png "Note Block [v0.3+]")](https://minecraft.wiki/w/Note_Block) |
+</details>
 
 
 
