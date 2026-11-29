@@ -17,7 +17,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | | Datapacks |
 | :-: | :-: |
 | `Active` | [![](https://i.imgur.com/r2v2UQI.png "Better Babies")](https://github.com/GenMode/Minecraft/wiki/Better-Babies) [![](https://i.imgur.com/HlsD32E.png "Button")](https://github.com/GenMode/Minecraft/wiki/Button) [![](https://i.imgur.com/e0tO55I.png "Recipes Plus")](https://github.com/GenMode/Minecraft/wiki/Recipes-Plus) [![](https://i.imgur.com/4twJnLp.png "Ruralist")](https://github.com/GenMode/Minecraft/wiki/Ruralist) [![](https://i.imgur.com/o78n1Rj.png "Vesture")](https://github.com/GenMode/Minecraft/wiki/Vesture) |
-| `Inactive` | [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/09gybor.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
+| `Inactive` | [![](https://i.imgur.com/D6cdSLa.png "Better Brewing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-brewing/) [![](https://i.imgur.com/QFQjJau.png "Better Elytras (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-armored-elytras-datapack/) [![](https://i.imgur.com/fh9JdNq.png "Better Farming (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-farming/) [![](https://i.imgur.com/TgJaSqX.png "Better Fishing (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-better-fishing/) [![](https://i.imgur.com/gLUyvVM.png "Dog Traits (PMC)")](https://www.planetminecraft.com/data-pack/dog-stats-april-fools/) [![](https://i.imgur.com/09gybor.png "Server Utilities (PMC)")](https://www.planetminecraft.com/data-pack/gen-s-player-commands/) |
 
 
 
