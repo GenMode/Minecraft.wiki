@@ -102,7 +102,7 @@ This is just a resourcepack that contains needed assets for some [datapacks](htt
 | `26.2_v0.6.0` | `Sep-9th-2026` | Added resources for [Caveat](https://github.com/GenMode/Minecraft/wiki/Caveat) |
 | `26.2_v0.6.1` | `Sep-19th-2026` | Updated resources for [Caveat](https://github.com/GenMode/Minecraft/wiki/Caveat) |
 | `26.3_v0.7.0` | `Nov-28th-2026` | Added resources for [Button](https://github.com/GenMode/Minecraft/wiki/Button) |
-| `26.1_v0.7.1` | `Dec-12th-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
+| `26.1_v0.7.1` | `Dec-5th-2026` | Updated resources for [Vesture](https://github.com/GenMode/Minecraft/wiki/Vesture) |
 </details>
 
 
