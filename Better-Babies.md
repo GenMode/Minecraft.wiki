@@ -122,6 +122,7 @@ Baby models are data driven meaning it's possible to make your own. To do so you
 | `26.1_v0.8.7` | `Apr-26th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.1` |
 | `26.1_v0.8.8` | `Apr-30th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.2` |
 | `26.1_v0.8.9` | `May-6th-2026` | Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version `1.10.3` |
+| `26.1_v1.8.10` | `TBA` | **MISC:**<br>Made compatible with [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API) version 1.10.4</br> <br></br><br>**ENTITIES:**</br><br>Removed `Petting`</br> |
 </details>
 
 
