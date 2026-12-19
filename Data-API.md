@@ -3,7 +3,7 @@
 
 | Data API |
 | :-: |
-| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.10.3](https://modrinth.com/project/ZS3lIxKu/version/1.10.3)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [26.1](https://minecraft.wiki/w/Java_Edition_26.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/project/ZS3lIxKu)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br><br>• [Smithed](https://smithed.net/packs/data_api)</br> |
+| [![](https://i.imgur.com/72Cmru1.png "Title card for Data API")](https://i.imgur.com/SJ2MbW1) <br></br><br>**Edition:** [Java Edition](https://minecraft.wiki/w/Java_Edition)</br>  <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Type:** [Datapack](https://minecraft.wiki/w/Data_Pack), [Mod](https://minecraft.wiki/w/Mods)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Release Date:** `June 6, 2023`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Latest Update:** [v1.10.4](https://modrinth.com/project/ZS3lIxKu/version/1.10.4)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Versions:**</br> <br>[1.16](https://minecraft.wiki/w/Java_Edition_1.16) - [26.1](https://minecraft.wiki/w/Java_Edition_26.1)</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Dependencies:**</br><br>`None`</br> <br>⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</br><br>**Downloads:**</br> <br>• [CurseForge](https://curseforge.com/minecraft/mc-mods/data-api)</br><br>• [Modrinth](https://modrinth.com/project/ZS3lIxKu)</br><br>• [Planet Minecraft](https://www.planetminecraft.com/data-pack/gen-s-developer-resources/)</br><br>• [Smithed](https://smithed.net/packs/data_api)</br> |
 
 With this datapack I hope to improve [Minecraft](https://minecraft.wiki/w/Minecraft)'s severe lack of tools for developer use
 
@@ -662,7 +662,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `26.1_v1.10.1` | `Apr-24th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `global:summon`</br> |
 | `26.1_v1.10.2` | `Apr-30th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1.1`</br> |
 | `26.1_v1.10.3` | `May-4th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1.2`</br> |
-| `26.1_v1.10.4` | `TBA` | **ENTITIES:**<br>Updated `custom_mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `command/modify_data` • updated `command/raycast` • updated `command/run_command` • updated `global:summon`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_commands`</br> <br></br><br>**PREDICATES:**</br><br>Updated `flags`</br> |
+| `26.1_v1.10.4` | `Dec-19th-2026` | **ENTITIES:**<br>Updated `custom_mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `command/modify_data` • updated `command/raycast` • updated `command/run_command` • updated `global:summon`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_commands`</br> <br></br><br>**PREDICATES:**</br><br>Updated `flags`</br> |
 </details>
 
 
