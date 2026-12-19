@@ -216,8 +216,8 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
 | `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.2` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_cast)`, `on_block_and_entity(_with_cast)`, `on_entity(_with_cast)` | {`cast: "..." (with_cast only)`, `command: "..."`, `distance: ...`, `entity: "..."`} <br></br><br>on_block(with_cast) -> {`cast: "..." (with_cast only)`, `command: "..."`, `distance: ...`}</br> |
-| `1.21.4 to 26.1.2` | `v1.8.3 to v1.10.3` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`, `entity: "..."`} <br></br><br>on_block(with_context) -> {`command: "..."`, `context: "..." (with_cast only)`, `distance: ...`}</br> |
-| `1.21.5+` | `v1.10.4+` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at. Tag an entity with `raycast.ignore` to make it undetectable <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`, `entity: "..."`} <br></br><br>on_block(with_context) -> {`command: "..."`, `context: "..." (with_cast only)`, `distance: ...`}</br> |
+| `1.21.4 to 26.1.2` | `v1.8.3 to v1.10.3` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_block_and_entity(_with_context)`, `on_entity(_with_context)` | {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`, `entity: "..."`} <br></br><br>on_block(with_context) -> {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`}</br> |
+| `1.21.5+` | `v1.10.4+` | data_api:command/raycast/`...` | Runs a [command](https://minecraft.wiki/w/Commands) on the position you're looking at. Tag an entity with `raycast.ignore` to make it undetectable <br></br><br>Can use the following parameters:</br><br>`on_block(_with_context)`, `on_entity(_with_context)` | on_block(with_context) -> {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`} <br></br><br>on_entity(with_context) -> {`command: "..."`, `context: "..." (with_context only)`, `distance: ...`, `entity: "..."`}</br> |
 </details>
 
 <details> 
@@ -662,7 +662,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `26.1_v1.10.1` | `Apr-24th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `global:summon`</br> |
 | `26.1_v1.10.2` | `Apr-30th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1.1`</br> |
 | `26.1_v1.10.3` | `May-4th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1.2`</br> |
-| `26.1_v1.10.4` | `TBA` | **
+| `26.1_v1.10.4` | `TBA` | **ENTITIES:**<br>Updated `custom_mobs`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `command/modify_data` • updated `command/raycast` • updated `command/run_command` • updated `global:summon`</br> <br></br><br>**NBT TAGS:**</br><br>Updated `item_commands`</br> <br></br><br>**PREDICATES:**</br><br>Updated `flags`</br> |
 </details>
 
 
