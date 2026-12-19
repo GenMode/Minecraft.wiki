@@ -662,6 +662,7 @@ Runs a command either on the block or as the entity you're looking at. The follo
 | `26.1_v1.10.1` | `Apr-24th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1`</br> <br></br><br>**FUNCTIONS:**</br><br>Updated `global:summon`</br> |
 | `26.1_v1.10.2` | `Apr-30th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1.1`</br> |
 | `26.1_v1.10.3` | `May-4th-2026` | **MISC:**</br><br>Updated to Minecraft `26.1.2`</br> |
+| `26.1_v1.10.4` | `TBA` | **
 </details>
 
 
